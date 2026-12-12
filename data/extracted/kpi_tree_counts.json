@@ -1,0 +1,1380 @@
+{
+  "generated_at": "2026-12-04T07:20:16.605249+00:00",
+  "filters": {
+    "is_about_service_booking": true,
+    "instahelp_exclusion_method": "text",
+    "n_items_raw": 3233,
+    "n_booking": 1420,
+    "n_after_filters": 1392,
+    "excluded_not_booking": 1813,
+    "excluded_instahelp": 28
+  },
+  "node_fields": {
+    "B": "alternative_used",
+    "C": "unmet_need",
+    "D": "reason_rebooked_or_not"
+  },
+  "nodes": [
+    {
+      "node": "B",
+      "denominator_field": "alternative_used",
+      "field_present_n": 136,
+      "leaf_items_n": 255,
+      "leaf_only_n": 119,
+      "field_only_n": 0,
+      "node_denominator_n": 255,
+      "denominator_basis": "alternative_used present plus reviewed B leaf items",
+      "b6_items_n": 134,
+      "b6_only_n": 119,
+      "coverage": {
+        "node_denominator_n": 255,
+        "covered_n": 255,
+        "covered_pct": 100.0,
+        "positive_n": 0,
+        "positive_pct": 0.0,
+        "unmapped_n": 0,
+        "unmapped_pct": 0.0,
+        "unmapped_none_n": 0,
+        "unmapped_none_pct": 0.0,
+        "unmapped_no_leaf_n": 0,
+        "unmapped_no_leaf_pct": 0.0
+      },
+      "leaves": [
+        {
+          "leaf_id": "B1",
+          "leaf_name": "Local provider",
+          "node": "B",
+          "source_fields": [
+            "alternative_used"
+          ],
+          "denominator_field": "alternative_used",
+          "node_denominator_n": 255,
+          "n_unique_items": 70,
+          "n_exclusive": 70,
+          "share_of_node_denominator_pct": 27.5,
+          "share_of_node_unique_pct": 27.5,
+          "status": "ok",
+          "source_type_counts": {
+            "app_store": {
+              "n": 11,
+              "pct": 15.7
+            },
+            "play_store": {
+              "n": 18,
+              "pct": 25.7
+            },
+            "reddit": {
+              "n": 30,
+              "pct": 42.9
+            },
+            "youtube": {
+              "n": 11,
+              "pct": 15.7
+            }
+          },
+          "star_band_counts": {
+            "1-2": {
+              "n": 24,
+              "pct": 34.3
+            },
+            "3": {
+              "n": 0,
+              "pct": 0.0
+            },
+            "4-5": {
+              "n": 5,
+              "pct": 7.1
+            },
+            "not_rated": {
+              "n": 41,
+              "pct": 58.6
+            }
+          },
+          "examples": [
+            {
+              "id": "03f7808712b7c7c0",
+              "clustered_field_text": "local_provider",
+              "evidence_quote": "book urbanclap at home",
+              "source_type": "reddit",
+              "star_band": "not_rated"
+            },
+            {
+              "id": "077b3997c6ca29ac",
+              "clustered_field_text": "local_provider",
+              "evidence_quote": "Try any other service provider other than Urban Company",
+              "source_type": "app_store",
+              "star_band": "1-2"
+            },
+            {
+              "id": "0ecddc87944c53f4",
+              "clustered_field_text": "local_provider",
+              "evidence_quote": "best service started by urban clap",
+              "source_type": "youtube",
+              "star_band": "not_rated"
+            }
+          ]
+        },
+        {
+          "leaf_id": "B2",
+          "leaf_name": "Neighbour, family or WhatsApp group",
+          "node": "B",
+          "source_fields": [
+            "alternative_used"
+          ],
+          "denominator_field": "alternative_used",
+          "node_denominator_n": 255,
+          "n_unique_items": 3,
+          "n_exclusive": 3,
+          "share_of_node_denominator_pct": 1.2,
+          "share_of_node_unique_pct": 1.2,
+          "status": "insufficient",
+          "source_type_counts": {
+            "app_store": {
+              "n": 0,
+              "pct": 0.0
+            },
+            "play_store": {
+              "n": 0,
+              "pct": 0.0
+            },
+            "reddit": {
+              "n": 3,
+              "pct": 100.0
+            },
+            "youtube": {
+              "n": 0,
+              "pct": 0.0
+            }
+          },
+          "star_band_counts": {
+            "1-2": {
+              "n": 0,
+              "pct": 0.0
+            },
+            "3": {
+              "n": 0,
+              "pct": 0.0
+            },
+            "4-5": {
+              "n": 0,
+              "pct": 0.0
+            },
+            "not_rated": {
+              "n": 3,
+              "pct": 100.0
+            }
+          },
+          "examples": [
+            {
+              "id": "46be440e84bf35c3",
+              "clustered_field_text": "neighbour_family",
+              "evidence_quote": "Dont trust Urbanclap technicians blindly.",
+              "source_type": "reddit",
+              "star_band": "not_rated"
+            },
+            {
+              "id": "49972e24cc5dea54",
+              "clustered_field_text": "whatsapp_group",
+              "evidence_quote": "I’ve tried justdial, urbanclap too, all are decent enough",
+              "source_type": "reddit",
+              "star_band": "not_rated"
+            },
+            {
+              "id": "a6cae2f2f1eb313c",
+              "clustered_field_text": "neighbour_family",
+              "evidence_quote": "We eventually found a carpenter through a relative.",
+              "source_type": "reddit",
+              "star_band": "not_rated"
+            }
+          ]
+        },
+        {
+          "leaf_id": "B3",
+          "leaf_name": "Other app",
+          "node": "B",
+          "source_fields": [
+            "alternative_used"
+          ],
+          "denominator_field": "alternative_used",
+          "node_denominator_n": 255,
+          "n_unique_items": 51,
+          "n_exclusive": 51,
+          "share_of_node_denominator_pct": 20.0,
+          "share_of_node_unique_pct": 20.0,
+          "status": "ok",
+          "source_type_counts": {
+            "app_store": {
+              "n": 17,
+              "pct": 33.3
+            },
+            "play_store": {
+              "n": 11,
+              "pct": 21.6
+            },
+            "reddit": {
+              "n": 19,
+              "pct": 37.3
+            },
+            "youtube": {
+              "n": 4,
+              "pct": 7.8
+            }
+          },
+          "star_band_counts": {
+            "1-2": {
+              "n": 21,
+              "pct": 41.2
+            },
+            "3": {
+              "n": 3,
+              "pct": 5.9
+            },
+            "4-5": {
+              "n": 4,
+              "pct": 7.8
+            },
+            "not_rated": {
+              "n": 23,
+              "pct": 45.1
+            }
+          },
+          "examples": [
+            {
+              "id": "03ca753cb19924db",
+              "clustered_field_text": "other_app",
+              "evidence_quote": "i will never give a fake review or some dishonest review for anyone",
+              "source_type": "app_store",
+              "star_band": "1-2"
+            },
+            {
+              "id": "07b47f8fcc3ac6cb",
+              "clustered_field_text": "other_app",
+              "evidence_quote": "No point in booking these expensive slots. I use native lock pro.",
+              "source_type": "app_store",
+              "star_band": "1-2"
+            },
+            {
+              "id": "19b15a922b0d2450",
+              "clustered_field_text": "other_app",
+              "evidence_quote": "I would not recommend Urban Company based on my experience.",
+              "source_type": "play_store",
+              "star_band": "1-2"
+            }
+          ]
+        },
+        {
+          "leaf_id": "B4",
+          "leaf_name": "DIY",
+          "node": "B",
+          "source_fields": [
+            "alternative_used"
+          ],
+          "denominator_field": "alternative_used",
+          "node_denominator_n": 255,
+          "n_unique_items": 12,
+          "n_exclusive": 12,
+          "share_of_node_denominator_pct": 4.7,
+          "share_of_node_unique_pct": 4.7,
+          "status": "insufficient",
+          "source_type_counts": {
+            "app_store": {
+              "n": 0,
+              "pct": 0.0
+            },
+            "play_store": {
+              "n": 0,
+              "pct": 0.0
+            },
+            "reddit": {
+              "n": 6,
+              "pct": 50.0
+            },
+            "youtube": {
+              "n": 6,
+              "pct": 50.0
+            }
+          },
+          "star_band_counts": {
+            "1-2": {
+              "n": 0,
+              "pct": 0.0
+            },
+            "3": {
+              "n": 0,
+              "pct": 0.0
+            },
+            "4-5": {
+              "n": 0,
+              "pct": 0.0
+            },
+            "not_rated": {
+              "n": 12,
+              "pct": 100.0
+            }
+          },
+          "examples": [
+            {
+              "id": "0ca0ee8e5a6cbfa3",
+              "clustered_field_text": "diy",
+              "evidence_quote": "Book urbanclap or go to a parlour",
+              "source_type": "reddit",
+              "star_band": "not_rated"
+            },
+            {
+              "id": "151efc89a9ebc809",
+              "clustered_field_text": "diy",
+              "evidence_quote": "khud he saf kar leta hu",
+              "source_type": "youtube",
+              "star_band": "not_rated"
+            },
+            {
+              "id": "15aad600073d0aca",
+              "clustered_field_text": "diy",
+              "evidence_quote": "Should I get a sofa cleaning service (or something similar) from urbanclap for this?",
+              "source_type": "reddit",
+              "star_band": "not_rated"
+            }
+          ]
+        },
+        {
+          "leaf_id": "B6",
+          "leaf_name": "Customer support",
+          "node": "B",
+          "source_fields": [
+            "post_service_expectation",
+            "reason_rebooked_or_not",
+            "unmet_need"
+          ],
+          "denominator_field": "alternative_used",
+          "node_denominator_n": 255,
+          "n_unique_items": 134,
+          "n_exclusive": 119,
+          "share_of_node_denominator_pct": 46.7,
+          "share_of_node_unique_pct": 52.5,
+          "status": "ok",
+          "source_type_counts": {
+            "app_store": {
+              "n": 46,
+              "pct": 34.3
+            },
+            "play_store": {
+              "n": 58,
+              "pct": 43.3
+            },
+            "reddit": {
+              "n": 11,
+              "pct": 8.2
+            },
+            "youtube": {
+              "n": 19,
+              "pct": 14.2
+            }
+          },
+          "star_band_counts": {
+            "1-2": {
+              "n": 83,
+              "pct": 61.9
+            },
+            "3": {
+              "n": 12,
+              "pct": 9.0
+            },
+            "4-5": {
+              "n": 9,
+              "pct": 6.7
+            },
+            "not_rated": {
+              "n": 30,
+              "pct": 22.4
+            }
+          },
+          "examples": [
+            {
+              "id": "03ca753cb19924db",
+              "clustered_field_text": "urban company seems unfair to them",
+              "evidence_quote": "i will never give a fake review or some dishonest review for anyone",
+              "source_type": "app_store",
+              "star_band": "1-2"
+            },
+            {
+              "id": "093f54ead846547f",
+              "clustered_field_text": "filter replacement response",
+              "evidence_quote": "This was a waste of money for me.",
+              "source_type": "play_store",
+              "star_band": "1-2"
+            },
+            {
+              "id": "09815e6097997343",
+              "clustered_field_text": "horrible experience with customer support and professionals",
+              "evidence_quote": "I wish I could give lower ratings than this for my experience, just horrible.",
+              "source_type": "play_store",
+              "star_band": "1-2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "C",
+      "denominator_field": "unmet_need",
+      "field_present_n": 419,
+      "leaf_items_n": 277,
+      "leaf_only_n": 23,
+      "field_only_n": 165,
+      "node_denominator_n": 442,
+      "denominator_basis": "unmet_need present plus reviewed C leaf items",
+      "b6_items_n": null,
+      "b6_only_n": null,
+      "coverage": {
+        "node_denominator_n": 442,
+        "covered_n": 277,
+        "covered_pct": 62.7,
+        "positive_n": 0,
+        "positive_pct": 0.0,
+        "unmapped_n": 165,
+        "unmapped_pct": 37.3,
+        "unmapped_none_n": 38,
+        "unmapped_none_pct": 8.6,
+        "unmapped_no_leaf_n": 127,
+        "unmapped_no_leaf_pct": 28.7
+      },
+      "leaves": [
+        {
+          "leaf_id": "C1",
+          "leaf_name": "Coverage / provider availability",
+          "node": "C",
+          "source_fields": [
+            "unmet_need"
+          ],
+          "denominator_field": "unmet_need",
+          "node_denominator_n": 442,
+          "n_unique_items": 85,
+          "n_exclusive": 84,
+          "share_of_node_denominator_pct": 19.0,
+          "share_of_node_unique_pct": 19.2,
+          "status": "ok",
+          "source_type_counts": {
+            "app_store": {
+              "n": 20,
+              "pct": 23.5
+            },
+            "play_store": {
+              "n": 25,
+              "pct": 29.4
+            },
+            "reddit": {
+              "n": 15,
+              "pct": 17.6
+            },
+            "youtube": {
+              "n": 25,
+              "pct": 29.4
+            }
+          },
+          "star_band_counts": {
+            "1-2": {
+              "n": 32,
+              "pct": 37.6
+            },
+            "3": {
+              "n": 3,
+              "pct": 3.5
+            },
+            "4-5": {
+              "n": 10,
+              "pct": 11.8
+            },
+            "not_rated": {
+              "n": 40,
+              "pct": 47.1
+            }
+          },
+          "examples": [
+            {
+              "id": "011a0214db8051d7",
+              "clustered_field_text": "expand your services to Khammam, Telangana",
+              "evidence_quote": "expand your services to Khammam, Telangana",
+              "source_type": "app_store",
+              "star_band": "4-5"
+            },
+            {
+              "id": "01a0d0487daf9cd1",
+              "clustered_field_text": "availability in Haryana mewat",
+              "evidence_quote": "Haryana mewat mein avilable hai",
+              "source_type": "youtube",
+              "star_band": "not_rated"
+            },
+            {
+              "id": "0919b2a513f8d981",
+              "clustered_field_text": "wet service for Daikin",
+              "evidence_quote": "Daikin me wet service nhi dete h guys",
+              "source_type": "youtube",
+              "star_band": "not_rated"
+            }
+          ]
+        },
+        {
+          "leaf_id": "C2",
+          "leaf_name": "Unavailable time slots",
+          "node": "C",
+          "source_fields": [
+            "unmet_need"
+          ],
+          "denominator_field": "unmet_need",
+          "node_denominator_n": 442,
+          "n_unique_items": 39,
+          "n_exclusive": 39,
+          "share_of_node_denominator_pct": 8.8,
+          "share_of_node_unique_pct": 8.8,
+          "status": "ok",
+          "source_type_counts": {
+            "app_store": {
+              "n": 13,
+              "pct": 33.3
+            },
+            "play_store": {
+              "n": 24,
+              "pct": 61.5
+            },
+            "reddit": {
+              "n": 0,
+              "pct": 0.0
+            },
+            "youtube": {
+              "n": 2,
+              "pct": 5.1
+            }
+          },
+          "star_band_counts": {
+            "1-2": {
+              "n": 28,
+              "pct": 71.8
+            },
+            "3": {
+              "n": 5,
+              "pct": 12.8
+            },
+            "4-5": {
+              "n": 4,
+              "pct": 10.3
+            },
+            "not_rated": {
+              "n": 2,
+              "pct": 5.1
+            }
+          },
+          "examples": [
+            {
+              "id": "073edafe538c5179",
+              "clustered_field_text": "next booking can only be made the next evening",
+              "evidence_quote": "professional after coming outside the building cancelled the service",
+              "source_type": "play_store",
+              "star_band": "1-2"
+            },
+            {
+              "id": "10d890f0c3df83b2",
+              "clustered_field_text": "instant booking not available",
+              "evidence_quote": "some time instant booking not available",
+              "source_type": "play_store",
+              "star_band": "3"
+            },
+            {
+              "id": "15a8af2d7c8805ab",
+              "clustered_field_text": "time slots not available for 2 days",
+              "evidence_quote": "every time when I'm checking time slots not available for 2 days",
+              "source_type": "play_store",
+              "star_band": "3"
+            }
+          ]
+        },
+        {
+          "leaf_id": "C3",
+          "leaf_name": "Missing service options",
+          "node": "C",
+          "source_fields": [
+            "reason_rebooked_or_not",
+            "unmet_need"
+          ],
+          "denominator_field": "unmet_need",
+          "node_denominator_n": 442,
+          "n_unique_items": 39,
+          "n_exclusive": 39,
+          "share_of_node_denominator_pct": 8.8,
+          "share_of_node_unique_pct": 8.8,
+          "status": "ok",
+          "source_type_counts": {
+            "app_store": {
+              "n": 10,
+              "pct": 25.6
+            },
+            "play_store": {
+              "n": 11,
+              "pct": 28.2
+            },
+            "reddit": {
+              "n": 10,
+              "pct": 25.6
+            },
+            "youtube": {
+              "n": 8,
+              "pct": 20.5
+            }
+          },
+          "star_band_counts": {
+            "1-2": {
+              "n": 12,
+              "pct": 30.8
+            },
+            "3": {
+              "n": 1,
+              "pct": 2.6
+            },
+            "4-5": {
+              "n": 8,
+              "pct": 20.5
+            },
+            "not_rated": {
+              "n": 18,
+              "pct": 46.2
+            }
+          },
+          "examples": [
+            {
+              "id": "0e34e88ccf1b9014",
+              "clustered_field_text": "remove and clean it",
+              "evidence_quote": "They should remove and clean it.",
+              "source_type": "youtube",
+              "star_band": "not_rated"
+            },
+            {
+              "id": "0ff80f84da1426c2",
+              "clustered_field_text": "conduct a proper technical inspection of the RO membrane and mineralisation cartridge",
+              "evidence_quote": "if the filtered water TDS has dropped from 20–30 ppm at installation to just 7 ppm, how can I be sure that the mineralisation",
+              "source_type": "reddit",
+              "star_band": "not_rated"
+            },
+            {
+              "id": "14d0131e412746c5",
+              "clustered_field_text": "easy wifi connection process for water purifier",
+              "evidence_quote": "urban company ka water purifier lena meri sabse badi galti thi",
+              "source_type": "play_store",
+              "star_band": "1-2"
+            }
+          ]
+        },
+        {
+          "leaf_id": "C4",
+          "leaf_name": "Scope, workmanship or materials",
+          "node": "C",
+          "source_fields": [
+            "unmet_need"
+          ],
+          "denominator_field": "unmet_need",
+          "node_denominator_n": 442,
+          "n_unique_items": 40,
+          "n_exclusive": 40,
+          "share_of_node_denominator_pct": 9.0,
+          "share_of_node_unique_pct": 9.0,
+          "status": "ok",
+          "source_type_counts": {
+            "app_store": {
+              "n": 1,
+              "pct": 2.5
+            },
+            "play_store": {
+              "n": 5,
+              "pct": 12.5
+            },
+            "reddit": {
+              "n": 2,
+              "pct": 5.0
+            },
+            "youtube": {
+              "n": 32,
+              "pct": 80.0
+            }
+          },
+          "star_band_counts": {
+            "1-2": {
+              "n": 5,
+              "pct": 12.5
+            },
+            "3": {
+              "n": 0,
+              "pct": 0.0
+            },
+            "4-5": {
+              "n": 1,
+              "pct": 2.5
+            },
+            "not_rated": {
+              "n": 34,
+              "pct": 85.0
+            }
+          },
+          "examples": [
+            {
+              "id": "0546c0ef6017a970",
+              "clustered_field_text": "koi saman nhi laate khud hi dena pdta hai",
+              "evidence_quote": "koi saman nhi laate khud hi dena pdta hai",
+              "source_type": "youtube",
+              "star_band": "not_rated"
+            },
+            {
+              "id": "093d665d6bd79d4f",
+              "clustered_field_text": "khana banane ka ya Safai ka",
+              "evidence_quote": "khana banane ka ya Safai ka mujhe Bata Dena urban company mein",
+              "source_type": "youtube",
+              "star_band": "not_rated"
+            },
+            {
+              "id": "0c53782f6b4256d9",
+              "clustered_field_text": "PCB nahin diya hai",
+              "evidence_quote": "PCB nahin diya hai bhai obdr me",
+              "source_type": "youtube",
+              "star_band": "not_rated"
+            }
+          ]
+        },
+        {
+          "leaf_id": "C5",
+          "leaf_name": "Pricing transparency",
+          "node": "C",
+          "source_fields": [
+            "unmet_need"
+          ],
+          "denominator_field": "unmet_need",
+          "node_denominator_n": 442,
+          "n_unique_items": 53,
+          "n_exclusive": 52,
+          "share_of_node_denominator_pct": 11.8,
+          "share_of_node_unique_pct": 12.0,
+          "status": "ok",
+          "source_type_counts": {
+            "app_store": {
+              "n": 17,
+              "pct": 32.1
+            },
+            "play_store": {
+              "n": 23,
+              "pct": 43.4
+            },
+            "reddit": {
+              "n": 2,
+              "pct": 3.8
+            },
+            "youtube": {
+              "n": 11,
+              "pct": 20.8
+            }
+          },
+          "star_band_counts": {
+            "1-2": {
+              "n": 19,
+              "pct": 35.8
+            },
+            "3": {
+              "n": 5,
+              "pct": 9.4
+            },
+            "4-5": {
+              "n": 16,
+              "pct": 30.2
+            },
+            "not_rated": {
+              "n": 13,
+              "pct": 24.5
+            }
+          },
+          "examples": [
+            {
+              "id": "054f892b1aa47fc2",
+              "clustered_field_text": "charging extra money after visit",
+              "evidence_quote": "while booking showing something and after visit charge extra money",
+              "source_type": "play_store",
+              "star_band": "1-2"
+            },
+            {
+              "id": "080190eac3f419ba",
+              "clustered_field_text": "charges mentioned are totally misleading",
+              "evidence_quote": "charges mentioned are totally misleading.",
+              "source_type": "play_store",
+              "star_band": "1-2"
+            },
+            {
+              "id": "117088be025a91d8",
+              "clustered_field_text": "hidden cost",
+              "evidence_quote": "Beware! There are hidden cost.",
+              "source_type": "play_store",
+              "star_band": "1-2"
+            }
+          ]
+        },
+        {
+          "leaf_id": "C6",
+          "leaf_name": "Excessive charges",
+          "node": "C",
+          "source_fields": [
+            "reason_rebooked_or_not"
+          ],
+          "denominator_field": "unmet_need",
+          "node_denominator_n": 442,
+          "n_unique_items": 26,
+          "n_exclusive": 23,
+          "share_of_node_denominator_pct": 5.2,
+          "share_of_node_unique_pct": 5.9,
+          "status": "thin",
+          "source_type_counts": {
+            "app_store": {
+              "n": 10,
+              "pct": 38.5
+            },
+            "play_store": {
+              "n": 14,
+              "pct": 53.8
+            },
+            "reddit": {
+              "n": 2,
+              "pct": 7.7
+            },
+            "youtube": {
+              "n": 0,
+              "pct": 0.0
+            }
+          },
+          "star_band_counts": {
+            "1-2": {
+              "n": 20,
+              "pct": 76.9
+            },
+            "3": {
+              "n": 3,
+              "pct": 11.5
+            },
+            "4-5": {
+              "n": 1,
+              "pct": 3.8
+            },
+            "not_rated": {
+              "n": 2,
+              "pct": 7.7
+            }
+          },
+          "examples": [
+            {
+              "id": "0f8aa7f00705ecc0",
+              "clustered_field_text": "dynamic platform charges is an unnecessary additional charge",
+              "evidence_quote": "dynamic platform charges is an unnecessary additional charge and thus I'll reconsider using the app henceforth..",
+              "source_type": "play_store",
+              "star_band": "3"
+            },
+            {
+              "id": "109d10651f213f22",
+              "clustered_field_text": "price their services so high you never wanna call them again",
+              "evidence_quote": "price their services so high you never wanna call them again.",
+              "source_type": "reddit",
+              "star_band": "not_rated"
+            },
+            {
+              "id": "1f1b2900b48dfb91",
+              "clustered_field_text": "very worst service nowadays starting they offer in a less price then they wil charge so much",
+              "evidence_quote": "uninstalled use other better apps tgis is not good",
+              "source_type": "play_store",
+              "star_band": "1-2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "D",
+      "denominator_field": "reason_rebooked_or_not",
+      "field_present_n": 303,
+      "leaf_items_n": 216,
+      "leaf_only_n": 76,
+      "field_only_n": 163,
+      "node_denominator_n": 379,
+      "denominator_basis": "reason_rebooked_or_not present plus reviewed D leaf items",
+      "b6_items_n": null,
+      "b6_only_n": null,
+      "coverage": {
+        "node_denominator_n": 379,
+        "covered_n": 216,
+        "covered_pct": 57.0,
+        "positive_n": 20,
+        "positive_pct": 5.3,
+        "unmapped_n": 143,
+        "unmapped_pct": 37.7,
+        "unmapped_none_n": 79,
+        "unmapped_none_pct": 20.8,
+        "unmapped_no_leaf_n": 64,
+        "unmapped_no_leaf_pct": 16.9
+      },
+      "leaves": [
+        {
+          "leaf_id": "D1",
+          "leaf_name": "Professional cancellation",
+          "node": "D",
+          "source_fields": [
+            "reason_rebooked_or_not"
+          ],
+          "denominator_field": "reason_rebooked_or_not",
+          "node_denominator_n": 379,
+          "n_unique_items": 27,
+          "n_exclusive": 27,
+          "share_of_node_denominator_pct": 7.1,
+          "share_of_node_unique_pct": 7.1,
+          "status": "thin",
+          "source_type_counts": {
+            "app_store": {
+              "n": 11,
+              "pct": 40.7
+            },
+            "play_store": {
+              "n": 15,
+              "pct": 55.6
+            },
+            "reddit": {
+              "n": 0,
+              "pct": 0.0
+            },
+            "youtube": {
+              "n": 1,
+              "pct": 3.7
+            }
+          },
+          "star_band_counts": {
+            "1-2": {
+              "n": 26,
+              "pct": 96.3
+            },
+            "3": {
+              "n": 0,
+              "pct": 0.0
+            },
+            "4-5": {
+              "n": 0,
+              "pct": 0.0
+            },
+            "not_rated": {
+              "n": 1,
+              "pct": 3.7
+            }
+          },
+          "examples": [
+            {
+              "id": "073edafe538c5179",
+              "clustered_field_text": "professional after coming outside the building cancelled the service",
+              "evidence_quote": "professional after coming outside the building cancelled the service",
+              "source_type": "play_store",
+              "star_band": "1-2"
+            },
+            {
+              "id": "0ac4a8494ecff05f",
+              "clustered_field_text": "No one showed up and UC team shined here by just saying it's cancelled",
+              "evidence_quote": "No one showed up. And there was no replacement",
+              "source_type": "app_store",
+              "star_band": "1-2"
+            },
+            {
+              "id": "0d3d3162100260d8",
+              "clustered_field_text": "cancelled the service within just 5 minutes",
+              "evidence_quote": "cancelled the service within just 5 minutes.",
+              "source_type": "app_store",
+              "star_band": "1-2"
+            }
+          ]
+        },
+        {
+          "leaf_id": "D2",
+          "leaf_name": "Non-arrival, delays or poor communication",
+          "node": "D",
+          "source_fields": [
+            "post_service_expectation",
+            "reason_rebooked_or_not"
+          ],
+          "denominator_field": "reason_rebooked_or_not",
+          "node_denominator_n": 379,
+          "n_unique_items": 76,
+          "n_exclusive": 71,
+          "share_of_node_denominator_pct": 18.7,
+          "share_of_node_unique_pct": 20.1,
+          "status": "ok",
+          "source_type_counts": {
+            "app_store": {
+              "n": 36,
+              "pct": 47.4
+            },
+            "play_store": {
+              "n": 29,
+              "pct": 38.2
+            },
+            "reddit": {
+              "n": 7,
+              "pct": 9.2
+            },
+            "youtube": {
+              "n": 4,
+              "pct": 5.3
+            }
+          },
+          "star_band_counts": {
+            "1-2": {
+              "n": 47,
+              "pct": 61.8
+            },
+            "3": {
+              "n": 7,
+              "pct": 9.2
+            },
+            "4-5": {
+              "n": 11,
+              "pct": 14.5
+            },
+            "not_rated": {
+              "n": 11,
+              "pct": 14.5
+            }
+          },
+          "examples": [
+            {
+              "id": "0f26b1a3cf00a9c6",
+              "clustered_field_text": "expected for 2 hrs",
+              "evidence_quote": "he cleaned both bathroom in 1 hr",
+              "source_type": "app_store",
+              "star_band": "1-2"
+            },
+            {
+              "id": "11c2de2b86ade812",
+              "clustered_field_text": "proper resolution",
+              "evidence_quote": "Extremely unprofessional service and poor customer support.",
+              "source_type": "app_store",
+              "star_band": "1-2"
+            },
+            {
+              "id": "135e721ccc7e8f22",
+              "clustered_field_text": "There is no instant maid available",
+              "evidence_quote": "It is a waste of time and money.",
+              "source_type": "youtube",
+              "star_band": "not_rated"
+            }
+          ]
+        },
+        {
+          "leaf_id": "D3",
+          "leaf_name": "Work quality, failed repair or damage",
+          "node": "D",
+          "source_fields": [
+            "post_service_expectation",
+            "reason_rebooked_or_not"
+          ],
+          "denominator_field": "reason_rebooked_or_not",
+          "node_denominator_n": 379,
+          "n_unique_items": 71,
+          "n_exclusive": 66,
+          "share_of_node_denominator_pct": 17.4,
+          "share_of_node_unique_pct": 18.7,
+          "status": "ok",
+          "source_type_counts": {
+            "app_store": {
+              "n": 16,
+              "pct": 22.5
+            },
+            "play_store": {
+              "n": 23,
+              "pct": 32.4
+            },
+            "reddit": {
+              "n": 6,
+              "pct": 8.5
+            },
+            "youtube": {
+              "n": 26,
+              "pct": 36.6
+            }
+          },
+          "star_band_counts": {
+            "1-2": {
+              "n": 35,
+              "pct": 49.3
+            },
+            "3": {
+              "n": 1,
+              "pct": 1.4
+            },
+            "4-5": {
+              "n": 3,
+              "pct": 4.2
+            },
+            "not_rated": {
+              "n": 32,
+              "pct": 45.1
+            }
+          },
+          "examples": [
+            {
+              "id": "00455c7c46c9f4b8",
+              "clustered_field_text": "They don't resolve issue's properly",
+              "evidence_quote": "MADE A BIG MISTAKE BUYING THEIR RO.",
+              "source_type": "app_store",
+              "star_band": "1-2"
+            },
+            {
+              "id": "093f54ead846547f",
+              "clustered_field_text": "filter replacement",
+              "evidence_quote": "This was a waste of money for me.",
+              "source_type": "play_store",
+              "star_band": "1-2"
+            },
+            {
+              "id": "0d2342e065533829",
+              "clustered_field_text": "problems all over again after warranty",
+              "evidence_quote": "Would not recommend",
+              "source_type": "app_store",
+              "star_band": "1-2"
+            }
+          ]
+        },
+        {
+          "leaf_id": "D4",
+          "leaf_name": "Refund or financial dispute",
+          "node": "D",
+          "source_fields": [
+            "post_service_expectation",
+            "reason_rebooked_or_not",
+            "unmet_need"
+          ],
+          "denominator_field": "reason_rebooked_or_not",
+          "node_denominator_n": 379,
+          "n_unique_items": 52,
+          "n_exclusive": 52,
+          "share_of_node_denominator_pct": 13.7,
+          "share_of_node_unique_pct": 13.7,
+          "status": "ok",
+          "source_type_counts": {
+            "app_store": {
+              "n": 21,
+              "pct": 40.4
+            },
+            "play_store": {
+              "n": 23,
+              "pct": 44.2
+            },
+            "reddit": {
+              "n": 1,
+              "pct": 1.9
+            },
+            "youtube": {
+              "n": 7,
+              "pct": 13.5
+            }
+          },
+          "star_band_counts": {
+            "1-2": {
+              "n": 35,
+              "pct": 67.3
+            },
+            "3": {
+              "n": 4,
+              "pct": 7.7
+            },
+            "4-5": {
+              "n": 5,
+              "pct": 9.6
+            },
+            "not_rated": {
+              "n": 8,
+              "pct": 15.4
+            }
+          },
+          "examples": [
+            {
+              "id": "04133f637bbddf01",
+              "clustered_field_text": "didn't get refund",
+              "evidence_quote": "Had a very bad experience with UC.",
+              "source_type": "play_store",
+              "star_band": "1-2"
+            },
+            {
+              "id": "077b3997c6ca29ac",
+              "clustered_field_text": "these guys are really rude and arrogant",
+              "evidence_quote": "Try any other service provider other than Urban Company",
+              "source_type": "app_store",
+              "star_band": "1-2"
+            },
+            {
+              "id": "0ce1293e315f5f7f",
+              "clustered_field_text": "automatically refunding the money",
+              "evidence_quote": "The app first books and then cancels the booking without automatically refunding the money",
+              "source_type": "app_store",
+              "star_band": "4-5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "non_loss": {
+    "positive": {
+      "leaf_id": "positive",
+      "n_unique_items": 20,
+      "source_fields": [
+        "reason_rebooked_or_not"
+      ],
+      "themes": [
+        {
+          "theme_id": "reason_rebooked_or_not:11",
+          "field": "reason_rebooked_or_not",
+          "theme_name": "Excellent and professional service quality"
+        }
+      ],
+      "source_type_counts": {
+        "app_store": {
+          "n": 11,
+          "pct": 55.0
+        },
+        "play_store": {
+          "n": 6,
+          "pct": 30.0
+        },
+        "reddit": {
+          "n": 3,
+          "pct": 15.0
+        },
+        "youtube": {
+          "n": 0,
+          "pct": 0.0
+        }
+      },
+      "star_band_counts": {
+        "1-2": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "3": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "4-5": {
+          "n": 17,
+          "pct": 85.0
+        },
+        "not_rated": {
+          "n": 3,
+          "pct": 15.0
+        }
+      }
+    },
+    "context": {
+      "leaf_id": "context",
+      "n_unique_items": 359,
+      "source_fields": [
+        "need_trigger"
+      ],
+      "themes": [
+        {
+          "theme_id": "need_trigger:1",
+          "field": "need_trigger",
+          "theme_name": "Looking for a full-time maid"
+        },
+        {
+          "theme_id": "need_trigger:2",
+          "field": "need_trigger",
+          "theme_name": "Pest control and odor concerns"
+        },
+        {
+          "theme_id": "need_trigger:3",
+          "field": "need_trigger",
+          "theme_name": "Home repair and maintenance needs"
+        },
+        {
+          "theme_id": "need_trigger:4",
+          "field": "need_trigger",
+          "theme_name": "Need home and kitchen cleaning"
+        },
+        {
+          "theme_id": "need_trigger:5",
+          "field": "need_trigger",
+          "theme_name": "Water purifier issues and servicing"
+        },
+        {
+          "theme_id": "need_trigger:6",
+          "field": "need_trigger",
+          "theme_name": "Sudden appliance breakdown or failure"
+        },
+        {
+          "theme_id": "need_trigger:7",
+          "field": "need_trigger",
+          "theme_name": "Booking for festivals and events"
+        },
+        {
+          "theme_id": "need_trigger:9",
+          "field": "need_trigger",
+          "theme_name": "Dealing with severe bedbug infestations"
+        },
+        {
+          "theme_id": "need_trigger:10",
+          "field": "need_trigger",
+          "theme_name": "Need for beauty and painting services"
+        },
+        {
+          "theme_id": "need_trigger:11",
+          "field": "need_trigger",
+          "theme_name": "Fixing leaking pipes and drainage"
+        },
+        {
+          "theme_id": "need_trigger:12",
+          "field": "need_trigger",
+          "theme_name": "Specific Home Repairs and Treatments"
+        },
+        {
+          "theme_id": "need_trigger:13",
+          "field": "need_trigger",
+          "theme_name": "Need AC Service And Repair"
+        },
+        {
+          "theme_id": "need_trigger:14",
+          "field": "need_trigger",
+          "theme_name": "Moving home and missing help"
+        }
+      ],
+      "source_type_counts": {
+        "app_store": {
+          "n": 57,
+          "pct": 15.9
+        },
+        "play_store": {
+          "n": 76,
+          "pct": 21.2
+        },
+        "reddit": {
+          "n": 79,
+          "pct": 22.0
+        },
+        "youtube": {
+          "n": 147,
+          "pct": 40.9
+        }
+      },
+      "star_band_counts": {
+        "1-2": {
+          "n": 107,
+          "pct": 29.8
+        },
+        "3": {
+          "n": 6,
+          "pct": 1.7
+        },
+        "4-5": {
+          "n": 20,
+          "pct": 5.6
+        },
+        "not_rated": {
+          "n": 226,
+          "pct": 63.0
+        }
+      }
+    }
+  },
+  "warnings": []
+}

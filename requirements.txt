@@ -1,0 +1,10 @@
+pandas
+pydantic
+python-dotenv
+google-genai>=2.3.0
+streamlit
+scikit-learn
+tqdm
+requests
+pypdf
+sentence-transformers

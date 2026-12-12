@@ -1,0 +1,294 @@
+{
+  "id": "reason_rebooked_or_not-22",
+  "field": "reason_rebooked_or_not",
+  "fieldLabel": "Rebooking reason",
+  "fieldDescription": "The service experience that explains repeat booking or churn.",
+  "tone": "churn",
+  "cluster": 22,
+  "name": "App usability and service satisfaction",
+  "originalName": "App usability and service satisfaction",
+  "definition": "Customers express mixed experiences ranging from convenient app usage and punctual service to extreme frustration with the support system.",
+  "size": 4,
+  "fieldItems": 311,
+  "sharePct": 1.3,
+  "share": "4/311 (1.3%)",
+  "evidenceStrength": "thin",
+  "confidence": "low",
+  "coherent": false,
+  "splitSuggestion": "Split into positive service and app experiences versus negative feedback about the support system.",
+  "mergedFrom": [],
+  "quotes": [
+    {
+      "id": "43b9faec6d5bfbb4",
+      "source_type": "app_store",
+      "text": "convenient, easy to use"
+    },
+    {
+      "id": "5ee400c2b420cbb4",
+      "source_type": "youtube",
+      "text": "You make it easy"
+    },
+    {
+      "id": "b9783d5957250116",
+      "source_type": "app_store",
+      "text": "very satisfactory and punctual"
+    }
+  ],
+  "splits": {
+    "source_type": {
+      "app_store": {
+        "count": 3,
+        "percent": 75.0,
+        "display": "3 (75.0%)",
+        "flag": "small n"
+      },
+      "youtube": {
+        "count": 1,
+        "percent": 25.0,
+        "display": "1 (25.0%)",
+        "flag": "small n"
+      }
+    },
+    "star_band": {
+      "1-2": {
+        "count": 1,
+        "percent": 25.0,
+        "display": "1 (25.0%)",
+        "flag": "small n"
+      },
+      "3": {
+        "count": 0,
+        "percent": 0.0,
+        "display": "0 (0.0%)",
+        "flag": "small n"
+      },
+      "4-5": {
+        "count": 2,
+        "percent": 50.0,
+        "display": "2 (50.0%)",
+        "flag": "small n"
+      },
+      "not_rated": {
+        "count": 1,
+        "percent": 25.0,
+        "display": "1 (25.0%)",
+        "flag": "small n"
+      }
+    },
+    "category": {
+      "deep_clean": {
+        "count": 1,
+        "percent": 25.0,
+        "display": "1 (25.0%)",
+        "flag": "small n"
+      },
+      "other": {
+        "count": 2,
+        "percent": 50.0,
+        "display": "2 (50.0%)",
+        "flag": "small n"
+      },
+      "unknown": {
+        "count": 1,
+        "percent": 25.0,
+        "display": "1 (25.0%)",
+        "flag": "small n"
+      }
+    },
+    "rebooked": {
+      "no": {
+        "count": 1,
+        "percent": 25.0,
+        "display": "1 (25.0%)",
+        "flag": "small n"
+      },
+      "yes": {
+        "count": 3,
+        "percent": 75.0,
+        "display": "3 (75.0%)",
+        "flag": "small n"
+      }
+    },
+    "rebook_evidence": {
+      "explicit_no": {
+        "count": 1,
+        "percent": 25.0,
+        "display": "1 (25.0%)",
+        "flag": "small n"
+      },
+      "implied_loyal": {
+        "count": 3,
+        "percent": 75.0,
+        "display": "3 (75.0%)",
+        "flag": "small n"
+      }
+    }
+  },
+  "sourceSplits": [
+    {
+      "label": "app_store",
+      "count": 3,
+      "percent": 75.0,
+      "display": "3 (75.0%)",
+      "smallN": true
+    },
+    {
+      "label": "youtube",
+      "count": 1,
+      "percent": 25.0,
+      "display": "1 (25.0%)",
+      "smallN": true
+    }
+  ],
+  "starSplits": [
+    {
+      "label": "4-5",
+      "count": 2,
+      "percent": 50.0,
+      "display": "2 (50.0%)",
+      "smallN": true
+    },
+    {
+      "label": "1-2",
+      "count": 1,
+      "percent": 25.0,
+      "display": "1 (25.0%)",
+      "smallN": true
+    },
+    {
+      "label": "not_rated",
+      "count": 1,
+      "percent": 25.0,
+      "display": "1 (25.0%)",
+      "smallN": true
+    },
+    {
+      "label": "3",
+      "count": 0,
+      "percent": 0.0,
+      "display": "0 (0.0%)",
+      "smallN": true
+    }
+  ],
+  "topSource": {
+    "label": "app_store",
+    "count": 3,
+    "percent": 75.0,
+    "display": "3 (75.0%)",
+    "smallN": true
+  },
+  "topStarBand": {
+    "label": "4-5",
+    "count": 2,
+    "percent": 50.0,
+    "display": "2 (50.0%)",
+    "smallN": true
+  },
+  "evidenceFile": "evidence/reason_rebooked_or_not-22.json",
+  "limitation": "Public posts over-represent bad experiences, and silent churners leave no trace. Treat these clusters as patterns in public text, not population estimates.",
+  "generatedAt": "2026-12-03T05:13:17.402203+00:00",
+  "allSplits": {
+    "source_type": [
+      {
+        "label": "app_store",
+        "count": 3,
+        "percent": 75.0,
+        "display": "3 (75.0%)",
+        "smallN": true
+      },
+      {
+        "label": "youtube",
+        "count": 1,
+        "percent": 25.0,
+        "display": "1 (25.0%)",
+        "smallN": true
+      }
+    ],
+    "star_band": [
+      {
+        "label": "4-5",
+        "count": 2,
+        "percent": 50.0,
+        "display": "2 (50.0%)",
+        "smallN": true
+      },
+      {
+        "label": "1-2",
+        "count": 1,
+        "percent": 25.0,
+        "display": "1 (25.0%)",
+        "smallN": true
+      },
+      {
+        "label": "not_rated",
+        "count": 1,
+        "percent": 25.0,
+        "display": "1 (25.0%)",
+        "smallN": true
+      },
+      {
+        "label": "3",
+        "count": 0,
+        "percent": 0.0,
+        "display": "0 (0.0%)",
+        "smallN": true
+      }
+    ],
+    "category": [
+      {
+        "label": "other",
+        "count": 2,
+        "percent": 50.0,
+        "display": "2 (50.0%)",
+        "smallN": true
+      },
+      {
+        "label": "deep_clean",
+        "count": 1,
+        "percent": 25.0,
+        "display": "1 (25.0%)",
+        "smallN": true
+      },
+      {
+        "label": "unknown",
+        "count": 1,
+        "percent": 25.0,
+        "display": "1 (25.0%)",
+        "smallN": true
+      }
+    ],
+    "rebooked": [
+      {
+        "label": "yes",
+        "count": 3,
+        "percent": 75.0,
+        "display": "3 (75.0%)",
+        "smallN": true
+      },
+      {
+        "label": "no",
+        "count": 1,
+        "percent": 25.0,
+        "display": "1 (25.0%)",
+        "smallN": true
+      }
+    ],
+    "rebook_evidence": [
+      {
+        "label": "implied_loyal",
+        "count": 3,
+        "percent": 75.0,
+        "display": "3 (75.0%)",
+        "smallN": true
+      },
+      {
+        "label": "explicit_no",
+        "count": 1,
+        "percent": 25.0,
+        "display": "1 (25.0%)",
+        "smallN": true
+      }
+    ]
+  },
+  "reviewNote": "This theme retained its AI-generated name after review."
+}

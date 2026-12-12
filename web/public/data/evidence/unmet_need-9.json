@@ -1,0 +1,429 @@
+{
+  "id": "unmet_need-9",
+  "field": "unmet_need",
+  "fieldLabel": "Unmet need",
+  "fieldDescription": "What customers say is missing, unavailable, or poorly handled.",
+  "tone": "gap",
+  "cluster": 9,
+  "name": "Human customer support access and issue resolution",
+  "originalName": "Need direct customer support contact",
+  "definition": "Customers express the need for a direct phone number or way to speak to an actual customer service representative.",
+  "size": 80,
+  "fieldItems": 427,
+  "sharePct": 18.7,
+  "share": "80/427 (18.7%)",
+  "evidenceStrength": "strong",
+  "confidence": "high",
+  "coherent": true,
+  "splitSuggestion": "",
+  "mergedFrom": [
+    2
+  ],
+  "quotes": [
+    {
+      "id": "e1b30d4c214fb0d7",
+      "source_type": "play_store",
+      "text": "option of customer care to call and speak to"
+    },
+    {
+      "id": "eb974ec18a8e230a",
+      "source_type": "app_store",
+      "text": "human customer care"
+    },
+    {
+      "id": "97055c6e0054b82b",
+      "source_type": "play_store",
+      "text": "help chat should better coordinate direct contact between the customer, the technician, and customer care"
+    }
+  ],
+  "splits": {
+    "source_type": {
+      "app_store": {
+        "count": 28,
+        "percent": 35.0,
+        "display": "28 (35.0%)"
+      },
+      "play_store": {
+        "count": 29,
+        "percent": 36.2,
+        "display": "29 (36.2%)"
+      },
+      "reddit": {
+        "count": 7,
+        "percent": 8.8,
+        "display": "7 (8.8%)",
+        "flag": "small n"
+      },
+      "youtube": {
+        "count": 16,
+        "percent": 20.0,
+        "display": "16 (20.0%)"
+      }
+    },
+    "star_band": {
+      "1-2": {
+        "count": 41,
+        "percent": 51.2,
+        "display": "41 (51.2%)"
+      },
+      "3": {
+        "count": 8,
+        "percent": 10.0,
+        "display": "8 (10.0%)",
+        "flag": "small n"
+      },
+      "4-5": {
+        "count": 8,
+        "percent": 10.0,
+        "display": "8 (10.0%)",
+        "flag": "small n"
+      },
+      "not_rated": {
+        "count": 23,
+        "percent": 28.8,
+        "display": "23 (28.8%)"
+      }
+    },
+    "category": {
+      "ac_service": {
+        "count": 3,
+        "percent": 3.8,
+        "display": "3 (3.8%)",
+        "flag": "small n"
+      },
+      "appliance_repair": {
+        "count": 17,
+        "percent": 21.2,
+        "display": "17 (21.2%)"
+      },
+      "deep_clean": {
+        "count": 4,
+        "percent": 5.0,
+        "display": "4 (5.0%)",
+        "flag": "small n"
+      },
+      "electrical": {
+        "count": 1,
+        "percent": 1.2,
+        "display": "1 (1.2%)",
+        "flag": "small n"
+      },
+      "other": {
+        "count": 7,
+        "percent": 8.8,
+        "display": "7 (8.8%)",
+        "flag": "small n"
+      },
+      "plumbing": {
+        "count": 5,
+        "percent": 6.2,
+        "display": "5 (6.2%)",
+        "flag": "small n"
+      },
+      "salon": {
+        "count": 3,
+        "percent": 3.8,
+        "display": "3 (3.8%)",
+        "flag": "small n"
+      },
+      "unknown": {
+        "count": 40,
+        "percent": 50.0,
+        "display": "40 (50.0%)"
+      }
+    },
+    "rebooked": {
+      "no": {
+        "count": 26,
+        "percent": 32.5,
+        "display": "26 (32.5%)"
+      },
+      "unclear": {
+        "count": 53,
+        "percent": 66.2,
+        "display": "53 (66.2%)"
+      },
+      "yes": {
+        "count": 1,
+        "percent": 1.2,
+        "display": "1 (1.2%)",
+        "flag": "small n"
+      }
+    },
+    "rebook_evidence": {
+      "explicit_no": {
+        "count": 25,
+        "percent": 31.2,
+        "display": "25 (31.2%)"
+      },
+      "explicit_yes": {
+        "count": 1,
+        "percent": 1.2,
+        "display": "1 (1.2%)",
+        "flag": "small n"
+      },
+      "implied_churn": {
+        "count": 1,
+        "percent": 1.2,
+        "display": "1 (1.2%)",
+        "flag": "small n"
+      },
+      "not_mentioned": {
+        "count": 53,
+        "percent": 66.2,
+        "display": "53 (66.2%)"
+      }
+    }
+  },
+  "sourceSplits": [
+    {
+      "label": "play_store",
+      "count": 29,
+      "percent": 36.2,
+      "display": "29 (36.2%)",
+      "smallN": false
+    },
+    {
+      "label": "app_store",
+      "count": 28,
+      "percent": 35.0,
+      "display": "28 (35.0%)",
+      "smallN": false
+    },
+    {
+      "label": "youtube",
+      "count": 16,
+      "percent": 20.0,
+      "display": "16 (20.0%)",
+      "smallN": false
+    },
+    {
+      "label": "reddit",
+      "count": 7,
+      "percent": 8.8,
+      "display": "7 (8.8%)",
+      "smallN": true
+    }
+  ],
+  "starSplits": [
+    {
+      "label": "1-2",
+      "count": 41,
+      "percent": 51.2,
+      "display": "41 (51.2%)",
+      "smallN": false
+    },
+    {
+      "label": "not_rated",
+      "count": 23,
+      "percent": 28.8,
+      "display": "23 (28.8%)",
+      "smallN": false
+    },
+    {
+      "label": "3",
+      "count": 8,
+      "percent": 10.0,
+      "display": "8 (10.0%)",
+      "smallN": true
+    },
+    {
+      "label": "4-5",
+      "count": 8,
+      "percent": 10.0,
+      "display": "8 (10.0%)",
+      "smallN": true
+    }
+  ],
+  "topSource": {
+    "label": "play_store",
+    "count": 29,
+    "percent": 36.2,
+    "display": "29 (36.2%)",
+    "smallN": false
+  },
+  "topStarBand": {
+    "label": "1-2",
+    "count": 41,
+    "percent": 51.2,
+    "display": "41 (51.2%)",
+    "smallN": false
+  },
+  "evidenceFile": "evidence/unmet_need-9.json",
+  "limitation": "Public posts over-represent bad experiences, and silent churners leave no trace. Treat these clusters as patterns in public text, not population estimates.",
+  "generatedAt": "2026-12-03T05:13:17.402203+00:00",
+  "allSplits": {
+    "source_type": [
+      {
+        "label": "play_store",
+        "count": 29,
+        "percent": 36.2,
+        "display": "29 (36.2%)",
+        "smallN": false
+      },
+      {
+        "label": "app_store",
+        "count": 28,
+        "percent": 35.0,
+        "display": "28 (35.0%)",
+        "smallN": false
+      },
+      {
+        "label": "youtube",
+        "count": 16,
+        "percent": 20.0,
+        "display": "16 (20.0%)",
+        "smallN": false
+      },
+      {
+        "label": "reddit",
+        "count": 7,
+        "percent": 8.8,
+        "display": "7 (8.8%)",
+        "smallN": true
+      }
+    ],
+    "star_band": [
+      {
+        "label": "1-2",
+        "count": 41,
+        "percent": 51.2,
+        "display": "41 (51.2%)",
+        "smallN": false
+      },
+      {
+        "label": "not_rated",
+        "count": 23,
+        "percent": 28.8,
+        "display": "23 (28.8%)",
+        "smallN": false
+      },
+      {
+        "label": "3",
+        "count": 8,
+        "percent": 10.0,
+        "display": "8 (10.0%)",
+        "smallN": true
+      },
+      {
+        "label": "4-5",
+        "count": 8,
+        "percent": 10.0,
+        "display": "8 (10.0%)",
+        "smallN": true
+      }
+    ],
+    "category": [
+      {
+        "label": "unknown",
+        "count": 40,
+        "percent": 50.0,
+        "display": "40 (50.0%)",
+        "smallN": false
+      },
+      {
+        "label": "appliance_repair",
+        "count": 17,
+        "percent": 21.2,
+        "display": "17 (21.2%)",
+        "smallN": false
+      },
+      {
+        "label": "other",
+        "count": 7,
+        "percent": 8.8,
+        "display": "7 (8.8%)",
+        "smallN": true
+      },
+      {
+        "label": "plumbing",
+        "count": 5,
+        "percent": 6.2,
+        "display": "5 (6.2%)",
+        "smallN": true
+      },
+      {
+        "label": "deep_clean",
+        "count": 4,
+        "percent": 5.0,
+        "display": "4 (5.0%)",
+        "smallN": true
+      },
+      {
+        "label": "ac_service",
+        "count": 3,
+        "percent": 3.8,
+        "display": "3 (3.8%)",
+        "smallN": true
+      },
+      {
+        "label": "salon",
+        "count": 3,
+        "percent": 3.8,
+        "display": "3 (3.8%)",
+        "smallN": true
+      },
+      {
+        "label": "electrical",
+        "count": 1,
+        "percent": 1.2,
+        "display": "1 (1.2%)",
+        "smallN": true
+      }
+    ],
+    "rebooked": [
+      {
+        "label": "unclear",
+        "count": 53,
+        "percent": 66.2,
+        "display": "53 (66.2%)",
+        "smallN": false
+      },
+      {
+        "label": "no",
+        "count": 26,
+        "percent": 32.5,
+        "display": "26 (32.5%)",
+        "smallN": false
+      },
+      {
+        "label": "yes",
+        "count": 1,
+        "percent": 1.2,
+        "display": "1 (1.2%)",
+        "smallN": true
+      }
+    ],
+    "rebook_evidence": [
+      {
+        "label": "not_mentioned",
+        "count": 53,
+        "percent": 66.2,
+        "display": "53 (66.2%)",
+        "smallN": false
+      },
+      {
+        "label": "explicit_no",
+        "count": 25,
+        "percent": 31.2,
+        "display": "25 (31.2%)",
+        "smallN": false
+      },
+      {
+        "label": "explicit_yes",
+        "count": 1,
+        "percent": 1.2,
+        "display": "1 (1.2%)",
+        "smallN": true
+      },
+      {
+        "label": "implied_churn",
+        "count": 1,
+        "percent": 1.2,
+        "display": "1 (1.2%)",
+        "smallN": true
+      }
+    ]
+  },
+  "reviewNote": "This theme was renamed or merged during manual review."
+}

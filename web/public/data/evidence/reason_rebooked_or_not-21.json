@@ -1,0 +1,230 @@
+{
+  "id": "reason_rebooked_or_not-21",
+  "field": "reason_rebooked_or_not",
+  "fieldLabel": "Rebooking reason",
+  "fieldDescription": "The service experience that explains repeat booking or churn.",
+  "tone": "churn",
+  "cluster": 21,
+  "name": "Poor App And Local Parts Used",
+  "originalName": "Poor App And Local Parts Used",
+  "definition": "Customers reported a bad app experience and technicians using local parts that impact device health.",
+  "size": 2,
+  "fieldItems": 311,
+  "sharePct": 0.6,
+  "share": "2/311 (0.6%)",
+  "evidenceStrength": "thin",
+  "confidence": "medium",
+  "coherent": true,
+  "splitSuggestion": "",
+  "mergedFrom": [],
+  "quotes": [
+    {
+      "id": "1cbab777bfb19ac5",
+      "source_type": "play_store",
+      "text": "Bakwas app"
+    },
+    {
+      "id": "9ab578c65fcae442",
+      "source_type": "play_store",
+      "text": "technician uses local parts which impact the health of your device"
+    }
+  ],
+  "splits": {
+    "source_type": {
+      "play_store": {
+        "count": 2,
+        "percent": 100.0,
+        "display": "2 (100.0%)",
+        "flag": "small n"
+      }
+    },
+    "star_band": {
+      "1-2": {
+        "count": 2,
+        "percent": 100.0,
+        "display": "2 (100.0%)",
+        "flag": "small n"
+      },
+      "3": {
+        "count": 0,
+        "percent": 0.0,
+        "display": "0 (0.0%)",
+        "flag": "small n"
+      },
+      "4-5": {
+        "count": 0,
+        "percent": 0.0,
+        "display": "0 (0.0%)",
+        "flag": "small n"
+      },
+      "not_rated": {
+        "count": 0,
+        "percent": 0.0,
+        "display": "0 (0.0%)",
+        "flag": "small n"
+      }
+    },
+    "category": {
+      "electrical": {
+        "count": 1,
+        "percent": 50.0,
+        "display": "1 (50.0%)",
+        "flag": "small n"
+      },
+      "unknown": {
+        "count": 1,
+        "percent": 50.0,
+        "display": "1 (50.0%)",
+        "flag": "small n"
+      }
+    },
+    "rebooked": {
+      "no": {
+        "count": 2,
+        "percent": 100.0,
+        "display": "2 (100.0%)",
+        "flag": "small n"
+      }
+    },
+    "rebook_evidence": {
+      "explicit_no": {
+        "count": 2,
+        "percent": 100.0,
+        "display": "2 (100.0%)",
+        "flag": "small n"
+      }
+    }
+  },
+  "sourceSplits": [
+    {
+      "label": "play_store",
+      "count": 2,
+      "percent": 100.0,
+      "display": "2 (100.0%)",
+      "smallN": true
+    }
+  ],
+  "starSplits": [
+    {
+      "label": "1-2",
+      "count": 2,
+      "percent": 100.0,
+      "display": "2 (100.0%)",
+      "smallN": true
+    },
+    {
+      "label": "3",
+      "count": 0,
+      "percent": 0.0,
+      "display": "0 (0.0%)",
+      "smallN": true
+    },
+    {
+      "label": "4-5",
+      "count": 0,
+      "percent": 0.0,
+      "display": "0 (0.0%)",
+      "smallN": true
+    },
+    {
+      "label": "not_rated",
+      "count": 0,
+      "percent": 0.0,
+      "display": "0 (0.0%)",
+      "smallN": true
+    }
+  ],
+  "topSource": {
+    "label": "play_store",
+    "count": 2,
+    "percent": 100.0,
+    "display": "2 (100.0%)",
+    "smallN": true
+  },
+  "topStarBand": {
+    "label": "1-2",
+    "count": 2,
+    "percent": 100.0,
+    "display": "2 (100.0%)",
+    "smallN": true
+  },
+  "evidenceFile": "evidence/reason_rebooked_or_not-21.json",
+  "limitation": "Public posts over-represent bad experiences, and silent churners leave no trace. Treat these clusters as patterns in public text, not population estimates.",
+  "generatedAt": "2026-12-03T05:13:17.402203+00:00",
+  "allSplits": {
+    "source_type": [
+      {
+        "label": "play_store",
+        "count": 2,
+        "percent": 100.0,
+        "display": "2 (100.0%)",
+        "smallN": true
+      }
+    ],
+    "star_band": [
+      {
+        "label": "1-2",
+        "count": 2,
+        "percent": 100.0,
+        "display": "2 (100.0%)",
+        "smallN": true
+      },
+      {
+        "label": "3",
+        "count": 0,
+        "percent": 0.0,
+        "display": "0 (0.0%)",
+        "smallN": true
+      },
+      {
+        "label": "4-5",
+        "count": 0,
+        "percent": 0.0,
+        "display": "0 (0.0%)",
+        "smallN": true
+      },
+      {
+        "label": "not_rated",
+        "count": 0,
+        "percent": 0.0,
+        "display": "0 (0.0%)",
+        "smallN": true
+      }
+    ],
+    "category": [
+      {
+        "label": "electrical",
+        "count": 1,
+        "percent": 50.0,
+        "display": "1 (50.0%)",
+        "smallN": true
+      },
+      {
+        "label": "unknown",
+        "count": 1,
+        "percent": 50.0,
+        "display": "1 (50.0%)",
+        "smallN": true
+      }
+    ],
+    "rebooked": [
+      {
+        "label": "no",
+        "count": 2,
+        "percent": 100.0,
+        "display": "2 (100.0%)",
+        "smallN": true
+      }
+    ],
+    "rebook_evidence": [
+      {
+        "label": "explicit_no",
+        "count": 2,
+        "percent": 100.0,
+        "display": "2 (100.0%)",
+        "smallN": true
+      }
+    ]
+  },
+  "reviewNote": "This theme retained its AI-generated name after review."
+}

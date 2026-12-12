@@ -1,0 +1,288 @@
+{
+  "generatedAt": "2026-12-03T05:13:17.403139+00:00",
+  "limitation": "Public posts over-represent bad experiences, and silent churners leave no trace. Treat these clusters as patterns in public text, not population estimates.",
+  "opportunities": [
+    {
+      "id": "a01",
+      "title": "Help customers recognize when another home service is needed",
+      "themeId": "need_trigger-4",
+      "field": "need_trigger",
+      "fieldLabel": "Need arises",
+      "themeName": "Need home and kitchen cleaning",
+      "size": 53,
+      "sharePct": 11.8,
+      "evidenceStrength": "strong",
+      "why": "Posts describe household maintenance, cleaning, pest concerns, household help and life events as triggers for seeking home services.",
+      "action": "Customers describe maintenance, cleaning, pest problems, household help, moving and special occasions as reasons to seek services. Help customers connect an existing or anticipated household need with a relevant service, for example through optional maintenance reminders or occasion-based service suggestions. This is about recognizing a genuine need, not creating artificial demand or assuming a fixed service interval.",
+      "quotes": [
+        {
+          "id": "21f30058b869d822",
+          "source_type": "play_store",
+          "text": "kitchen utility and washroom cleaning needed"
+        },
+        {
+          "id": "ec7612ce75082249",
+          "source_type": "youtube",
+          "text": "washroom cleaning"
+        }
+      ],
+      "limitation": "Public posts over-represent bad experiences, and silent churners leave no trace. Treat these clusters as patterns in public text, not population estimates.",
+      "funnelStage": "need_arises",
+      "linkedThemeIds": [
+        "need_trigger-1",
+        "need_trigger-2",
+        "need_trigger-3",
+        "need_trigger-4",
+        "need_trigger-5",
+        "need_trigger-7",
+        "need_trigger-10",
+        "need_trigger-12",
+        "need_trigger-13",
+        "need_trigger-14"
+      ],
+      "linkedThemeCount": 10
+    },
+    {
+      "id": "a02",
+      "title": "Make it easy to return to a previously successful service",
+      "themeId": "reason_rebooked_or_not-11",
+      "field": "reason_rebooked_or_not",
+      "fieldLabel": "Recall app",
+      "themeName": "Excellent and professional service quality",
+      "size": 20,
+      "sharePct": 6.4,
+      "evidenceStrength": "moderate",
+      "why": "Customers describe excellent and professional service experiences among their reasons for rebooking or not rebooking.",
+      "action": "Customers praise skilled and professional work. Make successful past service experiences easy to retrieve when a new need arises, for example through booking history, saved service details or a repeat-booking entry point. This is about recalling and returning to the app based on prior satisfaction, not promising the same professional or offering loyalty rewards.",
+      "quotes": [
+        {
+          "id": "04a65a0dbe6a88b0",
+          "source_type": "play_store",
+          "text": "she did excellent work"
+        },
+        {
+          "id": "3ff1fcb63d1e4039",
+          "source_type": "app_store",
+          "text": "service has been excellent throughout"
+        }
+      ],
+      "limitation": "Public posts over-represent bad experiences, and silent churners leave no trace. Treat these clusters as patterns in public text, not population estimates.",
+      "funnelStage": "recall_app",
+      "linkedThemeIds": [
+        "reason_rebooked_or_not-11"
+      ],
+      "linkedThemeCount": 1
+    },
+    {
+      "id": "a03",
+      "title": "Help customers find the right service and see available booking options",
+      "themeId": "unmet_need-6",
+      "field": "unmet_need",
+      "fieldLabel": "Find and start booking",
+      "themeName": "Unavailable Time Slots And Booking Issues",
+      "size": 41,
+      "sharePct": 9.6,
+      "evidenceStrength": "strong",
+      "why": "Posts describe missing service options, unavailable time slots, technician availability and location-related barriers to booking.",
+      "action": "Customers report missing service options, unavailable appointment slots and services not offered in their location. Help them identify the appropriate service for their task and understand which services and slots are actually available at their address before investing effort in booking. This does not assume new services, additional professionals or expanded geographic coverage.",
+      "quotes": [
+        {
+          "id": "f96cef393ec79c3f",
+          "source_type": "app_store",
+          "text": "there wont be any slots to reschedule"
+        },
+        {
+          "id": "15a8af2d7c8805ab",
+          "source_type": "play_store",
+          "text": "time slots not available for 2 days"
+        }
+      ],
+      "limitation": "Public posts over-represent bad experiences, and silent churners leave no trace. Treat these clusters as patterns in public text, not population estimates.",
+      "funnelStage": "find_and_start_booking",
+      "linkedThemeIds": [
+        "reason_rebooked_or_not-18",
+        "unmet_need-6",
+        "unmet_need-8",
+        "unmet_need-11"
+      ],
+      "linkedThemeCount": 4
+    },
+    {
+      "id": "a04",
+      "title": "Make service inclusions, exclusions and charges clear before booking",
+      "themeId": "unmet_need-1",
+      "field": "unmet_need",
+      "fieldLabel": "Find and start booking",
+      "themeName": "Transparent and reasonable pricing",
+      "size": 53,
+      "sharePct": 12.4,
+      "evidenceStrength": "strong",
+      "why": "Customers describe unclear service inclusions and policies, missing materials, hidden costs and excessive service charges.",
+      "action": "Customers report unclear service descriptions, missing materials, unexpected charges and concerns about high prices. Help them understand the tasks included, what is excluded, whether materials are supplied or charged separately, and the applicable charges and policies before confirming. The opportunity is informed choice and fewer surprises, not cheaper prices or discounts.",
+      "quotes": [
+        {
+          "id": "56e53474b11dfdae",
+          "source_type": "app_store",
+          "text": "fair pricing"
+        },
+        {
+          "id": "f08248676f1a6b62",
+          "source_type": "app_store",
+          "text": "pricing clarity for items"
+        }
+      ],
+      "limitation": "Public posts over-represent bad experiences, and silent churners leave no trace. Treat these clusters as patterns in public text, not population estimates.",
+      "funnelStage": "find_and_start_booking",
+      "linkedThemeIds": [
+        "unmet_need-1",
+        "unmet_need-3",
+        "unmet_need-13",
+        "reason_rebooked_or_not-12"
+      ],
+      "linkedThemeCount": 4
+    },
+    {
+      "id": "a05",
+      "title": "Give customers visibility and control when bookings are delayed, cancelled or rescheduled",
+      "themeId": "reason_rebooked_or_not-8",
+      "field": "reason_rebooked_or_not",
+      "fieldLabel": "Booking completes cleanly",
+      "themeName": "Service non-arrival, unavailable slots and poor communication",
+      "size": 32,
+      "sharePct": 10.3,
+      "evidenceStrength": "strong",
+      "why": "Customers report cancellations, delays and non-arrival while asking for timely schedule updates and approval before rescheduling.",
+      "action": "Customers report late arrivals, no-shows, last-minute cancellations and repeated rescheduling. Help them see the current booking status, receive timely updates about known changes and choose or approve available rescheduling options rather than being left uncertain. This addresses customer communication and recovery options, not professional allocation or punctuality management.",
+      "quotes": [
+        {
+          "id": "e8a0743846d4a1f1",
+          "source_type": "play_store",
+          "text": "professional did not show up"
+        },
+        {
+          "id": "eb974ec18a8e230a",
+          "source_type": "app_store",
+          "text": "professional did not came"
+        }
+      ],
+      "limitation": "Public posts over-represent bad experiences, and silent churners leave no trace. Treat these clusters as patterns in public text, not population estimates.",
+      "funnelStage": "booking_completes_cleanly",
+      "linkedThemeIds": [
+        "post_service_expectation-1",
+        "post_service_expectation-7",
+        "reason_rebooked_or_not-3",
+        "reason_rebooked_or_not-8",
+        "reason_rebooked_or_not-24"
+      ],
+      "linkedThemeCount": 5
+    },
+    {
+      "id": "a06",
+      "title": "Help customers check that promised work is completed properly and report problems",
+      "themeId": "reason_rebooked_or_not-0",
+      "field": "reason_rebooked_or_not",
+      "fieldLabel": "Booking completes cleanly",
+      "themeName": "Unprofessional conduct, service refusal and technician misconduct",
+      "size": 29,
+      "sharePct": 9.3,
+      "evidenceStrength": "moderate",
+      "why": "Customers describe incomplete or failed work, misconduct and damage while expecting thorough technical service, timely completion and cleanup.",
+      "action": "Customers describe incomplete repairs, poor cleanup, damage and unprofessional conduct, alongside expectations of thorough technical work. Help customers review the promised scope, confirm observable completion and document or report missing work, damage or conduct concerns before or at service closure. Customer verification must not substitute for professional technical or safety checks, training or performance management.",
+      "quotes": [
+        {
+          "id": "cd098fec5fb6d3ac",
+          "source_type": "app_store",
+          "text": "They assign terrible professionals and on cancellation, they charge customers without any service"
+        },
+        {
+          "id": "4fd47678d98fe270",
+          "source_type": "play_store",
+          "text": "they send non professional and don't do work"
+        }
+      ],
+      "limitation": "Public posts over-represent bad experiences, and silent churners leave no trace. Treat these clusters as patterns in public text, not population estimates.",
+      "funnelStage": "booking_completes_cleanly",
+      "linkedThemeIds": [
+        "post_service_expectation-2",
+        "post_service_expectation-4",
+        "post_service_expectation-5",
+        "reason_rebooked_or_not-0",
+        "reason_rebooked_or_not-10",
+        "reason_rebooked_or_not-19",
+        "reason_rebooked_or_not-20"
+      ],
+      "linkedThemeCount": 7
+    },
+    {
+      "id": "a07",
+      "title": "Make it easier to reach human support and resolve recurring faults or warranty issues",
+      "themeId": "unmet_need-9",
+      "field": "unmet_need",
+      "fieldLabel": "Post-service follow-up",
+      "themeName": "Human customer support access and issue resolution",
+      "size": 80,
+      "sharePct": 18.7,
+      "evidenceStrength": "strong",
+      "why": "Posts describe inaccessible customer support, failed repairs or recurring faults, and concerns about warranty duration and fulfilment.",
+      "action": "Customers report difficulty reaching a real support representative, recurring faults, short warranties and unfulfilled warranty claims. Help customers find the appropriate support route, understand existing warranty eligibility, submit a claim or complaint and track its progress after the service. This improves access and visibility without assuming extended warranties, additional support staffing or guaranteed resolution.",
+      "quotes": [
+        {
+          "id": "e1b30d4c214fb0d7",
+          "source_type": "play_store",
+          "text": "option of customer care to call and speak to"
+        },
+        {
+          "id": "eb974ec18a8e230a",
+          "source_type": "app_store",
+          "text": "human customer care"
+        }
+      ],
+      "limitation": "Public posts over-represent bad experiences, and silent churners leave no trace. Treat these clusters as patterns in public text, not population estimates.",
+      "funnelStage": "post_service_follow_up",
+      "linkedThemeIds": [
+        "post_service_expectation-6",
+        "reason_rebooked_or_not-2",
+        "reason_rebooked_or_not-6",
+        "reason_rebooked_or_not-10",
+        "reason_rebooked_or_not-25",
+        "unmet_need-9",
+        "unmet_need-10",
+        "unmet_need-12"
+      ],
+      "linkedThemeCount": 8
+    },
+    {
+      "id": "a08",
+      "title": "Help customers understand and track refunds, cancellations and financial disputes",
+      "themeId": "unmet_need-5",
+      "field": "unmet_need",
+      "fieldLabel": "Post-service follow-up",
+      "themeName": "Refunds and cancellations processing issues",
+      "size": 26,
+      "sharePct": 6.1,
+      "evidenceStrength": "moderate",
+      "why": "Customers describe financial loss, cancellation and refund processing problems, and expectations of timely financial resolution.",
+      "action": "Customers describe financial losses and delayed or missing refunds after incomplete or cancelled services. Help customers understand the existing refund and cancellation rules, submit a financial dispute with relevant booking details, and see its current status and next steps. This is about transparency and navigation of existing remedies, not introducing new compensation, cashback or refund entitlements.",
+      "quotes": [
+        {
+          "id": "5665d595d2d85bdd",
+          "source_type": "play_store",
+          "text": "refund the amount"
+        },
+        {
+          "id": "fde4751a58038e58",
+          "source_type": "play_store",
+          "text": "proper refund procedure"
+        }
+      ],
+      "limitation": "Public posts over-represent bad experiences, and silent churners leave no trace. Treat these clusters as patterns in public text, not population estimates.",
+      "funnelStage": "post_service_follow_up",
+      "linkedThemeIds": [
+        "post_service_expectation-8",
+        "reason_rebooked_or_not-15",
+        "unmet_need-5"
+      ],
+      "linkedThemeCount": 3
+    }
+  ]
+}

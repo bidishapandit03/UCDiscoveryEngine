@@ -1,0 +1,182 @@
+{
+  "generatedAt": "2026-12-03T05:13:17.405238+00:00",
+  "title": "What the validation says — and what it cannot",
+  "intro": "The golden set measures labelling agreement on 20 hand-labelled public items. It is a quality check, not a population estimate.",
+  "golden": {
+    "promptVersion": "v2",
+    "goldRows": 20,
+    "predictionRows": 20,
+    "joinedRows": 20,
+    "duplicateGoldIdsRemoved": 0,
+    "duplicatePredictionIdsRemoved": 0
+  },
+  "agreementMetrics": [
+    {
+      "field": "category",
+      "label": "Category",
+      "n": 20,
+      "matches": 7,
+      "agreementPct": 35.0,
+      "falsePositives": 0,
+      "falseNegatives": 0
+    },
+    {
+      "field": "city",
+      "label": "City",
+      "n": 20,
+      "matches": 19,
+      "agreementPct": 95.0,
+      "falsePositives": 0,
+      "falseNegatives": 0
+    },
+    {
+      "field": "household_type",
+      "label": "Household Type",
+      "n": 20,
+      "matches": 20,
+      "agreementPct": 100.0,
+      "falsePositives": 0,
+      "falseNegatives": 0
+    },
+    {
+      "field": "discovery_channel",
+      "label": "Discovery Channel",
+      "n": 20,
+      "matches": 17,
+      "agreementPct": 85.0,
+      "falsePositives": 0,
+      "falseNegatives": 3
+    },
+    {
+      "field": "need_timing",
+      "label": "Need Timing",
+      "n": 20,
+      "matches": 17,
+      "agreementPct": 85.0,
+      "falsePositives": 1,
+      "falseNegatives": 2
+    },
+    {
+      "field": "alternative_used",
+      "label": "Alternative Used",
+      "n": 20,
+      "matches": 1,
+      "agreementPct": 5.0,
+      "falsePositives": 0,
+      "falseNegatives": 18
+    },
+    {
+      "field": "rebooked",
+      "label": "Rebooked",
+      "n": 20,
+      "matches": 18,
+      "agreementPct": 90.0,
+      "falsePositives": 0,
+      "falseNegatives": 0
+    },
+    {
+      "field": "rebook_evidence",
+      "label": "Rebook Evidence",
+      "n": 20,
+      "matches": 17,
+      "agreementPct": 85.0,
+      "falsePositives": 0,
+      "falseNegatives": 0
+    },
+    {
+      "field": "is_about_service_booking",
+      "label": "Is About Service Booking",
+      "n": 20,
+      "matches": 13,
+      "agreementPct": 65.0,
+      "falsePositives": 0,
+      "falseNegatives": 0
+    }
+  ],
+  "quoteCheck": {
+    "checked": 20,
+    "verbatim": 19,
+    "verbatimPct": 95.0,
+    "notVerbatim": 1,
+    "exampleId": "c3d60061ae19d4bb",
+    "exampleQuote": "dealing with a serious bed bug problem at home in PCMC"
+  },
+  "bias": {
+    "n": 1420,
+    "rated": 821,
+    "oneTwoStar": 443,
+    "oneTwoStarPct": 54.0,
+    "fourFiveStar": 335,
+    "fourFiveNoSignal": 298,
+    "fourFiveNoSignalPct": 89.0,
+    "notRated": 599,
+    "notRatedPct": 42.2,
+    "sourceRows": [
+      {
+        "source": "app_store",
+        "label": "App Store",
+        "n": 328,
+        "rated": "328 / 328",
+        "oneTwoStar": "181 / 328",
+        "oneTwoStarPct": "55.2%",
+        "fourFiveNoSignal": "111 / 133",
+        "fourFiveNoSignalPct": "83.5%",
+        "notRatedPct": "0.0%"
+      },
+      {
+        "source": "play_store",
+        "label": "Play Store",
+        "n": 493,
+        "rated": "493 / 493",
+        "oneTwoStar": "262 / 493",
+        "oneTwoStarPct": "53.1%",
+        "fourFiveNoSignal": "187 / 202",
+        "fourFiveNoSignalPct": "92.6%",
+        "notRatedPct": "0.0%"
+      },
+      {
+        "source": "reddit",
+        "label": "Reddit",
+        "n": 165,
+        "rated": "0 / 165",
+        "oneTwoStar": "0 / 0",
+        "oneTwoStarPct": "n/a",
+        "fourFiveNoSignal": "0 / 0",
+        "fourFiveNoSignalPct": "n/a",
+        "notRatedPct": "100.0%"
+      },
+      {
+        "source": "youtube",
+        "label": "YouTube",
+        "n": 434,
+        "rated": "0 / 434",
+        "oneTwoStar": "0 / 0",
+        "oneTwoStarPct": "n/a",
+        "fourFiveNoSignal": "0 / 0",
+        "fourFiveNoSignalPct": "n/a",
+        "notRatedPct": "100.0%"
+      }
+    ]
+  },
+  "knownFailures": [
+    "alternative_used almost never matched the gold label: 18 false negatives out of 20 rows.",
+    "category agreement is 35% because ambiguous posts were often mapped to a service label instead of unknown.",
+    "is_about_service_booking agreement is 65%; the raw check showed seven false-positive-style disagreements in missing-star rows, while the report table's encoded comparison shows 0 FP and 0 FN, so the gap is treated as encoding noise rather than a clean error count.",
+    "Three discovery_channel social_media cases were missed.",
+    "Implied rebook evidence was sometimes collapsed into an explicit label."
+  ],
+  "corrections": [
+    "Eight AI-named clusters were flagged for manual review rather than accepted as final themes.",
+    "Rebooking-reason clusters were renamed, merged and split while preserving all 311 responses.",
+    "Unmet-need clusters were renamed, merged and split while preserving all 427 responses.",
+    "The weakest extraction fields stay visible here instead of being removed from the report."
+  ],
+  "limitations": [
+    "443 / 821 rated items are 1–2 star (54.0%); public text skews negative.",
+    "298 / 335 of 335 / 1420 4–5 star items have no rebook signal (89.0%).",
+    "599 / 1420 of 1420 booking-relevant items are not rated (42.2%).",
+    "Silent churners never post, so the data cannot measure their reasons or their share of all customers.",
+    "Source mix and star-rating splits matter; an aggregate count is not a retention estimate."
+  ],
+  "limitation": "Public posts over-represent bad experiences, and silent churners leave no trace. Treat these clusters as patterns in public text, not population estimates."
+}

@@ -1,0 +1,451 @@
+id,cluster,distance_to_centroid,text
+028cbc1ffaa53078,6,1.0019851,legs were completely exhausted and sore
+9b5f0bdf5fc64158,12,0.9201375,everyday challenges
+a6d4d8c787477a96,8,0.9659918,beauty services cancelled twice
+b7544703387a8126,6,0.9294779,drum was not rotating
+cdd3df3dc4c409bb,4,0.53766006,house cleaning tasks
+b33e4476037a2efe,0,0.8167941,faulty product delivered
+7f31081ca4bdd655,6,0.95308423,battery backup is completely useless
+49773ec1fded07e9,4,0.7853133,cleaning person spilled over excess cleaning acid over the bathroom tiles
+7ce52300902dd33a,6,0.9686596,pain and cramps
+f08248676f1a6b62,6,0.8657718,squeaky/ wobbly chair repair
+9ac1e8b67c6032a8,5,0.7521419,water is not came
+237f9fbc3a636f77,7,0.73589236,having guests
+35d57dac1e2c9655,8,0.7249142,delay in service
+71393be38f4224b4,8,0.8591196,Computer support service does not even understand the problem
+fd5843b59e9af0eb,8,0.7540962,Insta Help service getting cancelled at the last minute
+b982b8b0e289501f,8,0.8743477,spa booking booked in advance
+ec0ea7fa5ebd389c,8,0.83259434,technician dint even knw the service details
+de88c2cd6a4b05aa,8,0.7652255,professional booked was getting very delayed
+1488610ac9831b86,4,0.5582542,kitchen cleaning service
+6ec3f839089f7dea,0,0.84445494,purchased a 3-day package
+ec1a443d53b9238c,8,0.65886813,booked the wrong service
+84dc9e01bf2ffa82,13,0.61012787,serviced 3 ACs
+ef2186095bfdf86c,8,0.93765223,output TDS was high
+d228c1e0799f23ad,0,0.84214616,installation is required
+622528a0e494aa6d,8,0.9650578,overcharged me for a spare part 10x off the app
+8400806da29e4d98,6,0.8115546,electrical problem
+f6638f327124c24a,8,0.8613594,geyser service and uninstalation
+d4543b84dedcc2b3,4,0.8041077,requirement or have only one washroom
+968224ec88cee274,8,0.80528194,needed customer support
+5133c7b84ca09725,8,0.8355282,app shows exact 6 pm slot and till now no professional showed up
+a25ca52b0c31ff85,4,0.7504193,need deep cleaning of the chairs
+31f923a54edf598b,8,0.9136087,partner did not arrive on time
+a06d1e3478bad40a,4,0.6230533,bathroom cleaning
+134dd6b3d125b7e7,5,0.6257508,washing machine water inlet problem
+2473e45bdfa7e855,3,0.7212883,electrical and plumbing issue
+f1f0f93126e4b295,8,0.7808673,booked a package for 3 services but was provided only 1 service
+45390975b595441d,13,0.5305934,AC repair and service needed
+a3e7e9efc2baf597,6,0.86000335,persistent beeping sound on my purifier
+76d80250c827920d,6,0.9876622,filter order placed
+b6415ab9895206d3,4,0.8129604,looking for sofa cleaning
+b0fdd73b153695ee,8,0.855282,needed immediate assistance
+2e2275508068a321,3,0.8320141,wanted the handles of a wooden cupboard changed
+db809ec47f59a4ea,0,0.8446517,buy UC insta help package
+da09e2a7c055cc9e,0,0.85577047,Purchased smart ultra door lock
+5574bb3722b07c63,3,0.7041551,carpenter work needed
+cce4dd690deb494e,14,0.8063088,Money stolen in my house when AC shifting was going on
+b7ccef0f7b809afe,4,0.8182964,kitchen tile grouting needed
+231e1e36544bf84c,6,0.9566601,auto shifted to next day
+cb904c7437038d32,11,0.81895524,refrigerator leakage issue
+9401da3cff57ccf1,13,0.53850085,AC servicing needed
+466ebcebe764a667,5,0.72253567,purchased the M3 Pro water purifier
+11c2de2b86ade812,5,0.7735639,jet water cleaning
+2217f9387d4cd468,0,0.843187,Purchased a smart lock
+2b87457e555532e9,5,0.5960271,water filter issue
+7dff035218e7a3ce,5,0.54416883,Ordered a water purifier
+c558a0c3ca12f697,4,0.76375103,oven cleaning
+4fb923152605685a,0,0.8867752,door lock received but installation pending
+4caa80bf4512afc9,4,0.6520527,washing machine deep cleaning
+d2cbdc6a356c7dd7,12,0.9190724,don't have time
+7cb8a88c5bad009f,4,0.71289575,booked full deep cleaning service
+4da43b0c8c88fa48,8,0.8406398,rescheduling or reassigning a booking planned 3 days before
+84e397e069a8837e,1,0.60288537,Not getting in morning any maid
+671598009494db4d,8,0.7958222,last minute booking cancelled
+f0dce798887220c2,5,0.67268324,bought a native water purifier
+6a921fd0466b4add,8,0.8560916,cleaning appointments the worker cancelled
+2c8f55980e45ebf8,0,0.83381313,M1X Purifier Still Not Installed
+4f7af746e4078971,6,0.94892544,root touch-up
+e69a3e36876c8b04,11,0.6264729,water pipe leakage
+4e009d6772ffbeed,7,0.93539286,society team visited and offered services
+cba0edecc7a88669,5,0.625295,Native M2 Pro water purifier was delivered
+0fe97d05c2392ee6,3,0.73730004,needed a carpenter
+27cee9a3fdcf40c7,8,0.7038757,service was either unavailable or not getting professional on time
+0d2342e065533829,6,0.9012761,laptop showed signs of its problems
+6f251035fd451de4,7,0.7919697,Diwali festive season
+737e91e2c0908b3e,6,0.88619804,laptop was not broken from 3 years I did not had time to fix it
+3d8880397abd3e2f,13,0.5868959,AC cleaning done
+f96cef393ec79c3f,0,0.91317827,proffessional is not available
+b44e81fae8c45930,11,1.0114924,technicians charging higher quotes
+d57e3cd7e45f20b2,14,0.90061176,had to travel
+9ef7ec95148b5a01,12,0.97879404,geyser is 3 years old
+00455c7c46c9f4b8,6,0.78384346,Ro purifier stopped working
+ffe6149cb7dc1350,6,0.87885463,bed bug issue
+a005773812e4f683,0,0.92399067,prepayment of 170 / for onstage but it’s not showing in app nor the help arrived
+8192b74c2495bc48,2,0.5936841,apartment pest control service needed
+0ac4a8494ecff05f,4,0.67100704,move-in cleaning
+b74e857ac0d1849c,11,0.72014606,inlet valve issue
+0f9a11cc885ed203,6,0.8784233,fan failed to fix despite charging
+56e53474b11dfdae,5,0.7072398,water is not filling in the commode flush tank
+691ea150a44a130f,0,0.77350706,purchased pack of insta help
+6af434c389f18542,3,0.77312994,"fridge repair, ac repair, fan repair"
+73cf9a941aa7a28b,3,0.69525325,repair
+ebf5f2d6221ed7af,6,0.93083364,first filter change
+14d0131e412746c5,5,0.57850796,water purifier ki service
+80b5d752065a3e54,5,0.8624759,facing problem with motor and sediment filter
+079b0eee0024fc56,11,0.8188922,Geyser Connection Leakage Repair
+8e3070c1641f4809,4,0.72973186,three bathroom cleaning package
+582378ba1af4ee98,4,0.9856147,microwave oven was polite and professional
+781519ca97049d03,4,0.5975802,bathroom cleaning needed
+f6b9dc2bc7465c2c,4,0.812111,Drainage block and Soap holder fitting
+96d4cd3a16e34664,3,0.6555309,Gas Repair and Carpenter service
+15a8af2d7c8805ab,0,0.90672505,instant help needed
+f78e3d0c89c35e16,4,0.7457993,washing machine service
+9f77cb24d03ae0c1,6,0.8279759,problem occurs
+8fb59a5afaf89520,3,0.6397955,appliance repairs
+7f9fc564caa8aa56,8,0.85684246,hired persons cancelled thrice
+20febf43960d7779,6,0.90766966,purifier not working
+b21a8fe25316414c,4,0.8354167,chimney deep clean service
+a8d571c858b7d067,12,0.8333051,urgency
+ea304e02ffafe264,4,0.59119844,deep cleaning needed
+79ee85f4046d886c,8,0.7620334,scheduled bookings but no response from helpers
+712116582a4ddb5b,6,0.94011,mac not working
+0b763cf11e105246,3,0.7390173,repairing already installed inverter
+7697bb7580a38363,0,0.8753024,purchase one purifier
+341acef67cf605eb,10,0.8142606,party makeup
+cadfc307452cca14,8,0.95849425,app picked up a wrong location
+184191fd28ef95bc,14,0.7161462,cannot book a house help
+3b32a3e7b6712650,6,0.86498225,geyser thermostat didn't work
+dd48b82b7190f28a,5,0.7936981,suffering for drinking water
+ea1ffc9c0bd90c38,4,0.5498114,kitchen deep cleaning
+723cecd9c41692b8,5,0.52271587,water was not filling in my purifier tank
+a53b8e0351c6facf,8,0.89592457,need to make a booking for my mother
+1abca6e9770650aa,8,0.8401899,agent messages he can't come for 10 AM booking
+32ff08f9e0187199,0,0.85144985,urgent requirements
+29b3dc0cae5bea02,0,0.7505119,ordered Native M3 pro
+421f067a4ad5ef7e,14,0.91482115,mother board is gone
+2622d1afcda2afba,4,0.83714235,"cleaner throwing attitude, walk off without even start cleaning job"
+b1016ffcb2b471f2,0,0.884245,Got defective Product
+f33effe26c7ffa21,8,0.8547942,AMC company not provide service
+cbc3a428bf47f6bc,3,0.76676,chimney repair
+607be0c87df428dd,0,0.8715525,Tap installation
+b1a48e1375b0b202,3,0.91475743,broken toilet sheet
+755b7e2e82de2e35,8,0.7295598,booked insta service
+84a25dc8584887f5,4,0.7487267,Washing machine repair
+67754b04ad08146f,8,0.8040237,machine was not working properly after the service
+f58597c98d9adc4f,4,0.781978,washing machine issues
+84b7f1143dc7f407,12,0.9020941,different works
+b8a780633deed7b3,8,0.9062705,RO delivered November 8
+1595ba0233916dcf,3,0.8313556,need socket sized hole drilled in wooden table
+36096f7798652ab0,6,0.83809745,fix one switch
+aeef15aaad58d0ac,11,0.9293874,geyser servicing
+929a1c11e8fe5af8,14,0.8201881,theft has taken place in my house
+fc5380e6122d0ddf,5,0.4759005,water purifier problems
+66dad7d50b2c75c0,2,0.49995488,pest control needed
+9b229338b97773f4,6,0.87592846,fixing my HP laptop screen
+2f6a5f4e9aac9bce,11,0.7947411,changing the valve of gas stove from LPG to PNG
+c6d397fc79f9396e,5,0.58877593,water from purifier has been stopped
+b547d65b9510535c,4,0.6526838,deep bathroom cleaning
+8a72f806e397e926,4,0.6784816,clean my bathroom
+60ce0ba2bdd4c0a6,8,0.8463976,emergency service
+4f78ee3b577d1013,5,0.5169974,water purifier service
+89de39d0726dd3c6,14,0.9402478,Sofa bahut ganda ho gaya tha
+6d59f9db6f09e999,6,0.9502045,native filter replacement after two years
+2b75791de36fe4c5,0,0.8460122,purchased a pack with multiple services
+a39ef5c83c8cf709,3,0.70417833,stove repair
+d2efbdee82985c8f,14,0.9479726,install just two small doors
+cd10e1dfdba85279,0,0.74902314,bought native m1
+19b650cd6eddfaa5,2,0.6354697,pest control service was not good
+e7bdb64e4de2e7f5,6,0.9242517,termite problem started again
+093f54ead846547f,8,0.91780394,output TDS was high from the day it was installed
+74951c976aa436a0,13,0.56967217,AC services
+a27a5b7b0f97b45d,7,0.7472167,festive season
+e58cbb1697a7206e,8,0.9784358,issue remains unresolved
+f5ac5b600954edd9,7,0.7111401,diwali
+f1a0f557b77bf6db,5,0.64126396,Native RO water purifier poor performance
+30fdcb37f93b86c7,12,1.0025723,faced two major issues within 1.5 years
+60fb09f67e6300cc,5,0.5647293,water purifier not working properly after one year
+a821529c73adaa9b,8,0.93002963,instant RO checkup
+3bbd0233cad7c8ce,5,0.7107901,purifier sitting idle giving no water
+e8bc71fd1a130a6b,7,0.67347366,festival time
+6a89559a78bd9329,3,0.8177059,"small time jobs like plumbing, electric repaired"
+8e4f6f7e011a372e,8,0.83566993,not provided facility
+389e81ce1b7cac17,4,0.6863273,appliance cleaning for 9th Nov
+b8b0a1b67f57be43,8,1.0028565,minimum order value restriction
+292ebe353b584f60,1,0.61936796,Called for Maid in evening
+9899f57e448fbd89,0,0.8014203,installation
+932e530cb95559ec,6,0.7414428,appliance problem
+1581aec18f78914e,3,0.6847201,carpentry repair service needed
+106abfb103133ebd,6,0.8850989,switch replacement
+714f1b9261df6811,8,0.95270133,connect your RO
+b4cd5fd2783e99a2,14,0.77295166,hastle free of regular house help with unrealistic demands
+085d6aaf0cf8c3f7,8,1.0283734,location is not correctly captured in the app
+90c104fe8c8b6317,3,0.8280404,plumbing services unavailable
+e91ee09501ea085e,14,0.89770675,can't go to the saloon
+6041dcc1762b0c95,0,0.75805223,bought Native M1 Pro
+c03e318e1015f17a,6,1.0078306,joint pain and body discomfort
+a7c42c787f349bf3,6,0.8420713,refrigerator issue
+b704c802b6d7a096,8,0.77867126,issue with the service or product
+588484d8252dee8b,7,0.8459267,inaugural date
+64716e5959f8394b,3,0.63731456,repair needed
+97055c6e0054b82b,0,0.81215584,product issues
+7d2d0c0408e4f5be,7,0.7584008,needed instant booking for festival
+21f30058b869d822,4,0.5074244,kitchen utility and washroom cleaning needed
+409080a2d8889c98,6,0.81165767,filter repair needed
+df4337f7ebd2ec7b,4,0.5931403,full home cleaning
+60eaba4d5ba96813,8,0.88328946,not getting any slots anytime
+88e0f00993e4773b,6,0.8891342,filters don't work
+3c58a2511cd78382,9,0.78872055,diwali aate ge price high kar dete
+7ca7f33d0b5e1175,8,0.9045657,Aquaguard free service
+668abcb2243889e3,6,0.91995823,filter changes
+2deecb2d0e4ce8ff,0,1.0029278,Eureka Forbes filter becoming expensive to change
+ef263f1da585c87e,11,0.8142476,refill gas
+627dcebff25ee664,11,0.721406,gas leakage issue
+0ff80f84da1426c2,5,0.880358,filtered water TDS has dropped to just 7 ppm
+9c804ac0c0ad2f2a,4,0.7784625,diwali cleaning
+56b688760cb6c5d6,6,0.8478741,fix one problem
+1ec3d1f146504f2a,7,0.90126806,Dasara approaching
+3c9a85b2a4c90a61,0,0.75603247,Native M2 Pro RO installation
+9a9a27e643dcab91,7,0.95521575,want to surprise my friend with a spa experience
+d1490f0489f5bd8e,4,0.86719924,kitchen sockets trip the entire house
+e4b3833b838214ac,11,0.8589446,kitchen sockets tripping the entire house when using induction stove
+c52fa63bdfc09836,8,0.9240147,shut down their cook service
+228f2c4668c90a55,5,0.64387196,water purifier suffered a complete breakdown
+b3d3bf8fd9784236,14,0.7776823,moved into a flat
+c65f43e1e5b212da,6,0.81358945,low-pressure switch failed
+73afc8715b71898a,13,0.73468804,have 4 AC units at my home
+235bfa48b601857c,5,0.64755327,water quality issues
+a6cae2f2f1eb313c,3,0.79586726,carpentry work done at home
+99b265d1e1d4979d,14,0.93832403,planning to replace my current Kent RO
+e825edebafe60426,4,0.7816618,outstation students need help with cleaning arranging stuff
+329c109f0d2fc354,4,0.84216154,window that is really dusty and funky from years of no cleaning
+557ab42f49af1cef,4,0.6930607,cupboards cleaned and disinfected cleaning under the kitchen kickboards
+90319487461f140a,2,0.78966194,rats in my apartment
+e1ceeb8faebf9ad5,4,0.650021,looking for at-home cleaning services
+6679e1b4e90f3a03,4,0.8509757,getting unfurnished 3BHK deep-cleaned before next step
+8a84a2f1a8b8e483,5,0.5572462,need suggestions on water purifier
+b47443e3210b7430,4,0.8784505,kitchen window and door are netted
+e21909b6d02e4ac6,8,0.8760466,stopped working from day 2 only
+d09871857e3ba65d,14,0.76155984,small maintenance to be done in my rented flat
+d71b5ad78ccc23d3,10,0.7752168,grooming trimming is always messy
+e412b7cf953e6a58,8,0.79681784,last minute cancellations and no slots available
+7386a4f7e7aeb2cd,5,0.830022,water started tasting weird
+cc0c285ba6fb10b5,13,0.5838953,AC repair issue
+357657c56cc26c6d,10,0.82503957,painting the house
+890da341add2051d,14,0.8495407,moving out
+22437f81a7c33d45,12,0.9770341,cockroaches keep coming back
+fb8d4c0f62c0e7f8,11,0.895784,"voltage fluctuations, the mother board of my 10 year old Siemens washing machine got burnt"
+c70a6a1deb300972,4,0.6959892,looking for recommendations for a reliable deep cleaning service
+5c0c7bc5bfd53546,4,0.6122227,room cleaning
+cd58d100c5c109c8,7,0.90067637,wedding is coming up soon
+4b352c5a879ae50e,8,0.8445662,tired booking from urban company everyday
+d6361a814d0ac973,0,0.7544074,M1 Native RO purchase
+4dc4878e63d43b03,0,0.76579505,bought an M1 Native RO
+8fb024a8fb4c7a90,5,0.70881164,renewal of my AMC for Urban Company water purifier
+591ef4bfccdec5d8,0,0.9354007,Urban Company technician visited my flat yesterday for an installation
+293ea2c01237b367,1,0.8669354,ex maid went to her village and never came back
+865188fb6f2a64e7,9,0.8663493,friend's shaadi
+0fa28d4c61c0cd0c,13,0.7627199,ac issue isn't fixed
+ce1edcc0440f0e8a,10,0.92239827,want to get massaged by a man
+007710982898df5f,10,0.7616529,considering booking a haircut
+18725210970eec00,2,0.78128695,plague
+20efd1445d5b69ac,10,0.7932014,want to be hairless
+a5807accdc9aa1cd,10,0.7599362,brazillian waxing
+48f231cea60335f8,6,0.8680723,port got loose and now it stops turning on
+894845384987c6b8,11,0.7717179,scroaching heat leakage of gases
+a1c0471901395fc9,10,0.63958657,waxing
+6875ff225cfe24ed,0,0.9287221,haven't used UrbanClap before
+a06dc5c9ec8dd8c0,14,0.9293204,bought furniture from Amazon
+4c2290175dd4f6a5,10,0.6927457,painting job
+75a5589448974418,10,0.6465608,want to wax
+c77dab01b2794341,12,0.8848932,get the baby lizard out
+a6406e691d855233,10,0.91990787,postpartum skincare
+49972e24cc5dea54,3,0.8829623,plumber near me
+2a8444a6f089fac8,11,0.781813,"internal pipe, body, and motor cleaned of oil and grime"
+cd38f07d930b5896,6,0.8591177,TV completely stopped turning on
+bba08b4af2f50498,6,0.7881932,completely stopped turning on
+d42e09573c35f8d5,6,0.8185548,stopped cooling
+5f7d9781f053502b,5,0.87955606,repair/change the shower arm holder and flash tank
+69f5d2e0f9180692,6,0.8907716,outdoor unit is not working
+46be440e84bf35c3,6,0.82682586,airconditioner was working fine and suddenly at around midnight it just turned off
+8cc1b96c85de6790,12,0.73430437,edapally
+d807023d50367fed,4,0.7419565,Require a cleaning service hourly basis
+b4cf07693d4ecd24,10,0.78755057,painting my home
+392096e44a2c1ce9,11,0.81701636,all gas drained
+a343d8b250033412,12,0.8973894,cockroach
+c3d60061ae19d4bb,14,0.8645945,bed bug problem at home
+a3ce050f75f88ebb,3,0.914539,help relieve some work stress
+9834bb03cf106b71,13,0.44238502,AC maintenance
+42f25f10537a4bce,10,0.7963641,body scrubs and mask treatments
+a5afd39609ed9aac,4,0.7109917,looking out for hourly based cleaning service
+109d10651f213f22,8,0.7804306,poor experiences with local service providers
+39403d7980f09272,10,0.88901716,tenant damaged wall painting
+d5cce717334dc8e8,13,0.7366481,2 ACs to install
+cba06800dbcabe3b,4,0.67172414,need a maid or professional service to wash my dishes and clean my house
+a151b56288c22238,14,0.7085226,house help have straight-up vanished
+44fae324a839a0ad,0,0.7581295,installation afer home vist
+012c37da4f3b5437,1,0.5402243,maids not available
+8cd8424b0af513f1,7,0.8855826,friend wife is due
+4d434968197a256b,4,0.72151476,cleaning fan
+15aad600073d0aca,4,0.75351524,cleaning suggestions for chair
+c95d0255f8d642dd,1,0.65013707,never got a maid
+a20f3f614886c18c,1,0.4436175,want maid
+07463040e82a5264,1,0.458868,want maid for home
+e3a8ff81902584b1,1,0.56376755,regular maida take leave
+ec7612ce75082249,4,0.51075596,washroom cleaning
+891d843d41d16d3e,14,0.78007555,No househelp is available
+135e721ccc7e8f22,1,0.5284951,maid not allotted
+2b00eada49677f2d,9,0.7055016,booking ke liye pahle pronto acount me paise daalna hota
+4615b4b43cd7d2d7,0,0.8440963,to put it up for sale
+622df9b1c6064254,0,0.78860366,bought it
+e477a2f767729653,0,0.97467566,prices like this encourage me to buy steam cleaners
+bfb9868f94203620,14,0.80041564,selling a home
+bdebf23b1b0c1ef4,4,0.72571135,apartment cleaning was exhausting
+4979b918db24d3f2,6,0.9408252,allergy sufferer
+49f35c38f8f18168,4,0.6857529,Cleaning takes a lot of time and effort
+db9bcec4c0b5f614,4,0.58114827,needed to deep clean my kitchen
+09e0b50c7858ad73,9,0.60598516,cleaning ke alawa bhi bahit se kaam hote hai
+30999046796640ca,9,0.5987748,ghar ki safai
+7f81e146088c30fc,12,0.77377397,t v ka 4000 liya 2month me bigad gaya
+8911991e6374ac67,6,0.8308191,repair of microwave
+44c472d10906c8c3,9,0.8530522,sofa ganda tha
+e7bcbc84ae0173b6,4,0.78773695,sofa or kitchen ko clean krne ke liye
+a0b7d7bcba323fb8,14,0.6908612,bought a home
+e173b570a22e0f54,7,0.68756634,guests are coming
+83dd88aa1bdfd65d,14,0.6847361,move into a home
+c2774030204f7f8a,4,0.87068003,splashed dried on food off the walls of my kitchen
+207e9952aa6e3f51,6,0.887727,insta help didn't turn up
+f83e829863603f84,4,0.90092176,fear of the deep clean
+51ee7df311d3b823,1,0.5794306,Want maid servant service tomorrow at 8am
+0ecddc87944c53f4,9,0.80778617,society wali maids ki manmaani aur dadagiri
+093d665d6bd79d4f,9,0.6433747,khana banane ka ya Safai ka
+c33592cb237e3263,1,0.5043364,want full time maid
+1fd2a5e3ecf409cc,1,0.5239709,maid full time
+c98c84db74fc562b,9,0.75547695,mujhe house made chaiye
+83701740f3df855e,1,0.6000422,maid chaiyee
+9ca70d04fcf827f6,1,0.5705356,looking for a full-time live-in maid
+a85a0dd6b07bb37b,1,0.71459347,maids are taking own sweet time to clean
+f42cd06400b0ecb6,8,0.9012746,cancel last moment
+d810263046d76f97,11,0.6595022,pipe saaf karne
+1a39fb40a1be3883,12,0.78215975,toilet pipe se gand nali min chala jata hai
+d2fb30acd54e2e17,3,0.85920167,Floor has not been compressed properly
+98340e844ce27f5d,6,0.8892666,siphon needs fixing
+3986ed1c1e1b51a8,3,0.84774,टॉयलेट सीट ठीक करवानी थी
+e20674cf6dcfe5e5,2,0.83860797,الروائح الكريهة والصراصير
+942af1188ed0a189,11,0.83941823,septic tank smell return
+24a36248121ed23c,11,0.67674136,valve was still leaking
+6291816d44251407,14,0.7935431,homeowner told me they had turned off the mains
+4eb807f278c588f2,3,0.82334363,stool valve replacement
+563f6a8619db452e,11,0.70590913,leaking from the compression fitting
+63d80139c85450c2,11,0.59653324,leaking water pipes
+ee2f25bd85e30b2d,11,0.6694928,leaking
+4b439c440499b8c9,11,0.7719939,main valve might not work well
+50f2494980b0786c,5,0.7652124,weak water pressure
+0a56f1944c1b54bf,11,0.74058276,pipes under the kitchen sink broken
+eb82b615aa7ac9b6,11,0.6905295,fitting leaking
+afc92c63074f602c,11,0.62750155,pipe ka outlet galat hai
+d7f9ed1b4168f33b,11,0.67809063,leakage
+4da5a6c9bfb447a4,11,0.8194451,Tank kaybqareeb itnay bends
+92e3e586e5462552,11,0.67423874,Air pipe galat jagah lagaya hai
+e6ed79814b8abef1,11,0.77779573,pipe measurement error
+684da37200cf2002,12,0.75899345,wall kahrab hone par saman kahrab ho jayega
+175a6ff04d909155,12,0.91282773,air blocks
+d3b8ed6b17cc434a,12,0.73278445,valve ke dono taraf union hona chahiye tha
+a8607e015bc47679,5,0.6874045,water tank ka water 1st floor ke liye chahiye bs
+38c25a8547999193,11,0.7551775,Valve badlana padega
+5a923c2cdad7e5b7,5,0.9449623,need bio septic fitting tank price
+0826a1a8e2a13b76,12,0.5325031,तोटी बिठाणे
+5aeb9656029d801b,11,0.73863363,40 mm pipe milane ka tarika galat h
+45c8383804e5d538,11,0.8986032,open random wire fuses
+92125599b8700dd1,3,0.81689125,fuse fix
+5caf84a2fd0e66b0,9,0.5311557,fitting puri kharab ki hai
+cb668a75abb6e3a0,9,0.66987705,poori wiring he galat karwa rakhi hai
+e1dc8a1b04019030,12,0.8186336,Roj ka kaam hota rehta hain electrican ka
+a630bcc6eaf54dce,10,0.70922226,hair styling needed
+630cb573b7ec0584,9,0.61401755,pipe ghusaana hai
+9c43574359d11148,9,0.5127792,Bend ghalat bnaya ha
+d2542819b7b04c45,11,0.77185434,plastic ka pipe Tut jata hai
+383b8a43657eee4b,12,0.8181274,pipe band ho gaya
+4b7221772a08ab45,4,0.6927013,outdoor unit cleaning issue
+c195c5de5e924263,8,0.7411817,complain kese karte hai ac service
+28bfa82ba843d3b9,13,0.694186,AC cooling issue persisted
+7054f4e0a79e5a2e,8,0.86091626,khrab service
+67aaa1173f4df302,5,0.87429583,dirty water fell in our bedroom and window
+2d091bf6cff8effc,12,0.8337616,dirty back unit
+b0a887d3846268f0,8,0.8321517,Full service
+5ec1fe4d3c0e7573,4,0.6800186,lavar y reinstalar
+3701220af4b6a65b,13,0.844782,AC gak dingin
+ad8ec9657e3d33b2,8,0.7215503,mistake made during service
+eb124d4ee65a5eec,11,0.80212295,filthy condenser
+b8e351df8b71bffa,8,0.89270324,disappointing experience
+1c573e0d7a44bcb9,7,0.9215505,fan motor service
+dcad50eaf6364ab8,11,0.72249305,pipe rapping kerne se accha dekhra
+f6c113e8da2f3ffd,9,0.5322312,apna ac ka kaam karwana hai
+c5342d5a11972b6d,9,0.8977551,stabilizer ke sath chalane per automatic off or on hote rahata Hai
+88688710c6f2fa6d,3,0.7577637,vacuum pump repair
+4c8cf2d334166ed8,11,0.7532578,installation pipe ka foam fatt gya hai
+d15a2e42bb68b273,9,0.6331303,outdor ka pankha band ho jata
+1102b03af0f34365,11,0.8007045,electric wire ka pipe latak raha ha
+6c2748a8ecdc4ee5,9,0.69948983,new AC lagwai hai
+01e2928008227da2,13,0.5368259,new AC
+8d859c8be1b6a86c,13,0.7118961,new ac installation
+64a2c2454561f68a,12,0.80558425,union lagana hai
+ac1553b9d7bd9f22,9,0.6804753,naya ac ka fitting
+e3fdaf009921a704,0,0.92295116,warranty concerns on installation
+e0d19fbae9333c3b,9,0.6101652,purana ac hai r22 gas ka usme neya ac lagna hai
+f550db1e65fad34c,0,0.822211,ac reinstall karne
+2c305b7582e3555e,6,0.9411623,outdoor unit start vibrating
+28c07c6725d795fa,13,0.5761344,want to clean AC
+737429ab09ae0f2d,13,0.7125591,Washing AC Coil
+ac19bced71b54a16,5,0.7260288,water is hard and not distilled
+b7c20267945c6b17,9,0.63846254,daikin ka inverter series ke ac ke outdoor ke pcb kharab ho gye hai
+e7e99d6ff1b8f011,9,0.8222647,Ac check karne ka kya price hai
+bd83ddcf7112b19f,13,0.75757253,ac gas filling
+9053eb219b516bf8,8,0.83334273,free service
+da023621d8b4b582,5,0.86362624,second free wet sarvice
+079380ea78cad713,13,0.7122805,AC cooling kharab ho gaya
+a0c95d315f0ab944,9,0.6790169,Me parso lekr aaya tha instalation k liye call Krna h
+9f06af1213761c7f,9,0.709773,ac chalne ki bd abaj karte h
+c946c9ebc6086ea4,13,0.8076527,buying O General AC
+0ee3350c01a4a6a6,5,0.81443995,free wet service
+08cc55326a5ec610,13,0.6391144,AC ke service
+3a0eaf19be8d2138,12,0.90357333,bht time leta h cooling me
+825b6dd3da93571a,5,0.76527816,wet service ko
+8c940166713d0b20,5,0.89199245,O general is not providing jet pump wet service under warranty
+f2c0c632ca285e6c,5,0.76657903,compressor is wet
+02e38fb37d370cb0,8,0.7897442,ac service karne ke bad
+da9ed119864f1c24,13,0.649077,AC cooling nahi karti
+d5f3ee1562884653,9,0.49303332,khatmal ko marny k ly
+743b3c831dd183eb,9,0.51381516,khatmal hai
+ef5c902e45afa27d,12,0.82174176,bed bugs ho gae h
+a1143ec6bac14f3f,12,0.70515245,Deemak k liye karani ha
+df840768cd47f124,9,0.6596145,khatmal
+d4763c1a1aeec9cd,9,0.5067164,ghar par bahut khatmal hai
+45ed4a942ccc04c1,12,0.6819891,dewaro pr hore h
+fcff62ae7497bd99,9,0.4872141,bhout jada khatmal ho gaiya hai
+03cf9eddff640d48,9,0.56346273,khatmal se chhutkara
+79ba2dcded2a9247,2,0.61296636,pest cantrol
+a56258b86b494feb,9,0.43567064,bahot khatmal hogye h
+52e99597950e39ea,9,0.45919997,bohot khatmal ho rhe h
+785c597fc1888d8e,9,0.5331074,khatmal ho gaya hai
+4799b7ba21ea5ab0,2,0.5948534,kitchen pest control method concern
+91f009d6a9902e31,12,0.6736769,"উই পোকা, আরশোলার ট্রিটমেন্ট চাই"
+a794f087555290e8,9,0.6015146,deemak aur khatmal
+842ed4398125786c,12,0.7647546,मधুমक्खी का छत्ता
+3b98f5b5960479bd,12,1.000574,anti termite solution
+77c56460f4caa6e3,4,0.7749651,"refrigerator, washing machine technician chaiye"
+82cf7c5f9df7509a,12,0.8095241,ხელოსანი მჭირდება
+deeb60b1818c809c,6,0.7639786,freeze repair
+89de1df4f908e607,11,0.780964,hose clamp change
+c9a9043514ac39dd,12,0.68174976,manguera rota
+24551180a1a823d2,6,0.8145486,freezer is leaking or broken
+d893adef93667809,12,0.93224305,frrze tik korar
+50fd3737a5099e5c,12,0.7531314,ref namin beglang nawalang ng lame una yon freezer
+ec90c86cd9093b21,9,0.7085653,program hindi ma pindot
+99d0204b353bd178,12,0.8186156,freeze riper karava nu che
+1328561f9dabbd24,11,0.7256294,Thermostat ke pipe ko bijli ka wire samajh kr kat diya
+0fc67031a580da1d,2,0.52636355,pest control smell
+e53ecc6fd8d714d8,11,0.9030519,mixer jar shaft no oil
+7fc6e2d8aeaba8bf,12,0.87921584,pan was wobbly
+3380ccfd00c332b4,6,0.8333828,pressure cooker broke
+c3636f91a3aa1913,3,0.7816675,cooker repair

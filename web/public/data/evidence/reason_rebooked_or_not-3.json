@@ -1,0 +1,336 @@
+{
+  "id": "reason_rebooked_or_not-3",
+  "field": "reason_rebooked_or_not",
+  "fieldLabel": "Rebooking reason",
+  "fieldDescription": "The service experience that explains repeat booking or churn.",
+  "tone": "churn",
+  "cluster": 3,
+  "name": "Last-minute booking cancellations by professionals",
+  "originalName": "Last-minute booking cancellations by professionals",
+  "definition": "Customers experienced bookings being repeatedly cancelled at the last minute by professionals or automatically without checking.",
+  "size": 27,
+  "fieldItems": 311,
+  "sharePct": 8.7,
+  "share": "27/311 (8.7%)",
+  "evidenceStrength": "moderate",
+  "confidence": "high",
+  "coherent": true,
+  "splitSuggestion": "",
+  "mergedFrom": [],
+  "quotes": [
+    {
+      "id": "341acef67cf605eb",
+      "source_type": "play_store",
+      "text": "booking was cancelled last minute"
+    },
+    {
+      "id": "166a9bad8b4f420b",
+      "source_type": "play_store",
+      "text": "they cancelled my booking 4 to 5 times"
+    },
+    {
+      "id": "e81d957afdfd0632",
+      "source_type": "app_store",
+      "text": "booking cancelled last minute and useless chatbot"
+    }
+  ],
+  "splits": {
+    "source_type": {
+      "app_store": {
+        "count": 11,
+        "percent": 40.7,
+        "display": "11 (40.7%)",
+        "flag": "small n"
+      },
+      "play_store": {
+        "count": 15,
+        "percent": 55.6,
+        "display": "15 (55.6%)"
+      },
+      "youtube": {
+        "count": 1,
+        "percent": 3.7,
+        "display": "1 (3.7%)",
+        "flag": "small n"
+      }
+    },
+    "star_band": {
+      "1-2": {
+        "count": 26,
+        "percent": 96.3,
+        "display": "26 (96.3%)"
+      },
+      "3": {
+        "count": 0,
+        "percent": 0.0,
+        "display": "0 (0.0%)",
+        "flag": "small n"
+      },
+      "4-5": {
+        "count": 0,
+        "percent": 0.0,
+        "display": "0 (0.0%)",
+        "flag": "small n"
+      },
+      "not_rated": {
+        "count": 1,
+        "percent": 3.7,
+        "display": "1 (3.7%)",
+        "flag": "small n"
+      }
+    },
+    "category": {
+      "appliance_repair": {
+        "count": 2,
+        "percent": 7.4,
+        "display": "2 (7.4%)",
+        "flag": "small n"
+      },
+      "deep_clean": {
+        "count": 2,
+        "percent": 7.4,
+        "display": "2 (7.4%)",
+        "flag": "small n"
+      },
+      "electrical": {
+        "count": 1,
+        "percent": 3.7,
+        "display": "1 (3.7%)",
+        "flag": "small n"
+      },
+      "other": {
+        "count": 3,
+        "percent": 11.1,
+        "display": "3 (11.1%)",
+        "flag": "small n"
+      },
+      "plumbing": {
+        "count": 1,
+        "percent": 3.7,
+        "display": "1 (3.7%)",
+        "flag": "small n"
+      },
+      "salon": {
+        "count": 5,
+        "percent": 18.5,
+        "display": "5 (18.5%)",
+        "flag": "small n"
+      },
+      "unknown": {
+        "count": 13,
+        "percent": 48.1,
+        "display": "13 (48.1%)",
+        "flag": "small n"
+      }
+    },
+    "rebooked": {
+      "no": {
+        "count": 27,
+        "percent": 100.0,
+        "display": "27 (100.0%)"
+      }
+    },
+    "rebook_evidence": {
+      "explicit_no": {
+        "count": 27,
+        "percent": 100.0,
+        "display": "27 (100.0%)"
+      }
+    }
+  },
+  "sourceSplits": [
+    {
+      "label": "play_store",
+      "count": 15,
+      "percent": 55.6,
+      "display": "15 (55.6%)",
+      "smallN": false
+    },
+    {
+      "label": "app_store",
+      "count": 11,
+      "percent": 40.7,
+      "display": "11 (40.7%)",
+      "smallN": true
+    },
+    {
+      "label": "youtube",
+      "count": 1,
+      "percent": 3.7,
+      "display": "1 (3.7%)",
+      "smallN": true
+    }
+  ],
+  "starSplits": [
+    {
+      "label": "1-2",
+      "count": 26,
+      "percent": 96.3,
+      "display": "26 (96.3%)",
+      "smallN": false
+    },
+    {
+      "label": "not_rated",
+      "count": 1,
+      "percent": 3.7,
+      "display": "1 (3.7%)",
+      "smallN": true
+    },
+    {
+      "label": "3",
+      "count": 0,
+      "percent": 0.0,
+      "display": "0 (0.0%)",
+      "smallN": true
+    },
+    {
+      "label": "4-5",
+      "count": 0,
+      "percent": 0.0,
+      "display": "0 (0.0%)",
+      "smallN": true
+    }
+  ],
+  "topSource": {
+    "label": "play_store",
+    "count": 15,
+    "percent": 55.6,
+    "display": "15 (55.6%)",
+    "smallN": false
+  },
+  "topStarBand": {
+    "label": "1-2",
+    "count": 26,
+    "percent": 96.3,
+    "display": "26 (96.3%)",
+    "smallN": false
+  },
+  "evidenceFile": "evidence/reason_rebooked_or_not-3.json",
+  "limitation": "Public posts over-represent bad experiences, and silent churners leave no trace. Treat these clusters as patterns in public text, not population estimates.",
+  "generatedAt": "2026-12-03T05:13:17.402203+00:00",
+  "allSplits": {
+    "source_type": [
+      {
+        "label": "play_store",
+        "count": 15,
+        "percent": 55.6,
+        "display": "15 (55.6%)",
+        "smallN": false
+      },
+      {
+        "label": "app_store",
+        "count": 11,
+        "percent": 40.7,
+        "display": "11 (40.7%)",
+        "smallN": true
+      },
+      {
+        "label": "youtube",
+        "count": 1,
+        "percent": 3.7,
+        "display": "1 (3.7%)",
+        "smallN": true
+      }
+    ],
+    "star_band": [
+      {
+        "label": "1-2",
+        "count": 26,
+        "percent": 96.3,
+        "display": "26 (96.3%)",
+        "smallN": false
+      },
+      {
+        "label": "not_rated",
+        "count": 1,
+        "percent": 3.7,
+        "display": "1 (3.7%)",
+        "smallN": true
+      },
+      {
+        "label": "3",
+        "count": 0,
+        "percent": 0.0,
+        "display": "0 (0.0%)",
+        "smallN": true
+      },
+      {
+        "label": "4-5",
+        "count": 0,
+        "percent": 0.0,
+        "display": "0 (0.0%)",
+        "smallN": true
+      }
+    ],
+    "category": [
+      {
+        "label": "unknown",
+        "count": 13,
+        "percent": 48.1,
+        "display": "13 (48.1%)",
+        "smallN": true
+      },
+      {
+        "label": "salon",
+        "count": 5,
+        "percent": 18.5,
+        "display": "5 (18.5%)",
+        "smallN": true
+      },
+      {
+        "label": "other",
+        "count": 3,
+        "percent": 11.1,
+        "display": "3 (11.1%)",
+        "smallN": true
+      },
+      {
+        "label": "appliance_repair",
+        "count": 2,
+        "percent": 7.4,
+        "display": "2 (7.4%)",
+        "smallN": true
+      },
+      {
+        "label": "deep_clean",
+        "count": 2,
+        "percent": 7.4,
+        "display": "2 (7.4%)",
+        "smallN": true
+      },
+      {
+        "label": "electrical",
+        "count": 1,
+        "percent": 3.7,
+        "display": "1 (3.7%)",
+        "smallN": true
+      },
+      {
+        "label": "plumbing",
+        "count": 1,
+        "percent": 3.7,
+        "display": "1 (3.7%)",
+        "smallN": true
+      }
+    ],
+    "rebooked": [
+      {
+        "label": "no",
+        "count": 27,
+        "percent": 100.0,
+        "display": "27 (100.0%)",
+        "smallN": false
+      }
+    ],
+    "rebook_evidence": [
+      {
+        "label": "explicit_no",
+        "count": 27,
+        "percent": 100.0,
+        "display": "27 (100.0%)",
+        "smallN": false
+      }
+    ]
+  },
+  "reviewNote": "This theme retained its AI-generated name after review."
+}

@@ -1,0 +1,320 @@
+{
+  "id": "post_service_expectation-8",
+  "field": "post_service_expectation",
+  "fieldLabel": "Post-service expectation",
+  "fieldDescription": "What customers expect after a job is marked complete.",
+  "tone": "expectation",
+  "cluster": 8,
+  "name": "Demanding refunds and financial resolution",
+  "originalName": "Demanding refunds and financial resolution",
+  "definition": "Customers expect prompt refunds, cashbacks, or compensation for incomplete work, delays, or poor service experiences.",
+  "size": 11,
+  "fieldItems": 122,
+  "sharePct": 9.0,
+  "share": "11/122 (9.0%)",
+  "evidenceStrength": "moderate",
+  "confidence": "high",
+  "coherent": true,
+  "splitSuggestion": "",
+  "mergedFrom": [],
+  "quotes": [
+    {
+      "id": "af04d10e95f8c83b",
+      "source_type": "play_store",
+      "text": "refund your payment"
+    },
+    {
+      "id": "f6638f327124c24a",
+      "source_type": "app_store",
+      "text": "refund"
+    },
+    {
+      "id": "a39ef5c83c8cf709",
+      "source_type": "play_store",
+      "text": "refund promised and did not happen yet"
+    }
+  ],
+  "splits": {
+    "source_type": {
+      "app_store": {
+        "count": 6,
+        "percent": 54.5,
+        "display": "6 (54.5%)",
+        "flag": "small n"
+      },
+      "play_store": {
+        "count": 5,
+        "percent": 45.5,
+        "display": "5 (45.5%)",
+        "flag": "small n"
+      }
+    },
+    "star_band": {
+      "1-2": {
+        "count": 8,
+        "percent": 72.7,
+        "display": "8 (72.7%)",
+        "flag": "small n"
+      },
+      "3": {
+        "count": 1,
+        "percent": 9.1,
+        "display": "1 (9.1%)",
+        "flag": "small n"
+      },
+      "4-5": {
+        "count": 2,
+        "percent": 18.2,
+        "display": "2 (18.2%)",
+        "flag": "small n"
+      },
+      "not_rated": {
+        "count": 0,
+        "percent": 0.0,
+        "display": "0 (0.0%)",
+        "flag": "small n"
+      }
+    },
+    "category": {
+      "appliance_repair": {
+        "count": 3,
+        "percent": 27.3,
+        "display": "3 (27.3%)",
+        "flag": "small n"
+      },
+      "deep_clean": {
+        "count": 2,
+        "percent": 18.2,
+        "display": "2 (18.2%)",
+        "flag": "small n"
+      },
+      "other": {
+        "count": 2,
+        "percent": 18.2,
+        "display": "2 (18.2%)",
+        "flag": "small n"
+      },
+      "pest_control": {
+        "count": 1,
+        "percent": 9.1,
+        "display": "1 (9.1%)",
+        "flag": "small n"
+      },
+      "unknown": {
+        "count": 3,
+        "percent": 27.3,
+        "display": "3 (27.3%)",
+        "flag": "small n"
+      }
+    },
+    "rebooked": {
+      "no": {
+        "count": 8,
+        "percent": 72.7,
+        "display": "8 (72.7%)",
+        "flag": "small n"
+      },
+      "unclear": {
+        "count": 3,
+        "percent": 27.3,
+        "display": "3 (27.3%)",
+        "flag": "small n"
+      }
+    },
+    "rebook_evidence": {
+      "explicit_no": {
+        "count": 8,
+        "percent": 72.7,
+        "display": "8 (72.7%)",
+        "flag": "small n"
+      },
+      "not_mentioned": {
+        "count": 3,
+        "percent": 27.3,
+        "display": "3 (27.3%)",
+        "flag": "small n"
+      }
+    }
+  },
+  "sourceSplits": [
+    {
+      "label": "app_store",
+      "count": 6,
+      "percent": 54.5,
+      "display": "6 (54.5%)",
+      "smallN": true
+    },
+    {
+      "label": "play_store",
+      "count": 5,
+      "percent": 45.5,
+      "display": "5 (45.5%)",
+      "smallN": true
+    }
+  ],
+  "starSplits": [
+    {
+      "label": "1-2",
+      "count": 8,
+      "percent": 72.7,
+      "display": "8 (72.7%)",
+      "smallN": true
+    },
+    {
+      "label": "4-5",
+      "count": 2,
+      "percent": 18.2,
+      "display": "2 (18.2%)",
+      "smallN": true
+    },
+    {
+      "label": "3",
+      "count": 1,
+      "percent": 9.1,
+      "display": "1 (9.1%)",
+      "smallN": true
+    },
+    {
+      "label": "not_rated",
+      "count": 0,
+      "percent": 0.0,
+      "display": "0 (0.0%)",
+      "smallN": true
+    }
+  ],
+  "topSource": {
+    "label": "app_store",
+    "count": 6,
+    "percent": 54.5,
+    "display": "6 (54.5%)",
+    "smallN": true
+  },
+  "topStarBand": {
+    "label": "1-2",
+    "count": 8,
+    "percent": 72.7,
+    "display": "8 (72.7%)",
+    "smallN": true
+  },
+  "evidenceFile": "evidence/post_service_expectation-8.json",
+  "limitation": "Public posts over-represent bad experiences, and silent churners leave no trace. Treat these clusters as patterns in public text, not population estimates.",
+  "generatedAt": "2026-12-03T05:13:17.402203+00:00",
+  "allSplits": {
+    "source_type": [
+      {
+        "label": "app_store",
+        "count": 6,
+        "percent": 54.5,
+        "display": "6 (54.5%)",
+        "smallN": true
+      },
+      {
+        "label": "play_store",
+        "count": 5,
+        "percent": 45.5,
+        "display": "5 (45.5%)",
+        "smallN": true
+      }
+    ],
+    "star_band": [
+      {
+        "label": "1-2",
+        "count": 8,
+        "percent": 72.7,
+        "display": "8 (72.7%)",
+        "smallN": true
+      },
+      {
+        "label": "4-5",
+        "count": 2,
+        "percent": 18.2,
+        "display": "2 (18.2%)",
+        "smallN": true
+      },
+      {
+        "label": "3",
+        "count": 1,
+        "percent": 9.1,
+        "display": "1 (9.1%)",
+        "smallN": true
+      },
+      {
+        "label": "not_rated",
+        "count": 0,
+        "percent": 0.0,
+        "display": "0 (0.0%)",
+        "smallN": true
+      }
+    ],
+    "category": [
+      {
+        "label": "appliance_repair",
+        "count": 3,
+        "percent": 27.3,
+        "display": "3 (27.3%)",
+        "smallN": true
+      },
+      {
+        "label": "unknown",
+        "count": 3,
+        "percent": 27.3,
+        "display": "3 (27.3%)",
+        "smallN": true
+      },
+      {
+        "label": "deep_clean",
+        "count": 2,
+        "percent": 18.2,
+        "display": "2 (18.2%)",
+        "smallN": true
+      },
+      {
+        "label": "other",
+        "count": 2,
+        "percent": 18.2,
+        "display": "2 (18.2%)",
+        "smallN": true
+      },
+      {
+        "label": "pest_control",
+        "count": 1,
+        "percent": 9.1,
+        "display": "1 (9.1%)",
+        "smallN": true
+      }
+    ],
+    "rebooked": [
+      {
+        "label": "no",
+        "count": 8,
+        "percent": 72.7,
+        "display": "8 (72.7%)",
+        "smallN": true
+      },
+      {
+        "label": "unclear",
+        "count": 3,
+        "percent": 27.3,
+        "display": "3 (27.3%)",
+        "smallN": true
+      }
+    ],
+    "rebook_evidence": [
+      {
+        "label": "explicit_no",
+        "count": 8,
+        "percent": 72.7,
+        "display": "8 (72.7%)",
+        "smallN": true
+      },
+      {
+        "label": "not_mentioned",
+        "count": 3,
+        "percent": 27.3,
+        "display": "3 (27.3%)",
+        "smallN": true
+      }
+    ]
+  },
+  "reviewNote": "This theme retained its AI-generated name after review."
+}

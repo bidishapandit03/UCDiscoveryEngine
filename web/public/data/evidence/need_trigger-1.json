@@ -1,0 +1,347 @@
+{
+  "id": "need_trigger-1",
+  "field": "need_trigger",
+  "fieldLabel": "Need trigger",
+  "fieldDescription": "The moment, event, or task that creates demand for a home service.",
+  "tone": "demand",
+  "cluster": 1,
+  "name": "Looking for a full-time maid",
+  "originalName": "Looking for a full-time maid",
+  "definition": "Customers need a full-time or live-in maid because their regular maid left, took leave, or none are available.",
+  "size": 15,
+  "fieldItems": 450,
+  "sharePct": 3.3,
+  "share": "15/450 (3.3%)",
+  "evidenceStrength": "moderate",
+  "confidence": "high",
+  "coherent": true,
+  "splitSuggestion": "",
+  "mergedFrom": [],
+  "quotes": [
+    {
+      "id": "a20f3f614886c18c",
+      "source_type": "youtube",
+      "text": "want maid"
+    },
+    {
+      "id": "07463040e82a5264",
+      "source_type": "youtube",
+      "text": "want maid for home"
+    },
+    {
+      "id": "c33592cb237e3263",
+      "source_type": "youtube",
+      "text": "want full time maid"
+    }
+  ],
+  "splits": {
+    "source_type": {
+      "app_store": {
+        "count": 1,
+        "percent": 6.7,
+        "display": "1 (6.7%)",
+        "flag": "small n"
+      },
+      "play_store": {
+        "count": 1,
+        "percent": 6.7,
+        "display": "1 (6.7%)",
+        "flag": "small n"
+      },
+      "reddit": {
+        "count": 2,
+        "percent": 13.3,
+        "display": "2 (13.3%)",
+        "flag": "small n"
+      },
+      "youtube": {
+        "count": 11,
+        "percent": 73.3,
+        "display": "11 (73.3%)",
+        "flag": "small n"
+      }
+    },
+    "star_band": {
+      "1-2": {
+        "count": 1,
+        "percent": 6.7,
+        "display": "1 (6.7%)",
+        "flag": "small n"
+      },
+      "3": {
+        "count": 0,
+        "percent": 0.0,
+        "display": "0 (0.0%)",
+        "flag": "small n"
+      },
+      "4-5": {
+        "count": 1,
+        "percent": 6.7,
+        "display": "1 (6.7%)",
+        "flag": "small n"
+      },
+      "not_rated": {
+        "count": 13,
+        "percent": 86.7,
+        "display": "13 (86.7%)",
+        "flag": "small n"
+      }
+    },
+    "category": {
+      "deep_clean": {
+        "count": 1,
+        "percent": 6.7,
+        "display": "1 (6.7%)",
+        "flag": "small n"
+      },
+      "other": {
+        "count": 14,
+        "percent": 93.3,
+        "display": "14 (93.3%)",
+        "flag": "small n"
+      }
+    },
+    "rebooked": {
+      "no": {
+        "count": 4,
+        "percent": 26.7,
+        "display": "4 (26.7%)",
+        "flag": "small n"
+      },
+      "unclear": {
+        "count": 10,
+        "percent": 66.7,
+        "display": "10 (66.7%)",
+        "flag": "small n"
+      },
+      "yes": {
+        "count": 1,
+        "percent": 6.7,
+        "display": "1 (6.7%)",
+        "flag": "small n"
+      }
+    },
+    "rebook_evidence": {
+      "explicit_no": {
+        "count": 4,
+        "percent": 26.7,
+        "display": "4 (26.7%)",
+        "flag": "small n"
+      },
+      "implied_loyal": {
+        "count": 1,
+        "percent": 6.7,
+        "display": "1 (6.7%)",
+        "flag": "small n"
+      },
+      "not_mentioned": {
+        "count": 10,
+        "percent": 66.7,
+        "display": "10 (66.7%)",
+        "flag": "small n"
+      }
+    }
+  },
+  "sourceSplits": [
+    {
+      "label": "youtube",
+      "count": 11,
+      "percent": 73.3,
+      "display": "11 (73.3%)",
+      "smallN": true
+    },
+    {
+      "label": "reddit",
+      "count": 2,
+      "percent": 13.3,
+      "display": "2 (13.3%)",
+      "smallN": true
+    },
+    {
+      "label": "app_store",
+      "count": 1,
+      "percent": 6.7,
+      "display": "1 (6.7%)",
+      "smallN": true
+    },
+    {
+      "label": "play_store",
+      "count": 1,
+      "percent": 6.7,
+      "display": "1 (6.7%)",
+      "smallN": true
+    }
+  ],
+  "starSplits": [
+    {
+      "label": "not_rated",
+      "count": 13,
+      "percent": 86.7,
+      "display": "13 (86.7%)",
+      "smallN": true
+    },
+    {
+      "label": "1-2",
+      "count": 1,
+      "percent": 6.7,
+      "display": "1 (6.7%)",
+      "smallN": true
+    },
+    {
+      "label": "4-5",
+      "count": 1,
+      "percent": 6.7,
+      "display": "1 (6.7%)",
+      "smallN": true
+    },
+    {
+      "label": "3",
+      "count": 0,
+      "percent": 0.0,
+      "display": "0 (0.0%)",
+      "smallN": true
+    }
+  ],
+  "topSource": {
+    "label": "youtube",
+    "count": 11,
+    "percent": 73.3,
+    "display": "11 (73.3%)",
+    "smallN": true
+  },
+  "topStarBand": {
+    "label": "not_rated",
+    "count": 13,
+    "percent": 86.7,
+    "display": "13 (86.7%)",
+    "smallN": true
+  },
+  "evidenceFile": "evidence/need_trigger-1.json",
+  "limitation": "Public posts over-represent bad experiences, and silent churners leave no trace. Treat these clusters as patterns in public text, not population estimates.",
+  "generatedAt": "2026-12-03T05:13:17.402203+00:00",
+  "allSplits": {
+    "source_type": [
+      {
+        "label": "youtube",
+        "count": 11,
+        "percent": 73.3,
+        "display": "11 (73.3%)",
+        "smallN": true
+      },
+      {
+        "label": "reddit",
+        "count": 2,
+        "percent": 13.3,
+        "display": "2 (13.3%)",
+        "smallN": true
+      },
+      {
+        "label": "app_store",
+        "count": 1,
+        "percent": 6.7,
+        "display": "1 (6.7%)",
+        "smallN": true
+      },
+      {
+        "label": "play_store",
+        "count": 1,
+        "percent": 6.7,
+        "display": "1 (6.7%)",
+        "smallN": true
+      }
+    ],
+    "star_band": [
+      {
+        "label": "not_rated",
+        "count": 13,
+        "percent": 86.7,
+        "display": "13 (86.7%)",
+        "smallN": true
+      },
+      {
+        "label": "1-2",
+        "count": 1,
+        "percent": 6.7,
+        "display": "1 (6.7%)",
+        "smallN": true
+      },
+      {
+        "label": "4-5",
+        "count": 1,
+        "percent": 6.7,
+        "display": "1 (6.7%)",
+        "smallN": true
+      },
+      {
+        "label": "3",
+        "count": 0,
+        "percent": 0.0,
+        "display": "0 (0.0%)",
+        "smallN": true
+      }
+    ],
+    "category": [
+      {
+        "label": "other",
+        "count": 14,
+        "percent": 93.3,
+        "display": "14 (93.3%)",
+        "smallN": true
+      },
+      {
+        "label": "deep_clean",
+        "count": 1,
+        "percent": 6.7,
+        "display": "1 (6.7%)",
+        "smallN": true
+      }
+    ],
+    "rebooked": [
+      {
+        "label": "unclear",
+        "count": 10,
+        "percent": 66.7,
+        "display": "10 (66.7%)",
+        "smallN": true
+      },
+      {
+        "label": "no",
+        "count": 4,
+        "percent": 26.7,
+        "display": "4 (26.7%)",
+        "smallN": true
+      },
+      {
+        "label": "yes",
+        "count": 1,
+        "percent": 6.7,
+        "display": "1 (6.7%)",
+        "smallN": true
+      }
+    ],
+    "rebook_evidence": [
+      {
+        "label": "not_mentioned",
+        "count": 10,
+        "percent": 66.7,
+        "display": "10 (66.7%)",
+        "smallN": true
+      },
+      {
+        "label": "explicit_no",
+        "count": 4,
+        "percent": 26.7,
+        "display": "4 (26.7%)",
+        "smallN": true
+      },
+      {
+        "label": "implied_loyal",
+        "count": 1,
+        "percent": 6.7,
+        "display": "1 (6.7%)",
+        "smallN": true
+      }
+    ]
+  },
+  "reviewNote": "This theme retained its AI-generated name after review."
+}

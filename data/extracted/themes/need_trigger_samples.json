@@ -1,0 +1,2073 @@
+{
+  "field": "need_trigger",
+  "k": 15,
+  "random_state": 42,
+  "n_init": 10,
+  "limitation": "Public posts over-represent bad experiences, and silent churners leave no trace. Treat these clusters as patterns in public text, not population estimates.",
+  "clusters": [
+    {
+      "cluster": 0,
+      "size": 34,
+      "source_counts": {
+        "app_store": 10,
+        "play_store": 12,
+        "reddit": 7,
+        "youtube": 5
+      },
+      "star_rating_counts": {
+        "1": 19,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "not_rated": 12
+      },
+      "representatives": [
+        {
+          "id": "cd10e1dfdba85279",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "bought native m1",
+          "distance_to_centroid": 0.749023
+        },
+        {
+          "id": "29b3dc0cae5bea02",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "ordered Native M3 pro",
+          "distance_to_centroid": 0.750512
+        },
+        {
+          "id": "d6361a814d0ac973",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "appliance_repair",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "M1 Native RO purchase",
+          "distance_to_centroid": 0.754407
+        },
+        {
+          "id": "3c9a85b2a4c90a61",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "appliance_repair",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "Native M2 Pro RO installation",
+          "distance_to_centroid": 0.756032
+        },
+        {
+          "id": "6041dcc1762b0c95",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "bought Native M1 Pro",
+          "distance_to_centroid": 0.758052
+        },
+        {
+          "id": "44fae324a839a0ad",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "appliance_repair",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "installation afer home vist",
+          "distance_to_centroid": 0.758129
+        },
+        {
+          "id": "4dc4878e63d43b03",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "bought an M1 Native RO",
+          "distance_to_centroid": 0.765795
+        },
+        {
+          "id": "691ea150a44a130f",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "purchased pack of insta help",
+          "distance_to_centroid": 0.773507
+        }
+      ],
+      "edges": [
+        {
+          "id": "a005773812e4f683",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "prepayment of 170 / for onstage but it’s not showing in app nor the help arrived",
+          "distance_to_centroid": 0.923991
+        },
+        {
+          "id": "2deecb2d0e4ce8ff",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "appliance_repair",
+          "rebooked": "yes",
+          "rebook_evidence": "explicit_yes",
+          "text": "Eureka Forbes filter becoming expensive to change",
+          "distance_to_centroid": 1.002928
+        },
+        {
+          "id": "b1016ffcb2b471f2",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "Got defective Product",
+          "distance_to_centroid": 0.884245
+        },
+        {
+          "id": "f96cef393ec79c3f",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "proffessional is not available",
+          "distance_to_centroid": 0.913178
+        }
+      ]
+    },
+    {
+      "cluster": 1,
+      "size": 15,
+      "source_counts": {
+        "app_store": 1,
+        "play_store": 1,
+        "reddit": 2,
+        "youtube": 11
+      },
+      "star_rating_counts": {
+        "1": 1,
+        "5": 1,
+        "not_rated": 13
+      },
+      "representatives": [
+        {
+          "id": "a20f3f614886c18c",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "other",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "want maid",
+          "distance_to_centroid": 0.443617
+        },
+        {
+          "id": "07463040e82a5264",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "other",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "want maid for home",
+          "distance_to_centroid": 0.458868
+        },
+        {
+          "id": "c33592cb237e3263",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "other",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "want full time maid",
+          "distance_to_centroid": 0.504336
+        },
+        {
+          "id": "1fd2a5e3ecf409cc",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "other",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "maid full time",
+          "distance_to_centroid": 0.523971
+        },
+        {
+          "id": "135e721ccc7e8f22",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "other",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "maid not allotted",
+          "distance_to_centroid": 0.528495
+        },
+        {
+          "id": "012c37da4f3b5437",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "other",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "maids not available",
+          "distance_to_centroid": 0.540224
+        },
+        {
+          "id": "e3a8ff81902584b1",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "other",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "regular maida take leave",
+          "distance_to_centroid": 0.563768
+        },
+        {
+          "id": "9ca70d04fcf827f6",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "other",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "looking for a full-time live-in maid",
+          "distance_to_centroid": 0.570536
+        }
+      ],
+      "edges": [
+        {
+          "id": "84e397e069a8837e",
+          "source_type": "app_store",
+          "star_rating": "5",
+          "category": "other",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "Not getting in morning any maid",
+          "distance_to_centroid": 0.602885
+        },
+        {
+          "id": "293ea2c01237b367",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "other",
+          "rebooked": "yes",
+          "rebook_evidence": "implied_loyal",
+          "text": "ex maid went to her village and never came back",
+          "distance_to_centroid": 0.866935
+        },
+        {
+          "id": "292ebe353b584f60",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "other",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "Called for Maid in evening",
+          "distance_to_centroid": 0.619368
+        },
+        {
+          "id": "c95d0255f8d642dd",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "other",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "never got a maid",
+          "distance_to_centroid": 0.650137
+        }
+      ]
+    },
+    {
+      "cluster": 2,
+      "size": 9,
+      "source_counts": {
+        "app_store": 1,
+        "play_store": 2,
+        "reddit": 2,
+        "youtube": 4
+      },
+      "star_rating_counts": {
+        "1": 2,
+        "3": 1,
+        "not_rated": 6
+      },
+      "representatives": [
+        {
+          "id": "66dad7d50b2c75c0",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "pest_control",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "pest control needed",
+          "distance_to_centroid": 0.499955
+        },
+        {
+          "id": "0fc67031a580da1d",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "pest_control",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "pest control smell",
+          "distance_to_centroid": 0.526364
+        },
+        {
+          "id": "8192b74c2495bc48",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "pest_control",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "apartment pest control service needed",
+          "distance_to_centroid": 0.593684
+        },
+        {
+          "id": "4799b7ba21ea5ab0",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "pest_control",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "kitchen pest control method concern",
+          "distance_to_centroid": 0.594853
+        },
+        {
+          "id": "79ba2dcded2a9247",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "pest_control",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "pest cantrol",
+          "distance_to_centroid": 0.612966
+        },
+        {
+          "id": "19b650cd6eddfaa5",
+          "source_type": "play_store",
+          "star_rating": "3",
+          "category": "pest_control",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "pest control service was not good",
+          "distance_to_centroid": 0.63547
+        },
+        {
+          "id": "18725210970eec00",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "pest_control",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "plague",
+          "distance_to_centroid": 0.781287
+        },
+        {
+          "id": "90319487461f140a",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "pest_control",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "rats in my apartment",
+          "distance_to_centroid": 0.789662
+        }
+      ],
+      "edges": [
+        {
+          "id": "e20674cf6dcfe5e5",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "plumbing",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "الروائح الكريهة والصراصير",
+          "distance_to_centroid": 0.838608
+        }
+      ]
+    },
+    {
+      "cluster": 3,
+      "size": 26,
+      "source_counts": {
+        "app_store": 4,
+        "play_store": 13,
+        "reddit": 3,
+        "youtube": 6
+      },
+      "star_rating_counts": {
+        "1": 12,
+        "3": 2,
+        "4": 2,
+        "5": 1,
+        "not_rated": 9
+      },
+      "representatives": [
+        {
+          "id": "64716e5959f8394b",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "repair needed",
+          "distance_to_centroid": 0.637315
+        },
+        {
+          "id": "8fb59a5afaf89520",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "appliance repairs",
+          "distance_to_centroid": 0.639795
+        },
+        {
+          "id": "96d4cd3a16e34664",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "Gas Repair and Carpenter service",
+          "distance_to_centroid": 0.655531
+        },
+        {
+          "id": "1581aec18f78914e",
+          "source_type": "play_store",
+          "star_rating": "3",
+          "category": "other",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "carpentry repair service needed",
+          "distance_to_centroid": 0.68472
+        },
+        {
+          "id": "73cf9a941aa7a28b",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "repair",
+          "distance_to_centroid": 0.695253
+        },
+        {
+          "id": "5574bb3722b07c63",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "other",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "carpenter work needed",
+          "distance_to_centroid": 0.704155
+        },
+        {
+          "id": "a39ef5c83c8cf709",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "stove repair",
+          "distance_to_centroid": 0.704178
+        },
+        {
+          "id": "2473e45bdfa7e855",
+          "source_type": "app_store",
+          "star_rating": "3",
+          "category": "electrical",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "electrical and plumbing issue",
+          "distance_to_centroid": 0.721288
+        }
+      ],
+      "edges": [
+        {
+          "id": "d2fb30acd54e2e17",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "other",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "Floor has not been compressed properly",
+          "distance_to_centroid": 0.859202
+        },
+        {
+          "id": "b1a48e1375b0b202",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "plumbing",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "broken toilet sheet",
+          "distance_to_centroid": 0.914757
+        },
+        {
+          "id": "1595ba0233916dcf",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "need socket sized hole drilled in wooden table",
+          "distance_to_centroid": 0.831356
+        },
+        {
+          "id": "3986ed1c1e1b51a8",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "plumbing",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "टॉयलेट सीट ठीक करवानी थी",
+          "distance_to_centroid": 0.84774
+        }
+      ]
+    },
+    {
+      "cluster": 4,
+      "size": 53,
+      "source_counts": {
+        "app_store": 12,
+        "play_store": 16,
+        "reddit": 15,
+        "youtube": 10
+      },
+      "star_rating_counts": {
+        "1": 20,
+        "2": 1,
+        "3": 1,
+        "4": 3,
+        "5": 3,
+        "not_rated": 25
+      },
+      "representatives": [
+        {
+          "id": "21f30058b869d822",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "deep_clean",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "kitchen utility and washroom cleaning needed",
+          "distance_to_centroid": 0.507424
+        },
+        {
+          "id": "ec7612ce75082249",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "deep_clean",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "washroom cleaning",
+          "distance_to_centroid": 0.510756
+        },
+        {
+          "id": "cdd3df3dc4c409bb",
+          "source_type": "app_store",
+          "star_rating": "5",
+          "category": "deep_clean",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "house cleaning tasks",
+          "distance_to_centroid": 0.53766
+        },
+        {
+          "id": "ea1ffc9c0bd90c38",
+          "source_type": "play_store",
+          "star_rating": "5",
+          "category": "deep_clean",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "kitchen deep cleaning",
+          "distance_to_centroid": 0.549811
+        },
+        {
+          "id": "1488610ac9831b86",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "deep_clean",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "kitchen cleaning service",
+          "distance_to_centroid": 0.558254
+        },
+        {
+          "id": "db9bcec4c0b5f614",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "deep_clean",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "needed to deep clean my kitchen",
+          "distance_to_centroid": 0.581148
+        },
+        {
+          "id": "ea304e02ffafe264",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "deep_clean",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "deep cleaning needed",
+          "distance_to_centroid": 0.591198
+        },
+        {
+          "id": "df4337f7ebd2ec7b",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "deep_clean",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "full home cleaning",
+          "distance_to_centroid": 0.59314
+        }
+      ],
+      "edges": [
+        {
+          "id": "2622d1afcda2afba",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "deep_clean",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "cleaner throwing attitude, walk off without even start cleaning job",
+          "distance_to_centroid": 0.837142
+        },
+        {
+          "id": "f83e829863603f84",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "deep_clean",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "fear of the deep clean",
+          "distance_to_centroid": 0.900922
+        },
+        {
+          "id": "b7ccef0f7b809afe",
+          "source_type": "app_store",
+          "star_rating": "5",
+          "category": "other",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "kitchen tile grouting needed",
+          "distance_to_centroid": 0.818296
+        },
+        {
+          "id": "b6415ab9895206d3",
+          "source_type": "app_store",
+          "star_rating": "2",
+          "category": "deep_clean",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "looking for sofa cleaning",
+          "distance_to_centroid": 0.81296
+        }
+      ]
+    },
+    {
+      "cluster": 5,
+      "size": 36,
+      "source_counts": {
+        "app_store": 9,
+        "play_store": 10,
+        "reddit": 7,
+        "youtube": 10
+      },
+      "star_rating_counts": {
+        "1": 17,
+        "3": 1,
+        "5": 1,
+        "not_rated": 17
+      },
+      "representatives": [
+        {
+          "id": "fc5380e6122d0ddf",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "water purifier problems",
+          "distance_to_centroid": 0.475901
+        },
+        {
+          "id": "4f78ee3b577d1013",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "water purifier service",
+          "distance_to_centroid": 0.516997
+        },
+        {
+          "id": "723cecd9c41692b8",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "water was not filling in my purifier tank",
+          "distance_to_centroid": 0.522716
+        },
+        {
+          "id": "7dff035218e7a3ce",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "Ordered a water purifier",
+          "distance_to_centroid": 0.544169
+        },
+        {
+          "id": "8a84a2f1a8b8e483",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "appliance_repair",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "need suggestions on water purifier",
+          "distance_to_centroid": 0.557246
+        },
+        {
+          "id": "60fb09f67e6300cc",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "water purifier not working properly after one year",
+          "distance_to_centroid": 0.564729
+        },
+        {
+          "id": "14d0131e412746c5",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "water purifier ki service",
+          "distance_to_centroid": 0.578508
+        },
+        {
+          "id": "c6d397fc79f9396e",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "water from purifier has been stopped",
+          "distance_to_centroid": 0.588776
+        }
+      ],
+      "edges": [
+        {
+          "id": "67aaa1173f4df302",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "deep_clean",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "dirty water fell in our bedroom and window",
+          "distance_to_centroid": 0.874296
+        },
+        {
+          "id": "5a923c2cdad7e5b7",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "plumbing",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "need bio septic fitting tank price",
+          "distance_to_centroid": 0.944962
+        },
+        {
+          "id": "dd48b82b7190f28a",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "suffering for drinking water",
+          "distance_to_centroid": 0.793698
+        },
+        {
+          "id": "80b5d752065a3e54",
+          "source_type": "play_store",
+          "star_rating": "3",
+          "category": "appliance_repair",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "facing problem with motor and sediment filter",
+          "distance_to_centroid": 0.862476
+        }
+      ]
+    },
+    {
+      "cluster": 6,
+      "size": 47,
+      "source_counts": {
+        "app_store": 16,
+        "play_store": 15,
+        "reddit": 9,
+        "youtube": 7
+      },
+      "star_rating_counts": {
+        "1": 26,
+        "2": 1,
+        "5": 4,
+        "not_rated": 16
+      },
+      "representatives": [
+        {
+          "id": "932e530cb95559ec",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "appliance problem",
+          "distance_to_centroid": 0.741443
+        },
+        {
+          "id": "deeb60b1818c809c",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "appliance_repair",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "freeze repair",
+          "distance_to_centroid": 0.763979
+        },
+        {
+          "id": "00455c7c46c9f4b8",
+          "source_type": "app_store",
+          "star_rating": "2",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "Ro purifier stopped working",
+          "distance_to_centroid": 0.783843
+        },
+        {
+          "id": "bba08b4af2f50498",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "appliance_repair",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "completely stopped turning on",
+          "distance_to_centroid": 0.788193
+        },
+        {
+          "id": "8400806da29e4d98",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "electrical",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "electrical problem",
+          "distance_to_centroid": 0.811555
+        },
+        {
+          "id": "409080a2d8889c98",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "filter repair needed",
+          "distance_to_centroid": 0.811658
+        },
+        {
+          "id": "c65f43e1e5b212da",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "low-pressure switch failed",
+          "distance_to_centroid": 0.813589
+        },
+        {
+          "id": "24551180a1a823d2",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "appliance_repair",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "freezer is leaking or broken",
+          "distance_to_centroid": 0.814549
+        }
+      ],
+      "edges": [
+        {
+          "id": "6d59f9db6f09e999",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "native filter replacement after two years",
+          "distance_to_centroid": 0.950204
+        },
+        {
+          "id": "028cbc1ffaa53078",
+          "source_type": "app_store",
+          "star_rating": "5",
+          "category": "salon",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "legs were completely exhausted and sore",
+          "distance_to_centroid": 1.001985
+        },
+        {
+          "id": "4979b918db24d3f2",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "deep_clean",
+          "rebooked": "yes",
+          "rebook_evidence": "implied_loyal",
+          "text": "allergy sufferer",
+          "distance_to_centroid": 0.940825
+        },
+        {
+          "id": "712116582a4ddb5b",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "mac not working",
+          "distance_to_centroid": 0.94011
+        }
+      ]
+    },
+    {
+      "cluster": 7,
+      "size": 14,
+      "source_counts": {
+        "app_store": 3,
+        "play_store": 5,
+        "reddit": 4,
+        "youtube": 2
+      },
+      "star_rating_counts": {
+        "1": 7,
+        "2": 1,
+        "not_rated": 6
+      },
+      "representatives": [
+        {
+          "id": "e8bc71fd1a130a6b",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "festival time",
+          "distance_to_centroid": 0.673474
+        },
+        {
+          "id": "e173b570a22e0f54",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "deep_clean",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "guests are coming",
+          "distance_to_centroid": 0.687566
+        },
+        {
+          "id": "f5ac5b600954edd9",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "salon",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "diwali",
+          "distance_to_centroid": 0.71114
+        },
+        {
+          "id": "237f9fbc3a636f77",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "other",
+          "rebooked": "yes",
+          "rebook_evidence": "explicit_yes",
+          "text": "having guests",
+          "distance_to_centroid": 0.735892
+        },
+        {
+          "id": "a27a5b7b0f97b45d",
+          "source_type": "play_store",
+          "star_rating": "2",
+          "category": "other",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "festive season",
+          "distance_to_centroid": 0.747217
+        },
+        {
+          "id": "7d2d0c0408e4f5be",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "salon",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "needed instant booking for festival",
+          "distance_to_centroid": 0.758401
+        },
+        {
+          "id": "6f251035fd451de4",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "deep_clean",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "Diwali festive season",
+          "distance_to_centroid": 0.79197
+        },
+        {
+          "id": "588484d8252dee8b",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "ac_service",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "inaugural date",
+          "distance_to_centroid": 0.845927
+        }
+      ],
+      "edges": [
+        {
+          "id": "cd58d100c5c109c8",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "salon",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "wedding is coming up soon",
+          "distance_to_centroid": 0.900676
+        },
+        {
+          "id": "9a9a27e643dcab91",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "salon",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "want to surprise my friend with a spa experience",
+          "distance_to_centroid": 0.955216
+        },
+        {
+          "id": "1ec3d1f146504f2a",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "deep_clean",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "Dasara approaching",
+          "distance_to_centroid": 0.901268
+        },
+        {
+          "id": "1c573e0d7a44bcb9",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "electrical",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "fan motor service",
+          "distance_to_centroid": 0.921551
+        }
+      ]
+    },
+    {
+      "cluster": 8,
+      "size": 53,
+      "source_counts": {
+        "app_store": 20,
+        "play_store": 19,
+        "reddit": 6,
+        "youtube": 8
+      },
+      "star_rating_counts": {
+        "1": 30,
+        "2": 4,
+        "3": 2,
+        "4": 2,
+        "5": 1,
+        "not_rated": 14
+      },
+      "representatives": [
+        {
+          "id": "ec1a443d53b9238c",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "deep_clean",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "booked the wrong service",
+          "distance_to_centroid": 0.658868
+        },
+        {
+          "id": "27cee9a3fdcf40c7",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "other",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "service was either unavailable or not getting professional on time",
+          "distance_to_centroid": 0.703876
+        },
+        {
+          "id": "ad8ec9657e3d33b2",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "other",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "mistake made during service",
+          "distance_to_centroid": 0.72155
+        },
+        {
+          "id": "35d57dac1e2c9655",
+          "source_type": "app_store",
+          "star_rating": "4",
+          "category": "unknown",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "delay in service",
+          "distance_to_centroid": 0.724914
+        },
+        {
+          "id": "755b7e2e82de2e35",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "booked insta service",
+          "distance_to_centroid": 0.72956
+        },
+        {
+          "id": "c195c5de5e924263",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "ac_service",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "complain kese karte hai ac service",
+          "distance_to_centroid": 0.741182
+        },
+        {
+          "id": "fd5843b59e9af0eb",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "other",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "Insta Help service getting cancelled at the last minute",
+          "distance_to_centroid": 0.754096
+        },
+        {
+          "id": "79ee85f4046d886c",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "other",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "scheduled bookings but no response from helpers",
+          "distance_to_centroid": 0.762033
+        }
+      ],
+      "edges": [
+        {
+          "id": "ef2186095bfdf86c",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "output TDS was high",
+          "distance_to_centroid": 0.937652
+        },
+        {
+          "id": "b8b0a1b67f57be43",
+          "source_type": "play_store",
+          "star_rating": "2",
+          "category": "salon",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "minimum order value restriction",
+          "distance_to_centroid": 1.002856
+        },
+        {
+          "id": "c52fa63bdfc09836",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "other",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "shut down their cook service",
+          "distance_to_centroid": 0.924015
+        },
+        {
+          "id": "093f54ead846547f",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "output TDS was high from the day it was installed",
+          "distance_to_centroid": 0.917804
+        }
+      ]
+    },
+    {
+      "cluster": 9,
+      "size": 34,
+      "source_counts": {
+        "play_store": 1,
+        "reddit": 1,
+        "youtube": 32
+      },
+      "star_rating_counts": {
+        "1": 1,
+        "not_rated": 33
+      },
+      "representatives": [
+        {
+          "id": "a56258b86b494feb",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "pest_control",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "bahot khatmal hogye h",
+          "distance_to_centroid": 0.435671
+        },
+        {
+          "id": "52e99597950e39ea",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "pest_control",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "bohot khatmal ho rhe h",
+          "distance_to_centroid": 0.4592
+        },
+        {
+          "id": "fcff62ae7497bd99",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "pest_control",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "bhout jada khatmal ho gaiya hai",
+          "distance_to_centroid": 0.487214
+        },
+        {
+          "id": "d5f3ee1562884653",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "pest_control",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "khatmal ko marny k ly",
+          "distance_to_centroid": 0.493033
+        },
+        {
+          "id": "d4763c1a1aeec9cd",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "pest_control",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "ghar par bahut khatmal hai",
+          "distance_to_centroid": 0.506716
+        },
+        {
+          "id": "9c43574359d11148",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "electrical",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "Bend ghalat bnaya ha",
+          "distance_to_centroid": 0.512779
+        },
+        {
+          "id": "743b3c831dd183eb",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "pest_control",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "khatmal hai",
+          "distance_to_centroid": 0.513815
+        },
+        {
+          "id": "5caf84a2fd0e66b0",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "electrical",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "fitting puri kharab ki hai",
+          "distance_to_centroid": 0.531156
+        }
+      ],
+      "edges": [
+        {
+          "id": "0ecddc87944c53f4",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "other",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "society wali maids ki manmaani aur dadagiri",
+          "distance_to_centroid": 0.807786
+        },
+        {
+          "id": "c5342d5a11972b6d",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "ac_service",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "stabilizer ke sath chalane per automatic off or on hote rahata Hai",
+          "distance_to_centroid": 0.897755
+        },
+        {
+          "id": "2b00eada49677f2d",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "other",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "booking ke liye pahle pronto acount me paise daalna hota",
+          "distance_to_centroid": 0.705502
+        },
+        {
+          "id": "c98c84db74fc562b",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "other",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "mujhe house made chaiye",
+          "distance_to_centroid": 0.755477
+        }
+      ]
+    },
+    {
+      "cluster": 10,
+      "size": 15,
+      "source_counts": {
+        "play_store": 1,
+        "reddit": 13,
+        "youtube": 1
+      },
+      "star_rating_counts": {
+        "1": 1,
+        "not_rated": 14
+      },
+      "representatives": [
+        {
+          "id": "a1c0471901395fc9",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "salon",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "waxing",
+          "distance_to_centroid": 0.639587
+        },
+        {
+          "id": "75a5589448974418",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "salon",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "want to wax",
+          "distance_to_centroid": 0.646561
+        },
+        {
+          "id": "4c2290175dd4f6a5",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "painting",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "painting job",
+          "distance_to_centroid": 0.692746
+        },
+        {
+          "id": "a630bcc6eaf54dce",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "salon",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "hair styling needed",
+          "distance_to_centroid": 0.709222
+        },
+        {
+          "id": "a5807accdc9aa1cd",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "salon",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "brazillian waxing",
+          "distance_to_centroid": 0.759936
+        },
+        {
+          "id": "007710982898df5f",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "salon",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "considering booking a haircut",
+          "distance_to_centroid": 0.761653
+        },
+        {
+          "id": "d71b5ad78ccc23d3",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "salon",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "grooming trimming is always messy",
+          "distance_to_centroid": 0.775217
+        },
+        {
+          "id": "b4cf07693d4ecd24",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "painting",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "painting my home",
+          "distance_to_centroid": 0.787551
+        }
+      ],
+      "edges": [
+        {
+          "id": "341acef67cf605eb",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "salon",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "party makeup",
+          "distance_to_centroid": 0.814261
+        },
+        {
+          "id": "ce1edcc0440f0e8a",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "salon",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "want to get massaged by a man",
+          "distance_to_centroid": 0.922398
+        },
+        {
+          "id": "357657c56cc26c6d",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "painting",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "painting the house",
+          "distance_to_centroid": 0.82504
+        },
+        {
+          "id": "39403d7980f09272",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "painting",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "tenant damaged wall painting",
+          "distance_to_centroid": 0.889017
+        }
+      ]
+    },
+    {
+      "cluster": 11,
+      "size": 39,
+      "source_counts": {
+        "app_store": 4,
+        "play_store": 3,
+        "reddit": 7,
+        "youtube": 25
+      },
+      "star_rating_counts": {
+        "1": 5,
+        "2": 1,
+        "4": 1,
+        "not_rated": 32
+      },
+      "representatives": [
+        {
+          "id": "63d80139c85450c2",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "plumbing",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "leaking water pipes",
+          "distance_to_centroid": 0.596533
+        },
+        {
+          "id": "e69a3e36876c8b04",
+          "source_type": "app_store",
+          "star_rating": "4",
+          "category": "plumbing",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "water pipe leakage",
+          "distance_to_centroid": 0.626473
+        },
+        {
+          "id": "afc92c63074f602c",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "plumbing",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "pipe ka outlet galat hai",
+          "distance_to_centroid": 0.627502
+        },
+        {
+          "id": "d810263046d76f97",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "plumbing",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "pipe saaf karne",
+          "distance_to_centroid": 0.659502
+        },
+        {
+          "id": "ee2f25bd85e30b2d",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "plumbing",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "leaking",
+          "distance_to_centroid": 0.669493
+        },
+        {
+          "id": "92e3e586e5462552",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "ac_service",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "Air pipe galat jagah lagaya hai",
+          "distance_to_centroid": 0.674239
+        },
+        {
+          "id": "24a36248121ed23c",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "plumbing",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "valve was still leaking",
+          "distance_to_centroid": 0.676741
+        },
+        {
+          "id": "d7f9ed1b4168f33b",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "plumbing",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "leakage",
+          "distance_to_centroid": 0.678091
+        }
+      ],
+      "edges": [
+        {
+          "id": "e4b3833b838214ac",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "electrical",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "kitchen sockets tripping the entire house when using induction stove",
+          "distance_to_centroid": 0.858945
+        },
+        {
+          "id": "b44e81fae8c45930",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "technicians charging higher quotes",
+          "distance_to_centroid": 1.011492
+        },
+        {
+          "id": "392096e44a2c1ce9",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "ac_service",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "all gas drained",
+          "distance_to_centroid": 0.817016
+        },
+        {
+          "id": "4da5a6c9bfb447a4",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "plumbing",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "Tank kaybqareeb itnay bends",
+          "distance_to_centroid": 0.819445
+        }
+      ]
+    },
+    {
+      "cluster": 12,
+      "size": 33,
+      "source_counts": {
+        "app_store": 3,
+        "play_store": 3,
+        "reddit": 4,
+        "youtube": 23
+      },
+      "star_rating_counts": {
+        "1": 4,
+        "3": 1,
+        "5": 1,
+        "not_rated": 27
+      },
+      "representatives": [
+        {
+          "id": "0826a1a8e2a13b76",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "plumbing",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "तोटी बिठाणे",
+          "distance_to_centroid": 0.532503
+        },
+        {
+          "id": "91f009d6a9902e31",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "pest_control",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "উই পোকা, আরশোলার ট্রিটমেন্ট চাই",
+          "distance_to_centroid": 0.673677
+        },
+        {
+          "id": "c9a9043514ac39dd",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "plumbing",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "manguera rota",
+          "distance_to_centroid": 0.68175
+        },
+        {
+          "id": "45ed4a942ccc04c1",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "painting",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "dewaro pr hore h",
+          "distance_to_centroid": 0.681989
+        },
+        {
+          "id": "a1143ec6bac14f3f",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "pest_control",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "Deemak k liye karani ha",
+          "distance_to_centroid": 0.705152
+        },
+        {
+          "id": "d3b8ed6b17cc434a",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "plumbing",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "valve ke dono taraf union hona chahiye tha",
+          "distance_to_centroid": 0.732784
+        },
+        {
+          "id": "8cc1b96c85de6790",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "salon",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "edapally",
+          "distance_to_centroid": 0.734304
+        },
+        {
+          "id": "50fd3737a5099e5c",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "appliance_repair",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "ref namin beglang nawalang ng lame una yon freezer",
+          "distance_to_centroid": 0.753131
+        }
+      ],
+      "edges": [
+        {
+          "id": "d893adef93667809",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "appliance_repair",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "frrze tik korar",
+          "distance_to_centroid": 0.932243
+        },
+        {
+          "id": "30fdcb37f93b86c7",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "faced two major issues within 1.5 years",
+          "distance_to_centroid": 1.002572
+        },
+        {
+          "id": "9b5f0bdf5fc64158",
+          "source_type": "app_store",
+          "star_rating": "5",
+          "category": "unknown",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "everyday challenges",
+          "distance_to_centroid": 0.920138
+        },
+        {
+          "id": "d2cbdc6a356c7dd7",
+          "source_type": "app_store",
+          "star_rating": "3",
+          "category": "deep_clean",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "don't have time",
+          "distance_to_centroid": 0.919072
+        }
+      ]
+    },
+    {
+      "cluster": 13,
+      "size": 21,
+      "source_counts": {
+        "app_store": 4,
+        "play_store": 1,
+        "reddit": 5,
+        "youtube": 11
+      },
+      "star_rating_counts": {
+        "1": 5,
+        "not_rated": 16
+      },
+      "representatives": [
+        {
+          "id": "9834bb03cf106b71",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "ac_service",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "AC maintenance",
+          "distance_to_centroid": 0.442385
+        },
+        {
+          "id": "45390975b595441d",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "ac_service",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "AC repair and service needed",
+          "distance_to_centroid": 0.530593
+        },
+        {
+          "id": "01e2928008227da2",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "ac_service",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "new AC",
+          "distance_to_centroid": 0.536826
+        },
+        {
+          "id": "9401da3cff57ccf1",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "ac_service",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "AC servicing needed",
+          "distance_to_centroid": 0.538501
+        },
+        {
+          "id": "74951c976aa436a0",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "ac_service",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "AC services",
+          "distance_to_centroid": 0.569672
+        },
+        {
+          "id": "28c07c6725d795fa",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "ac_service",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "want to clean AC",
+          "distance_to_centroid": 0.576134
+        },
+        {
+          "id": "cc0c285ba6fb10b5",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "ac_service",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "AC repair issue",
+          "distance_to_centroid": 0.583895
+        },
+        {
+          "id": "3d8880397abd3e2f",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "ac_service",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "AC cleaning done",
+          "distance_to_centroid": 0.586896
+        }
+      ],
+      "edges": [
+        {
+          "id": "737429ab09ae0f2d",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "ac_service",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "Washing AC Coil",
+          "distance_to_centroid": 0.712559
+        },
+        {
+          "id": "3701220af4b6a65b",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "ac_service",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "AC gak dingin",
+          "distance_to_centroid": 0.844782
+        },
+        {
+          "id": "73afc8715b71898a",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "ac_service",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "have 4 AC units at my home",
+          "distance_to_centroid": 0.734688
+        },
+        {
+          "id": "bd83ddcf7112b19f",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "ac_service",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "ac gas filling",
+          "distance_to_centroid": 0.757573
+        }
+      ]
+    },
+    {
+      "cluster": 14,
+      "size": 21,
+      "source_counts": {
+        "app_store": 2,
+        "play_store": 7,
+        "reddit": 7,
+        "youtube": 5
+      },
+      "star_rating_counts": {
+        "1": 6,
+        "5": 3,
+        "not_rated": 12
+      },
+      "representatives": [
+        {
+          "id": "83dd88aa1bdfd65d",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "deep_clean",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "move into a home",
+          "distance_to_centroid": 0.684736
+        },
+        {
+          "id": "a0b7d7bcba323fb8",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "other",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "bought a home",
+          "distance_to_centroid": 0.690861
+        },
+        {
+          "id": "a151b56288c22238",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "deep_clean",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "house help have straight-up vanished",
+          "distance_to_centroid": 0.708523
+        },
+        {
+          "id": "184191fd28ef95bc",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "other",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "cannot book a house help",
+          "distance_to_centroid": 0.716146
+        },
+        {
+          "id": "d09871857e3ba65d",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "electrical",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "small maintenance to be done in my rented flat",
+          "distance_to_centroid": 0.76156
+        },
+        {
+          "id": "b4cd5fd2783e99a2",
+          "source_type": "play_store",
+          "star_rating": "5",
+          "category": "other",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "hastle free of regular house help with unrealistic demands",
+          "distance_to_centroid": 0.772952
+        },
+        {
+          "id": "b3d3bf8fd9784236",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "deep_clean",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "moved into a flat",
+          "distance_to_centroid": 0.777682
+        },
+        {
+          "id": "891d843d41d16d3e",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "other",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "No househelp is available",
+          "distance_to_centroid": 0.780076
+        }
+      ],
+      "edges": [
+        {
+          "id": "e91ee09501ea085e",
+          "source_type": "play_store",
+          "star_rating": "5",
+          "category": "salon",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "can't go to the saloon",
+          "distance_to_centroid": 0.897707
+        },
+        {
+          "id": "d2efbdee82985c8f",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "other",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "install just two small doors",
+          "distance_to_centroid": 0.947973
+        },
+        {
+          "id": "d57e3cd7e45f20b2",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "deep_clean",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "had to travel",
+          "distance_to_centroid": 0.900612
+        },
+        {
+          "id": "a06dc5c9ec8dd8c0",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "other",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "bought furniture from Amazon",
+          "distance_to_centroid": 0.92932
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "id": "post_service_expectation-1",
+  "field": "post_service_expectation",
+  "fieldLabel": "Post-service expectation",
+  "fieldDescription": "What customers expect after a job is marked complete.",
+  "tone": "expectation",
+  "cluster": 1,
+  "name": "Improve Communication and Scheduling Control",
+  "originalName": "Improve Communication and Scheduling Control",
+  "definition": "Customers expect professionals to respect time slots, obtain approval before rescheduling, and provide clear ways to connect with human executives.",
+  "size": 13,
+  "fieldItems": 122,
+  "sharePct": 10.7,
+  "share": "13/122 (10.7%)",
+  "evidenceStrength": "moderate",
+  "confidence": "high",
+  "coherent": true,
+  "splitSuggestion": "",
+  "mergedFrom": [],
+  "quotes": [
+    {
+      "id": "41ef6f335b9d8463",
+      "source_type": "play_store",
+      "text": "respect the customer's chosen time slots"
+    },
+    {
+      "id": "cf15b5310c261b8d",
+      "source_type": "app_store",
+      "text": "customer's approval needs to be taken by you before rescheduling"
+    },
+    {
+      "id": "6041dcc1762b0c95",
+      "source_type": "play_store",
+      "text": "direct customer executive to contact"
+    }
+  ],
+  "splits": {
+    "source_type": {
+      "app_store": {
+        "count": 8,
+        "percent": 61.5,
+        "display": "8 (61.5%)",
+        "flag": "small n"
+      },
+      "play_store": {
+        "count": 3,
+        "percent": 23.1,
+        "display": "3 (23.1%)",
+        "flag": "small n"
+      },
+      "reddit": {
+        "count": 1,
+        "percent": 7.7,
+        "display": "1 (7.7%)",
+        "flag": "small n"
+      },
+      "youtube": {
+        "count": 1,
+        "percent": 7.7,
+        "display": "1 (7.7%)",
+        "flag": "small n"
+      }
+    },
+    "star_band": {
+      "1-2": {
+        "count": 2,
+        "percent": 15.4,
+        "display": "2 (15.4%)",
+        "flag": "small n"
+      },
+      "3": {
+        "count": 4,
+        "percent": 30.8,
+        "display": "4 (30.8%)",
+        "flag": "small n"
+      },
+      "4-5": {
+        "count": 5,
+        "percent": 38.5,
+        "display": "5 (38.5%)",
+        "flag": "small n"
+      },
+      "not_rated": {
+        "count": 2,
+        "percent": 15.4,
+        "display": "2 (15.4%)",
+        "flag": "small n"
+      }
+    },
+    "category": {
+      "ac_service": {
+        "count": 1,
+        "percent": 7.7,
+        "display": "1 (7.7%)",
+        "flag": "small n"
+      },
+      "appliance_repair": {
+        "count": 1,
+        "percent": 7.7,
+        "display": "1 (7.7%)",
+        "flag": "small n"
+      },
+      "other": {
+        "count": 2,
+        "percent": 15.4,
+        "display": "2 (15.4%)",
+        "flag": "small n"
+      },
+      "unknown": {
+        "count": 9,
+        "percent": 69.2,
+        "display": "9 (69.2%)",
+        "flag": "small n"
+      }
+    },
+    "rebooked": {
+      "no": {
+        "count": 2,
+        "percent": 15.4,
+        "display": "2 (15.4%)",
+        "flag": "small n"
+      },
+      "unclear": {
+        "count": 11,
+        "percent": 84.6,
+        "display": "11 (84.6%)",
+        "flag": "small n"
+      }
+    },
+    "rebook_evidence": {
+      "explicit_no": {
+        "count": 2,
+        "percent": 15.4,
+        "display": "2 (15.4%)",
+        "flag": "small n"
+      },
+      "not_mentioned": {
+        "count": 11,
+        "percent": 84.6,
+        "display": "11 (84.6%)",
+        "flag": "small n"
+      }
+    }
+  },
+  "sourceSplits": [
+    {
+      "label": "app_store",
+      "count": 8,
+      "percent": 61.5,
+      "display": "8 (61.5%)",
+      "smallN": true
+    },
+    {
+      "label": "play_store",
+      "count": 3,
+      "percent": 23.1,
+      "display": "3 (23.1%)",
+      "smallN": true
+    },
+    {
+      "label": "reddit",
+      "count": 1,
+      "percent": 7.7,
+      "display": "1 (7.7%)",
+      "smallN": true
+    },
+    {
+      "label": "youtube",
+      "count": 1,
+      "percent": 7.7,
+      "display": "1 (7.7%)",
+      "smallN": true
+    }
+  ],
+  "starSplits": [
+    {
+      "label": "4-5",
+      "count": 5,
+      "percent": 38.5,
+      "display": "5 (38.5%)",
+      "smallN": true
+    },
+    {
+      "label": "3",
+      "count": 4,
+      "percent": 30.8,
+      "display": "4 (30.8%)",
+      "smallN": true
+    },
+    {
+      "label": "1-2",
+      "count": 2,
+      "percent": 15.4,
+      "display": "2 (15.4%)",
+      "smallN": true
+    },
+    {
+      "label": "not_rated",
+      "count": 2,
+      "percent": 15.4,
+      "display": "2 (15.4%)",
+      "smallN": true
+    }
+  ],
+  "topSource": {
+    "label": "app_store",
+    "count": 8,
+    "percent": 61.5,
+    "display": "8 (61.5%)",
+    "smallN": true
+  },
+  "topStarBand": {
+    "label": "4-5",
+    "count": 5,
+    "percent": 38.5,
+    "display": "5 (38.5%)",
+    "smallN": true
+  },
+  "evidenceFile": "evidence/post_service_expectation-1.json",
+  "limitation": "Public posts over-represent bad experiences, and silent churners leave no trace. Treat these clusters as patterns in public text, not population estimates.",
+  "generatedAt": "2026-12-03T05:13:17.402203+00:00",
+  "allSplits": {
+    "source_type": [
+      {
+        "label": "app_store",
+        "count": 8,
+        "percent": 61.5,
+        "display": "8 (61.5%)",
+        "smallN": true
+      },
+      {
+        "label": "play_store",
+        "count": 3,
+        "percent": 23.1,
+        "display": "3 (23.1%)",
+        "smallN": true
+      },
+      {
+        "label": "reddit",
+        "count": 1,
+        "percent": 7.7,
+        "display": "1 (7.7%)",
+        "smallN": true
+      },
+      {
+        "label": "youtube",
+        "count": 1,
+        "percent": 7.7,
+        "display": "1 (7.7%)",
+        "smallN": true
+      }
+    ],
+    "star_band": [
+      {
+        "label": "4-5",
+        "count": 5,
+        "percent": 38.5,
+        "display": "5 (38.5%)",
+        "smallN": true
+      },
+      {
+        "label": "3",
+        "count": 4,
+        "percent": 30.8,
+        "display": "4 (30.8%)",
+        "smallN": true
+      },
+      {
+        "label": "1-2",
+        "count": 2,
+        "percent": 15.4,
+        "display": "2 (15.4%)",
+        "smallN": true
+      },
+      {
+        "label": "not_rated",
+        "count": 2,
+        "percent": 15.4,
+        "display": "2 (15.4%)",
+        "smallN": true
+      }
+    ],
+    "category": [
+      {
+        "label": "unknown",
+        "count": 9,
+        "percent": 69.2,
+        "display": "9 (69.2%)",
+        "smallN": true
+      },
+      {
+        "label": "other",
+        "count": 2,
+        "percent": 15.4,
+        "display": "2 (15.4%)",
+        "smallN": true
+      },
+      {
+        "label": "ac_service",
+        "count": 1,
+        "percent": 7.7,
+        "display": "1 (7.7%)",
+        "smallN": true
+      },
+      {
+        "label": "appliance_repair",
+        "count": 1,
+        "percent": 7.7,
+        "display": "1 (7.7%)",
+        "smallN": true
+      }
+    ],
+    "rebooked": [
+      {
+        "label": "unclear",
+        "count": 11,
+        "percent": 84.6,
+        "display": "11 (84.6%)",
+        "smallN": true
+      },
+      {
+        "label": "no",
+        "count": 2,
+        "percent": 15.4,
+        "display": "2 (15.4%)",
+        "smallN": true
+      }
+    ],
+    "rebook_evidence": [
+      {
+        "label": "not_mentioned",
+        "count": 11,
+        "percent": 84.6,
+        "display": "11 (84.6%)",
+        "smallN": true
+      },
+      {
+        "label": "explicit_no",
+        "count": 2,
+        "percent": 15.4,
+        "display": "2 (15.4%)",
+        "smallN": true
+      }
+    ]
+  },
+  "reviewNote": "This theme retained its AI-generated name after review."
+}

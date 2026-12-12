@@ -1,0 +1,1988 @@
+{
+  "field": "reason_rebooked_or_not",
+  "k": 17,
+  "cluster_ids": [
+    0,
+    2,
+    3,
+    6,
+    8,
+    10,
+    11,
+    12,
+    15,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
+  ],
+  "random_state": 42,
+  "n_init": 10,
+  "limitation": "Public posts over-represent bad experiences, and silent churners leave no trace. Treat these clusters as patterns in public text, not population estimates.",
+  "clusters": [
+    {
+      "cluster": 0,
+      "size": 29,
+      "source_counts": {
+        "app_store": 12,
+        "play_store": 12,
+        "reddit": 3,
+        "youtube": 2
+      },
+      "star_rating_counts": {
+        "1": 23,
+        "5": 1,
+        "not_rated": 5
+      },
+      "representatives": [
+        {
+          "id": "cd098fec5fb6d3ac",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "They assign terrible professionals and on cancellation, they charge customers without any service",
+          "distance_to_centroid": 0.6585
+        },
+        {
+          "id": "4fd47678d98fe270",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "they send non professional and don't do work",
+          "distance_to_centroid": 0.680032
+        },
+        {
+          "id": "2e16fe9999aaf588",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "Their professionals no longer feel trained or courteous",
+          "distance_to_centroid": 0.706924
+        },
+        {
+          "id": "54c7a9cd4cf37d4b",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "salon",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "make all the previous professionals unavailable",
+          "distance_to_centroid": 0.707217
+        },
+        {
+          "id": "88e0f00993e4773b",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "customer care not willing to send any technician",
+          "distance_to_centroid": 0.717378
+        },
+        {
+          "id": "b44e81fae8c45930",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "technician harassed me and customer service unhelpful",
+          "distance_to_centroid": 0.718007
+        },
+        {
+          "id": "2a1cb47111502904",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "deep_clean",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "Helpers repeatedly refuse booked duties",
+          "distance_to_centroid": 0.720171
+        },
+        {
+          "id": "f15306f6b8f52845",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "Technicians are not even willing to come",
+          "distance_to_centroid": 0.735924
+        }
+      ],
+      "edges": [
+        {
+          "id": "b8308c9abe29e13c",
+          "source_type": "play_store",
+          "star_rating": "5",
+          "category": "unknown",
+          "rebooked": "yes",
+          "rebook_evidence": "explicit_yes",
+          "text": "punctuality & well mannered employees",
+          "distance_to_centroid": 0.892847
+        },
+        {
+          "id": "56b688760cb6c5d6",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "other",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "carpenters/plumbers are completely clueless",
+          "distance_to_centroid": 1.039287
+        },
+        {
+          "id": "84b7f1143dc7f407",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "they were not professionals and all four times we faced severe problems",
+          "distance_to_centroid": 0.841178
+        },
+        {
+          "id": "5dcb8d9627287a11",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "team calls us n deny for the service n you guys deduct the costumer payment",
+          "distance_to_centroid": 0.864544
+        }
+      ]
+    },
+    {
+      "cluster": 2,
+      "size": 25,
+      "source_counts": {
+        "app_store": 15,
+        "play_store": 8,
+        "reddit": 2
+      },
+      "star_rating_counts": {
+        "1": 19,
+        "2": 2,
+        "3": 1,
+        "5": 1,
+        "not_rated": 2
+      },
+      "representatives": [
+        {
+          "id": "4e756283f1bd1679",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "Extremely disappointing experience and pathetic customer handling",
+          "distance_to_centroid": 0.593113
+        },
+        {
+          "id": "79cee335dcbb9e95",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "broken customer experience",
+          "distance_to_centroid": 0.634225
+        },
+        {
+          "id": "e8a58a9e69e74d62",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "No response from customer care pathetic",
+          "distance_to_centroid": 0.653931
+        },
+        {
+          "id": "09815e6097997343",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "horrible experience with customer support and professionals",
+          "distance_to_centroid": 0.668483
+        },
+        {
+          "id": "b7544703387a8126",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "misleading diagnosis and zero customer support",
+          "distance_to_centroid": 0.67104
+        },
+        {
+          "id": "968224ec88cee274",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "after-sales service is equally disappointing",
+          "distance_to_centroid": 0.745486
+        },
+        {
+          "id": "aeef15aaad58d0ac",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "dupe the customer",
+          "distance_to_centroid": 0.747
+        },
+        {
+          "id": "409080a2d8889c98",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "No service after buying",
+          "distance_to_centroid": 0.750835
+        }
+      ],
+      "edges": [
+        {
+          "id": "59ef116698cfdc61",
+          "source_type": "app_store",
+          "star_rating": "5",
+          "category": "deep_clean",
+          "rebooked": "yes",
+          "rebook_evidence": "explicit_yes",
+          "text": "more than 20 bookings",
+          "distance_to_centroid": 0.908728
+        },
+        {
+          "id": "d2cbdc6a356c7dd7",
+          "source_type": "app_store",
+          "star_rating": "3",
+          "category": "deep_clean",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "UC refused stating out of claim period",
+          "distance_to_centroid": 1.018147
+        },
+        {
+          "id": "03ca753cb19924db",
+          "source_type": "app_store",
+          "star_rating": "2",
+          "category": "salon",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "urban company seems unfair to them",
+          "distance_to_centroid": 0.881415
+        },
+        {
+          "id": "93727309bfc8a7b5",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "fraud company",
+          "distance_to_centroid": 0.899021
+        }
+      ]
+    },
+    {
+      "cluster": 3,
+      "size": 27,
+      "source_counts": {
+        "app_store": 11,
+        "play_store": 15,
+        "youtube": 1
+      },
+      "star_rating_counts": {
+        "1": 25,
+        "2": 1,
+        "not_rated": 1
+      },
+      "representatives": [
+        {
+          "id": "341acef67cf605eb",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "salon",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "booking was cancelled last minute",
+          "distance_to_centroid": 0.54216
+        },
+        {
+          "id": "166a9bad8b4f420b",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "salon",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "they cancelled my booking 4 to 5 times",
+          "distance_to_centroid": 0.600103
+        },
+        {
+          "id": "e81d957afdfd0632",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "booking cancelled last minute and useless chatbot",
+          "distance_to_centroid": 0.617534
+        },
+        {
+          "id": "b547d65b9510535c",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "deep_clean",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "technician still did not show up and booking was automatically cancelled",
+          "distance_to_centroid": 0.625523
+        },
+        {
+          "id": "ee15317b206476d4",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "the professional called me and cancelled the booking twice",
+          "distance_to_centroid": 0.634527
+        },
+        {
+          "id": "1e7330f6b6ee02f4",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "order got cancelled without checking",
+          "distance_to_centroid": 0.634988
+        },
+        {
+          "id": "aff333a267a9f335",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "salon",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "professionals cancelled at the last moment",
+          "distance_to_centroid": 0.639978
+        },
+        {
+          "id": "291d3c42e0b23894",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "every time service gets cancelled",
+          "distance_to_centroid": 0.652779
+        }
+      ],
+      "edges": [
+        {
+          "id": "7b263f50f9376e94",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "Agents simply cancel in the last min and the chat bot is pathetic",
+          "distance_to_centroid": 0.766375
+        },
+        {
+          "id": "0f9a11cc885ed203",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "electrical",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "The new partner cancels on me, wastes my time, and I am charged cancellation fee",
+          "distance_to_centroid": 0.847616
+        },
+        {
+          "id": "79ee85f4046d886c",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "other",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "They always cancels booking",
+          "distance_to_centroid": 0.725289
+        },
+        {
+          "id": "387514b71275fc31",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "salon",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "she cancelled",
+          "distance_to_centroid": 0.7496
+        }
+      ]
+    },
+    {
+      "cluster": 6,
+      "size": 62,
+      "source_counts": {
+        "app_store": 15,
+        "play_store": 30,
+        "reddit": 5,
+        "youtube": 12
+      },
+      "star_rating_counts": {
+        "1": 39,
+        "2": 2,
+        "4": 1,
+        "5": 3,
+        "not_rated": 17
+      },
+      "representatives": [
+        {
+          "id": "101256ac6f5c8686",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "other",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "very bad service",
+          "distance_to_centroid": 0.51875
+        },
+        {
+          "id": "ad5c1da83d0e427c",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "other",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "Pathetic service",
+          "distance_to_centroid": 0.525696
+        },
+        {
+          "id": "9b229338b97773f4",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "Horrendous service",
+          "distance_to_centroid": 0.580824
+        },
+        {
+          "id": "2622d1afcda2afba",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "deep_clean",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "what a terrible terrible service",
+          "distance_to_centroid": 0.589626
+        },
+        {
+          "id": "9398714aa7ff38aa",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "Worst service",
+          "distance_to_centroid": 0.597547
+        },
+        {
+          "id": "466ebcebe764a667",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "pathetic customer service and poor handling",
+          "distance_to_centroid": 0.617662
+        },
+        {
+          "id": "d795284cd15460e7",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "pathetic and disgusting service and customer care",
+          "distance_to_centroid": 0.618249
+        },
+        {
+          "id": "a53c206a0c829d90",
+          "source_type": "play_store",
+          "star_rating": "2",
+          "category": "painting",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "After service is very very bad",
+          "distance_to_centroid": 0.62837
+        }
+      ],
+      "edges": [
+        {
+          "id": "beaf9c69a5efbbd6",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "sman ko todne wala",
+          "distance_to_centroid": 0.991687
+        },
+        {
+          "id": "5f7d9781f053502b",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "plumbing",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "he was trying to scare us by giving us ultra high quotations for the material",
+          "distance_to_centroid": 1.097029
+        },
+        {
+          "id": "9053eb219b516bf8",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "ac_service",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "sirf indoor jali bahar nikalke saff ki",
+          "distance_to_centroid": 0.9306
+        },
+        {
+          "id": "afb528d9aa6e5b8a",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "my 1st experience was really terrible",
+          "distance_to_centroid": 0.894276
+        }
+      ]
+    },
+    {
+      "cluster": 8,
+      "size": 32,
+      "source_counts": {
+        "app_store": 17,
+        "play_store": 11,
+        "reddit": 2,
+        "youtube": 2
+      },
+      "star_rating_counts": {
+        "1": 27,
+        "5": 1,
+        "not_rated": 4
+      },
+      "representatives": [
+        {
+          "id": "e8a0743846d4a1f1",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "deep_clean",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "professional did not show up",
+          "distance_to_centroid": 0.682841
+        },
+        {
+          "id": "eb974ec18a8e230a",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "professional did not came",
+          "distance_to_centroid": 0.696481
+        },
+        {
+          "id": "30fdcb37f93b86c7",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "technician rescheduled without proper information and nobody has visited",
+          "distance_to_centroid": 0.70536
+        },
+        {
+          "id": "368b1aa574ca6851",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "assigned help never arrives",
+          "distance_to_centroid": 0.708749
+        },
+        {
+          "id": "66979ccbeb47ac82",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "staff not coming timely",
+          "distance_to_centroid": 0.711497
+        },
+        {
+          "id": "6ec3f839089f7dea",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "professional scheduled for the third day never showed up",
+          "distance_to_centroid": 0.712034
+        },
+        {
+          "id": "8d68c8fa5c7ebf6a",
+          "source_type": "app_store",
+          "star_rating": "5",
+          "category": "other",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "professional never showed up",
+          "distance_to_centroid": 0.717276
+        },
+        {
+          "id": "9e237c12ecc0a95b",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "no technician was available at the scheduled time",
+          "distance_to_centroid": 0.720116
+        }
+      ],
+      "edges": [
+        {
+          "id": "a14f0c18d0fe514f",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "salon",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "insta help dint arrive and spoke rudely",
+          "distance_to_centroid": 0.904162
+        },
+        {
+          "id": "712116582a4ddb5b",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "engeneer doesn't know anything about mac",
+          "distance_to_centroid": 0.995755
+        },
+        {
+          "id": "622528a0e494aa6d",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "overcharged me for a spare part 10x off the app and their support team did nothing",
+          "distance_to_centroid": 0.902926
+        },
+        {
+          "id": "6a921fd0466b4add",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "deep_clean",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "worker cancelled and help centre keep you waiting",
+          "distance_to_centroid": 0.883758
+        }
+      ]
+    },
+    {
+      "cluster": 10,
+      "size": 22,
+      "source_counts": {
+        "app_store": 3,
+        "play_store": 9,
+        "reddit": 1,
+        "youtube": 9
+      },
+      "star_rating_counts": {
+        "1": 11,
+        "2": 1,
+        "not_rated": 10
+      },
+      "representatives": [
+        {
+          "id": "ee5a3ec8a9adb189",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "plumbing",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "No fix done",
+          "distance_to_centroid": 0.753963
+        },
+        {
+          "id": "a7c42c787f349bf3",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "problem still wasn't fixed",
+          "distance_to_centroid": 0.764665
+        },
+        {
+          "id": "932e530cb95559ec",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "cant even fix the problem and over priced",
+          "distance_to_centroid": 0.796304
+        },
+        {
+          "id": "00455c7c46c9f4b8",
+          "source_type": "app_store",
+          "star_rating": "2",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "They don't resolve issue's properly",
+          "distance_to_centroid": 0.806699
+        },
+        {
+          "id": "7054f4e0a79e5a2e",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "4din me waps khrab",
+          "distance_to_centroid": 0.817635
+        },
+        {
+          "id": "7f31081ca4bdd655",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "actual problem remains unresolved",
+          "distance_to_centroid": 0.818063
+        },
+        {
+          "id": "e7bcbc84ae0173b6",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "deep_clean",
+          "rebooked": "yes",
+          "rebook_evidence": "explicit_yes",
+          "text": "behaviour or work ko dekhne ke baad",
+          "distance_to_centroid": 0.822393
+        },
+        {
+          "id": "b1016ffcb2b471f2",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "Got defective Product. But no proper resolution provided",
+          "distance_to_centroid": 0.830186
+        }
+      ],
+      "edges": [
+        {
+          "id": "73cf9a941aa7a28b",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "takes way long for a simple repair",
+          "distance_to_centroid": 0.871888
+        },
+        {
+          "id": "ae8ea2be0f58af30",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "urban vale bhut paise lete h",
+          "distance_to_centroid": 0.923901
+        },
+        {
+          "id": "4f78ee3b577d1013",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "technician don't know how to install and they will break your purifier",
+          "distance_to_centroid": 0.880297
+        },
+        {
+          "id": "3b32a3e7b6712650",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "Poor quality spare parts and incompetent team",
+          "distance_to_centroid": 0.886226
+        }
+      ]
+    },
+    {
+      "cluster": 11,
+      "size": 20,
+      "source_counts": {
+        "app_store": 11,
+        "play_store": 6,
+        "reddit": 3
+      },
+      "star_rating_counts": {
+        "4": 1,
+        "5": 16,
+        "not_rated": 3
+      },
+      "representatives": [
+        {
+          "id": "04a65a0dbe6a88b0",
+          "source_type": "play_store",
+          "star_rating": "5",
+          "category": "unknown",
+          "rebooked": "yes",
+          "rebook_evidence": "explicit_yes",
+          "text": "she did excellent work",
+          "distance_to_centroid": 0.613141
+        },
+        {
+          "id": "3ff1fcb63d1e4039",
+          "source_type": "app_store",
+          "star_rating": "5",
+          "category": "unknown",
+          "rebooked": "yes",
+          "rebook_evidence": "implied_loyal",
+          "text": "service has been excellent throughout",
+          "distance_to_centroid": 0.624357
+        },
+        {
+          "id": "66383b9da00714d5",
+          "source_type": "play_store",
+          "star_rating": "5",
+          "category": "deep_clean",
+          "rebooked": "yes",
+          "rebook_evidence": "explicit_yes",
+          "text": "she worked very well",
+          "distance_to_centroid": 0.648478
+        },
+        {
+          "id": "a1be54ca7f4aceff",
+          "source_type": "app_store",
+          "star_rating": "5",
+          "category": "ac_service",
+          "rebooked": "yes",
+          "rebook_evidence": "implied_loyal",
+          "text": "The quality of work in most areas is amazing",
+          "distance_to_centroid": 0.677879
+        },
+        {
+          "id": "7ce52300902dd33a",
+          "source_type": "app_store",
+          "star_rating": "5",
+          "category": "salon",
+          "rebooked": "yes",
+          "rebook_evidence": "explicit_yes",
+          "text": "Serious skill, absolutely in awe of her service",
+          "distance_to_centroid": 0.690358
+        },
+        {
+          "id": "b75890c45d791dae",
+          "source_type": "app_store",
+          "star_rating": "5",
+          "category": "unknown",
+          "rebooked": "yes",
+          "rebook_evidence": "implied_loyal",
+          "text": "excellent service mila",
+          "distance_to_centroid": 0.70456
+        },
+        {
+          "id": "83eb2fd848d838d5",
+          "source_type": "app_store",
+          "star_rating": "5",
+          "category": "salon",
+          "rebooked": "yes",
+          "rebook_evidence": "implied_loyal",
+          "text": "The services are exceptional",
+          "distance_to_centroid": 0.70625
+        },
+        {
+          "id": "ad6a0a72bc961bfb",
+          "source_type": "app_store",
+          "star_rating": "5",
+          "category": "unknown",
+          "rebooked": "yes",
+          "rebook_evidence": "implied_loyal",
+          "text": "Good work",
+          "distance_to_centroid": 0.707946
+        }
+      ],
+      "edges": [
+        {
+          "id": "d2a16bb86745169f",
+          "source_type": "play_store",
+          "star_rating": "5",
+          "category": "salon",
+          "rebooked": "yes",
+          "rebook_evidence": "explicit_yes",
+          "text": "Shivani was very nice and sweet in her work",
+          "distance_to_centroid": 0.836687
+        },
+        {
+          "id": "293ea2c01237b367",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "other",
+          "rebooked": "yes",
+          "rebook_evidence": "implied_loyal",
+          "text": "flexibility of timing and nature of work with no tension of leaves",
+          "distance_to_centroid": 0.978747
+        },
+        {
+          "id": "fa8f45ac3bb62e3a",
+          "source_type": "app_store",
+          "star_rating": "5",
+          "category": "unknown",
+          "rebooked": "yes",
+          "rebook_evidence": "implied_loyal",
+          "text": "overall always had a pleasant experience",
+          "distance_to_centroid": 0.805973
+        },
+        {
+          "id": "45be993b089ed449",
+          "source_type": "play_store",
+          "star_rating": "5",
+          "category": "salon",
+          "rebooked": "yes",
+          "rebook_evidence": "explicit_yes",
+          "text": "Rupshi was very skilled, professional, and super friendly",
+          "distance_to_centroid": 0.81702
+        }
+      ]
+    },
+    {
+      "cluster": 12,
+      "size": 26,
+      "source_counts": {
+        "app_store": 10,
+        "play_store": 14,
+        "reddit": 2
+      },
+      "star_rating_counts": {
+        "1": 19,
+        "2": 1,
+        "3": 3,
+        "5": 1,
+        "not_rated": 2
+      },
+      "representatives": [
+        {
+          "id": "b3b18689bd457aad",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "Service charges are becoming excessively expensive",
+          "distance_to_centroid": 0.601276
+        },
+        {
+          "id": "533d0bd736f6c767",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "High charges on each service",
+          "distance_to_centroid": 0.614595
+        },
+        {
+          "id": "56e53474b11dfdae",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "plumbing",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "charging customers exorbitant amounts",
+          "distance_to_centroid": 0.620004
+        },
+        {
+          "id": "1f1b2900b48dfb91",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "very worst service nowadays starting they offer in a less price then they wil charge so much",
+          "distance_to_centroid": 0.647486
+        },
+        {
+          "id": "a8ecece58bf7b367",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "Rates are exorbitant and even higher that brand service and repair",
+          "distance_to_centroid": 0.673244
+        },
+        {
+          "id": "29096486509a3ee9",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "deep_clean",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "High prices, no/ low standard service and cheap behaviour",
+          "distance_to_centroid": 0.675367
+        },
+        {
+          "id": "e036d09d69324e42",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "salon",
+          "rebooked": "yes",
+          "rebook_evidence": "implied_loyal",
+          "text": "services are a bit costly but good",
+          "distance_to_centroid": 0.684694
+        },
+        {
+          "id": "d2efbdee82985c8f",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "other",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "unreasonable pricing, and irresponsible partner management",
+          "distance_to_centroid": 0.697907
+        }
+      ],
+      "edges": [
+        {
+          "id": "6af434c389f18542",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "electrical",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "they will come and say it can mot be fixed will take service fee",
+          "distance_to_centroid": 0.838077
+        },
+        {
+          "id": "0f8aa7f00705ecc0",
+          "source_type": "play_store",
+          "star_rating": "3",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "implied_churn",
+          "text": "dynamic platform charges is an unnecessary additional charge",
+          "distance_to_centroid": 0.918449
+        },
+        {
+          "id": "b1a48e1375b0b202",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "plumbing",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "very expensive app",
+          "distance_to_centroid": 0.803811
+        },
+        {
+          "id": "dd4a9ec080e559c7",
+          "source_type": "play_store",
+          "star_rating": "3",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "giving offers and then applying surge charge unnecessarily",
+          "distance_to_centroid": 0.836903
+        }
+      ]
+    },
+    {
+      "cluster": 15,
+      "size": 22,
+      "source_counts": {
+        "app_store": 7,
+        "play_store": 8,
+        "reddit": 1,
+        "youtube": 6
+      },
+      "star_rating_counts": {
+        "1": 13,
+        "3": 1,
+        "4": 1,
+        "not_rated": 7
+      },
+      "representatives": [
+        {
+          "id": "305d0ae481fa1828",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "rudely and take money",
+          "distance_to_centroid": 0.664621
+        },
+        {
+          "id": "4943f61911462770",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "they mess up your money is in loss",
+          "distance_to_centroid": 0.750091
+        },
+        {
+          "id": "92125599b8700dd1",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "electrical",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "Man took the money and was like haha what a fool",
+          "distance_to_centroid": 0.767354
+        },
+        {
+          "id": "4caa80bf4512afc9",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "Total fraud guy they have now",
+          "distance_to_centroid": 0.788326
+        },
+        {
+          "id": "d174001468a6c277",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "deep_clean",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "not worth the money",
+          "distance_to_centroid": 0.790405
+        },
+        {
+          "id": "f5a81f2cb882c26d",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "They will take your money, mindlessly assign you a slot, and then cancel it",
+          "distance_to_centroid": 0.792886
+        },
+        {
+          "id": "558a2e5a2ebf79f4",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "no show of people and difficult to get money back",
+          "distance_to_centroid": 0.80379
+        },
+        {
+          "id": "b33e4476037a2efe",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "They have wasted so much of my time",
+          "distance_to_centroid": 0.81675
+        }
+      ],
+      "edges": [
+        {
+          "id": "0f0d44a4add4171f",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "salon",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "too unprofessional and unhygienic",
+          "distance_to_centroid": 0.862848
+        },
+        {
+          "id": "fd5843b59e9af0eb",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "other",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "partners being scared of pets",
+          "distance_to_centroid": 1.029694
+        },
+        {
+          "id": "c232a64f15afec84",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "persons asked for a double amount",
+          "distance_to_centroid": 0.868228
+        },
+        {
+          "id": "e09182e4027bac71",
+          "source_type": "play_store",
+          "star_rating": "3",
+          "category": "other",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "maids constantly pester for good ratings and begging for ratings",
+          "distance_to_centroid": 0.892655
+        }
+      ]
+    },
+    {
+      "cluster": 18,
+      "size": 3,
+      "source_counts": {
+        "app_store": 1,
+        "play_store": 1,
+        "reddit": 1
+      },
+      "star_rating_counts": {
+        "1": 2,
+        "not_rated": 1
+      },
+      "representatives": [
+        {
+          "id": "c4aafa114a77ed6f",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "deep_clean",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "scrubbed that too with machine for barely 10 mins and then adviced us to clean our bathroom regularly with acid",
+          "distance_to_centroid": 0.585801
+        },
+        {
+          "id": "d7ef1f53b6ad0439",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "deep_clean",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "removed Single Bathroom cleaning option from the app",
+          "distance_to_centroid": 0.605391
+        },
+        {
+          "id": "c6d397fc79f9396e",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "no Native water purifier Technician",
+          "distance_to_centroid": 0.705576
+        }
+      ],
+      "edges": [
+        {
+          "id": "c6d397fc79f9396e",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "no Native water purifier Technician",
+          "distance_to_centroid": 0.705576
+        }
+      ]
+    },
+    {
+      "cluster": 19,
+      "size": 11,
+      "source_counts": {
+        "app_store": 5,
+        "play_store": 3,
+        "reddit": 1,
+        "youtube": 2
+      },
+      "star_rating_counts": {
+        "1": 8,
+        "not_rated": 3
+      },
+      "representatives": [
+        {
+          "id": "3d8880397abd3e2f",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "ac_service",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "ruined the AC's signal box",
+          "distance_to_centroid": 0.657418
+        },
+        {
+          "id": "11c2de2b86ade812",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "ac_service",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "AC stopped working due to PCB damage and refused proper resolution",
+          "distance_to_centroid": 0.680086
+        },
+        {
+          "id": "c6d5ad15b016b603",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "ac_service",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "worst ever experience, they just broken my AC panel and outer casing",
+          "distance_to_centroid": 0.683859
+        },
+        {
+          "id": "84dc9e01bf2ffa82",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "ac_service",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "spoiled two ACs",
+          "distance_to_centroid": 0.719531
+        },
+        {
+          "id": "28bfa82ba843d3b9",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "ac_service",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "charged me 2700 for two components for repair and still AC cooling issue persisted",
+          "distance_to_centroid": 0.723583
+        },
+        {
+          "id": "a3e7e9efc2baf597",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "damaged the internal components",
+          "distance_to_centroid": 0.74695
+        },
+        {
+          "id": "228f2c4668c90a55",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "appliance suffered a complete breakdown and poor support",
+          "distance_to_centroid": 0.760879
+        },
+        {
+          "id": "9ef7ec95148b5a01",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "short circuit and my geyser was burnt",
+          "distance_to_centroid": 0.778186
+        }
+      ],
+      "edges": [
+        {
+          "id": "36096f7798652ab0",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "electrical",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "other working switches have stopped functioning",
+          "distance_to_centroid": 0.83169
+        },
+        {
+          "id": "3c0255c3ddd3f3bd",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "Damaged my 55 inch TV",
+          "distance_to_centroid": 0.844803
+        },
+        {
+          "id": "ad2bfff6f725dc61",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "ac_service",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "unnesserly filling AC gas",
+          "distance_to_centroid": 0.844667
+        }
+      ]
+    },
+    {
+      "cluster": 20,
+      "size": 9,
+      "source_counts": {
+        "app_store": 4,
+        "play_store": 3,
+        "reddit": 1,
+        "youtube": 1
+      },
+      "star_rating_counts": {
+        "1": 7,
+        "not_rated": 2
+      },
+      "representatives": [
+        {
+          "id": "8400806da29e4d98",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "electrical",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "service was poor and damaged my charger",
+          "distance_to_centroid": 0.696786
+        },
+        {
+          "id": "cb904c7437038d32",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "refrigerator leakage issue returned within 7 days and customer support refused to help",
+          "distance_to_centroid": 0.769687
+        },
+        {
+          "id": "f6638f327124c24a",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "technician overcharged and no refund",
+          "distance_to_centroid": 0.774555
+        },
+        {
+          "id": "a39ef5c83c8cf709",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "completely there was a gas leak and revisit did not happen",
+          "distance_to_centroid": 0.789822
+        },
+        {
+          "id": "9c804ac0c0ad2f2a",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "deep_clean",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "iphone charger got stolen",
+          "distance_to_centroid": 0.834524
+        },
+        {
+          "id": "f46d56420face528",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "collected 100 rupees without doing anything",
+          "distance_to_centroid": 0.864998
+        },
+        {
+          "id": "8911991e6374ac67",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "they broke the door glass and charged for that",
+          "distance_to_centroid": 0.870986
+        },
+        {
+          "id": "588484d8252dee8b",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "ac_service",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "He left his installation in middle",
+          "distance_to_centroid": 0.886546
+        }
+      ],
+      "edges": [
+        {
+          "id": "4f7af746e4078971",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "salon",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "quality has gone down drastically",
+          "distance_to_centroid": 0.89697
+        }
+      ]
+    },
+    {
+      "cluster": 21,
+      "size": 2,
+      "source_counts": {
+        "play_store": 2
+      },
+      "star_rating_counts": {
+        "1": 2
+      },
+      "representatives": [
+        {
+          "id": "1cbab777bfb19ac5",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "Bakwas app",
+          "distance_to_centroid": 0.624695
+        },
+        {
+          "id": "9ab578c65fcae442",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "electrical",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "technician uses local parts which impact the health of your device",
+          "distance_to_centroid": 0.624695
+        }
+      ],
+      "edges": [
+        {
+          "id": "9ab578c65fcae442",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "electrical",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "technician uses local parts which impact the health of your device",
+          "distance_to_centroid": 0.624695
+        }
+      ]
+    },
+    {
+      "cluster": 22,
+      "size": 4,
+      "source_counts": {
+        "app_store": 3,
+        "youtube": 1
+      },
+      "star_rating_counts": {
+        "1": 1,
+        "5": 2,
+        "not_rated": 1
+      },
+      "representatives": [
+        {
+          "id": "43b9faec6d5bfbb4",
+          "source_type": "app_store",
+          "star_rating": "5",
+          "category": "other",
+          "rebooked": "yes",
+          "rebook_evidence": "implied_loyal",
+          "text": "convenient, easy to use",
+          "distance_to_centroid": 0.570394
+        },
+        {
+          "id": "5ee400c2b420cbb4",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "deep_clean",
+          "rebooked": "yes",
+          "rebook_evidence": "implied_loyal",
+          "text": "You make it easy",
+          "distance_to_centroid": 0.636582
+        },
+        {
+          "id": "b9783d5957250116",
+          "source_type": "app_store",
+          "star_rating": "5",
+          "category": "other",
+          "rebooked": "yes",
+          "rebook_evidence": "implied_loyal",
+          "text": "very satisfactory and punctual",
+          "distance_to_centroid": 0.734963
+        },
+        {
+          "id": "ab3a603d80d8d548",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "useless, contextless, logic-less, empathy-less, intelligence-less system",
+          "distance_to_centroid": 0.782773
+        }
+      ],
+      "edges": [
+        {
+          "id": "ab3a603d80d8d548",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "useless, contextless, logic-less, empathy-less, intelligence-less system",
+          "distance_to_centroid": 0.782773
+        },
+        {
+          "id": "b9783d5957250116",
+          "source_type": "app_store",
+          "star_rating": "5",
+          "category": "other",
+          "rebooked": "yes",
+          "rebook_evidence": "implied_loyal",
+          "text": "very satisfactory and punctual",
+          "distance_to_centroid": 0.734963
+        }
+      ]
+    },
+    {
+      "cluster": 23,
+      "size": 7,
+      "source_counts": {
+        "app_store": 3,
+        "play_store": 1,
+        "reddit": 2,
+        "youtube": 1
+      },
+      "star_rating_counts": {
+        "1": 4,
+        "not_rated": 3
+      },
+      "representatives": [
+        {
+          "id": "4b352c5a879ae50e",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "deep_clean",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "cancellations, inconsistent cleaning",
+          "distance_to_centroid": 0.680653
+        },
+        {
+          "id": "50e09f022ea49c13",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "multiple cancellations and apology with credit back",
+          "distance_to_centroid": 0.76658
+        },
+        {
+          "id": "d57e3cd7e45f20b2",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "deep_clean",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "took 450 rupees as cancellation charges",
+          "distance_to_centroid": 0.81062
+        },
+        {
+          "id": "7cb8a88c5bad009f",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "deep_clean",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "2 different cleaning teams have visited on two different dates both denied job",
+          "distance_to_centroid": 0.834052
+        },
+        {
+          "id": "4979b918db24d3f2",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "deep_clean",
+          "rebooked": "yes",
+          "rebook_evidence": "implied_loyal",
+          "text": "ended my dependence on nasal inhalers and reduced my allergy medications",
+          "distance_to_centroid": 0.872989
+        },
+        {
+          "id": "22437f81a7c33d45",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "pest_control",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "cockroaches keep coming back",
+          "distance_to_centroid": 0.900326
+        },
+        {
+          "id": "134dd6b3d125b7e7",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "extended the work even to the machine PCB for no reason",
+          "distance_to_centroid": 0.914629
+        }
+      ],
+      "edges": [
+        {
+          "id": "4979b918db24d3f2",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "deep_clean",
+          "rebooked": "yes",
+          "rebook_evidence": "implied_loyal",
+          "text": "ended my dependence on nasal inhalers and reduced my allergy medications",
+          "distance_to_centroid": 0.872989
+        },
+        {
+          "id": "134dd6b3d125b7e7",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "extended the work even to the machine PCB for no reason",
+          "distance_to_centroid": 0.914629
+        },
+        {
+          "id": "22437f81a7c33d45",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "pest_control",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "cockroaches keep coming back",
+          "distance_to_centroid": 0.900326
+        }
+      ]
+    },
+    {
+      "cluster": 24,
+      "size": 7,
+      "source_counts": {
+        "app_store": 3,
+        "play_store": 3,
+        "reddit": 1
+      },
+      "star_rating_counts": {
+        "1": 6,
+        "not_rated": 1
+      },
+      "representatives": [
+        {
+          "id": "99a1db9d89ea3a8c",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "rescheduled every time and after rescheduling they not came",
+          "distance_to_centroid": 0.572465
+        },
+        {
+          "id": "ee49c759e08b56eb",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "painting",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "rescheduled on the day of starting to 20 days ahead",
+          "distance_to_centroid": 0.597118
+        },
+        {
+          "id": "3bbd0233cad7c8ce",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "rescheduled my purifier installation multiple times",
+          "distance_to_centroid": 0.634067
+        },
+        {
+          "id": "e9529f0ef83daab1",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "last minute rescheduling by the app",
+          "distance_to_centroid": 0.644241
+        },
+        {
+          "id": "76d80250c827920d",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "one full month of delay with no filter installation",
+          "distance_to_centroid": 0.668187
+        },
+        {
+          "id": "56e19fd8ac197cfa",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "person re-schedule he krta rhega",
+          "distance_to_centroid": 0.805341
+        },
+        {
+          "id": "2deecb2d0e4ce8ff",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "appliance_repair",
+          "rebooked": "yes",
+          "rebook_evidence": "explicit_yes",
+          "text": "filter change period is two years rather than six months, and they are cheaper",
+          "distance_to_centroid": 0.826999
+        }
+      ],
+      "edges": [
+        {
+          "id": "76d80250c827920d",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "one full month of delay with no filter installation",
+          "distance_to_centroid": 0.668187
+        },
+        {
+          "id": "2deecb2d0e4ce8ff",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "appliance_repair",
+          "rebooked": "yes",
+          "rebook_evidence": "explicit_yes",
+          "text": "filter change period is two years rather than six months, and they are cheaper",
+          "distance_to_centroid": 0.826999
+        },
+        {
+          "id": "56e19fd8ac197cfa",
+          "source_type": "app_store",
+          "star_rating": "1",
+          "category": "unknown",
+          "rebooked": "unclear",
+          "rebook_evidence": "none",
+          "text": "person re-schedule he krta rhega",
+          "distance_to_centroid": 0.805341
+        }
+      ]
+    },
+    {
+      "cluster": 25,
+      "size": 3,
+      "source_counts": {
+        "play_store": 1,
+        "reddit": 1,
+        "youtube": 1
+      },
+      "star_rating_counts": {
+        "1": 1,
+        "not_rated": 2
+      },
+      "representatives": [
+        {
+          "id": "7b0e0a526945f18e",
+          "source_type": "youtube",
+          "star_rating": "not_rated",
+          "category": "deep_clean",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "3 days warranty is over and they will not stand with customers",
+          "distance_to_centroid": 0.521846
+        },
+        {
+          "id": "b21a8fe25316414c",
+          "source_type": "play_store",
+          "star_rating": "1",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "warranty was just valid for 10 days",
+          "distance_to_centroid": 0.573685
+        },
+        {
+          "id": "e21909b6d02e4ac6",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "stopped working from day 2 only",
+          "distance_to_centroid": 0.731225
+        }
+      ],
+      "edges": [
+        {
+          "id": "e21909b6d02e4ac6",
+          "source_type": "reddit",
+          "star_rating": "not_rated",
+          "category": "appliance_repair",
+          "rebooked": "no",
+          "rebook_evidence": "explicit_no",
+          "text": "stopped working from day 2 only",
+          "distance_to_centroid": 0.731225
+        }
+      ]
+    }
+  ]
+}

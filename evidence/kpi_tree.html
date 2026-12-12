@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>KPI Tree — 90-day repeat booking</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --surface: #f5f5f5;
+    --surface-2: #fafafa;
+    --text: #0f0f0f;
+    --muted: #545454;
+    --subtle: #757575;
+    --accent: #6e42e5;
+    --accent-soft: #f0ebff;
+    --border: #e5e5e5;
+    --positive: #1b7f4b;
+    --positive-soft: #eaf6ef;
+    --warn: #9a5b00;
+    --warn-soft: #fff4e0;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); }
+  body {
+    width: 2256px;
+    height: 1052px;
+    overflow: hidden;
+    color: var(--text);
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page {
+    width: 2256px;
+    height: 1052px;
+    padding: 42px 54px 34px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  header { display: flex; align-items: flex-start; justify-content: space-between; gap: 24px; }
+  .eyebrow {
+    font-size: 15px; letter-spacing: 2.4px; font-weight: 700;
+    color: var(--accent); text-transform: uppercase; margin: 0 0 8px;
+  }
+  h1 {
+    margin: 0; font-size: 34px; line-height: 1.08; letter-spacing: -0.7px;
+    font-weight: 750;
+  }
+  .header-right {
+    border: 1px solid var(--border); border-radius: 999px; padding: 10px 18px;
+    color: var(--muted); font-size: 15px; font-weight: 600; white-space: nowrap;
+    background: var(--surface);
+  }
+
+  .hero {
+    display: flex; align-items: center; justify-content: space-between; gap: 24px;
+    background: var(--accent-soft); border: 1px solid #ddd2ff;
+    border-radius: 14px; padding: 15px 24px;
+  }
+  .hero-main { font-size: 24px; font-weight: 750; letter-spacing: -0.3px; }
+  .hero-main span { color: var(--accent); }
+  .hero-formula {
+    font-family: "SFMono-Regular", Menlo, monospace; font-size: 16px;
+    color: var(--muted); white-space: nowrap;
+  }
+
+  .layout { display: flex; gap: 18px; min-height: 0; flex: 1; }
+
+  .northstar {
+    width: 304px; flex: 0 0 304px; background: var(--text); color: #fff;
+    border-radius: 16px; padding: 22px 22px 20px; display: flex; flex-direction: column; gap: 14px;
+  }
+  .ns-label { font-size: 13px; letter-spacing: 2px; font-weight: 700; color: #c9bcff; }
+  .ns-title { font-size: 30px; line-height: 1.06; font-weight: 750; letter-spacing: -0.5px; }
+  .ns-desc { font-size: 16px; line-height: 1.38; color: #e8e8e8; }
+  .ns-rule { height: 1px; background: #3a3a3a; margin: 2px 0; }
+  .ns-small { font-size: 13.5px; line-height: 1.4; color: #c7c7c7; }
+  .ns-small strong { color: #fff; }
+  .chips { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 2px; }
+  .chip {
+    border: 1px solid #4a4a4a; color: #f2f2f2; border-radius: 999px;
+    padding: 5px 9px; font-size: 12.5px; line-height: 1; font-weight: 600;
+  }
+  .chip.can { border-color: #2f6f4f; background: #173326; }
+  .chip.cannot { border-color: #6b4a22; background: #362817; }
+
+  .tree { flex: 1; display: flex; flex-direction: column; gap: 9px; min-width: 0; }
+  .row { display: grid; grid-template-columns: 214px 376px 1fr 205px; gap: 9px; }
+  .row.head { height: 44px; }
+  .row.data { flex: 1; min-height: 0; }
+  .h {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+    display: flex; align-items: center; padding: 0 14px;
+    font-size: 13px; letter-spacing: 1.5px; font-weight: 750; color: var(--muted);
+    text-transform: uppercase;
+  }
+  .cell {
+    border: 1px solid var(--border); background: var(--surface-2);
+    border-radius: 10px; padding: 14px 16px; overflow: hidden;
+  }
+  .rate { background: var(--surface); }
+  .rate-name { font-size: 20px; font-weight: 750; letter-spacing: -0.2px; line-height: 1.1; }
+  .rate-name .tag {
+    display: inline-block; font-size: 11.5px; letter-spacing: 1.2px; color: var(--accent);
+    background: var(--accent-soft); border-radius: 999px; padding: 4px 8px; margin-bottom: 8px;
+  }
+  .formula {
+    margin-top: 8px; font-family: "SFMono-Regular", Menlo, monospace;
+    font-size: 14px; color: var(--muted);
+  }
+  .rate-sub { margin-top: 6px; font-size: 13.5px; color: var(--subtle); line-height: 1.3; }
+  .loss { font-size: 15.5px; line-height: 1.42; color: var(--text); }
+  .loss b { font-weight: 750; }
+  .loss .dot { color: var(--accent); font-weight: 750; }
+  .levers { background: #fff; }
+  .lever { display: flex; gap: 10px; }
+  .lever + .lever { margin-top: 9px; padding-top: 9px; border-top: 1px solid var(--border); }
+  .lever-id {
+    flex: 0 0 auto; font-family: "SFMono-Regular", Menlo, monospace;
+    font-size: 12px; font-weight: 700; color: var(--accent); background: var(--accent-soft);
+    border-radius: 6px; padding: 4px 6px; height: 22px;
+  }
+  .lever-title { font-size: 15.5px; font-weight: 750; line-height: 1.2; }
+  .lever-desc { margin-top: 3px; font-size: 13px; line-height: 1.32; color: var(--muted); }
+  .evidence { background: #fff; display: flex; flex-direction: column; justify-content: center; gap: 8px; }
+  .ev {
+    border: 1px solid var(--border); border-radius: 8px; padding: 7px 9px;
+    display: flex; align-items: center; justify-content: space-between; gap: 6px;
+  }
+  .ev-id { font-family: "SFMono-Regular", Menlo, monospace; font-size: 12px; font-weight: 700; }
+  .ev-n { font-size: 13px; font-weight: 750; white-space: nowrap; }
+  .pill { font-size: 11px; font-weight: 750; border-radius: 999px; padding: 4px 6px; letter-spacing: 0.3px; }
+  .strong { color: var(--positive); background: var(--positive-soft); }
+  .moderate { color: var(--warn); background: var(--warn-soft); }
+  .trust .rate { background: #fff; }
+  .trust-cell { background: #fff; }
+
+  footer {
+    display: grid; grid-template-columns: 1.25fr 0.9fr 1fr; gap: 10px;
+    height: 148px;
+  }
+  .foot-card {
+    border: 1px solid var(--border); border-radius: 12px; background: var(--surface);
+    padding: 12px 15px; min-width: 0;
+  }
+  .foot-label { font-size: 11.5px; letter-spacing: 1.5px; font-weight: 750; color: var(--subtle); text-transform: uppercase; }
+  .foot-text { margin-top: 5px; font-size: 13.5px; line-height: 1.35; color: var(--text); }
+  .foot-text strong { font-weight: 750; }
+  .foot-text .accent { color: var(--accent); font-weight: 750; }
+  .disclaimer {
+    height: 26px; font-size: 12.5px; line-height: 1.3; color: var(--subtle);
+    display: flex; align-items: center; justify-content: space-between; gap: 20px;
+    border-top: 1px solid var(--border); padding-top: 8px;
+  }
+  .disclaimer strong { color: var(--muted); }
+
+  @page { size: 2256px 1052px; margin: 0; }
+  @media print {
+    html, body { width: 2256px; height: 1052px; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .page { width: 2256px; height: 1052px; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div>
+      <p class="eyebrow">Independent research • Metric decomposition • KPI tree</p>
+      <h1>90-day repeat booking rate = re-need × UC booking-start × completion</h1>
+    </div>
+    <div class="header-right">Cohort: first completed booking at t0</div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-main">Share of customers who complete <span>another booking within 90 days</span> of a completed booking</div>
+    <div class="hero-formula">B90 / C0 = (N90/C0) × (S90/N90) × (B90/S90)</div>
+  </section>
+
+  <main class="layout">
+    <aside class="northstar">
+      <div class="ns-label">NORTH STAR METRIC</div>
+      <div class="ns-title">90-day repeat booking rate</div>
+      <div class="ns-desc">Customers who complete another booking within 90 days of a completed booking.</div>
+      <div class="ns-rule"></div>
+      <div class="ns-small"><strong>Count once:</strong> first repeat completed by t0 + 90 days. Cancellations and no-shows stay in the relevant denominator, not the numerator.</div>
+      <div class="ns-rule"></div>
+      <div class="ns-small"><strong>Product can influence</strong></div>
+      <div class="chips">
+        <span class="chip can">Recognition</span><span class="chip can">Recall</span><span class="chip can">Discovery</span><span class="chip can">Availability</span><span class="chip can">Price clarity</span><span class="chip can">Trust</span><span class="chip can">Completion comms</span><span class="chip can">Support</span><span class="chip can">Refunds</span>
+      </div>
+      <div class="ns-small" style="margin-top:2px"><strong>Product cannot influence</strong></div>
+      <div class="chips">
+        <span class="chip cannot">Actual need</span><span class="chip cannot">Budget</span><span class="chip cannot">Competitor price</span><span class="chip cannot">Offline quality</span><span class="chip cannot">Life events</span>
+      </div>
+    </aside>
+
+    <section class="tree">
+      <div class="row head">
+        <div class="h">Driver rates</div>
+        <div class="h">What each rate loses</div>
+        <div class="h">Product outcomes (levers)</div>
+        <div class="h">Evidence records</div>
+      </div>
+
+      <div class="row data">
+        <div class="cell rate">
+          <span class="tag">A</span>
+          <div class="rate-name">Re-need &amp; recall</div>
+          <div class="formula">N90 / C0</div>
+          <div class="rate-sub">Recognised need within 90 days</div>
+        </div>
+        <div class="cell loss">
+          <b>No need</b> in the window <span class="dot">·</span> need met via DIY, informal help or competitor <span class="dot">·</span> customer forgets Urban Company <span class="dot">·</span> past good service is not surfaced
+        </div>
+        <div class="cell levers">
+          <div class="lever">
+            <div class="lever-id">A01</div>
+            <div><div class="lever-title">Recognise another service is needed</div><div class="lever-desc">Optional maintenance reminders and occasion-based suggestions for a genuine need — not artificial demand.</div></div>
+          </div>
+          <div class="lever">
+            <div class="lever-id">A02</div>
+            <div><div class="lever-title">Return to a past successful service</div><div class="lever-desc">Rebook entry point, saved service details and booking history that make prior satisfaction easy to reuse.</div></div>
+          </div>
+        </div>
+        <div class="cell evidence">
+          <div class="ev"><span class="ev-id">A01</span><span class="ev-n">n=53</span><span class="pill strong">STRONG</span></div>
+          <div class="ev"><span class="ev-id">A02</span><span class="ev-n">n=20</span><span class="pill moderate">MODERATE</span></div>
+        </div>
+      </div>
+
+      <div class="row data">
+        <div class="cell rate">
+          <span class="tag">B</span>
+          <div class="rate-name">UC booking-start</div>
+          <div class="formula">S90 / N90</div>
+          <div class="rate-sub">Starts an Urban Company booking</div>
+        </div>
+        <div class="cell loss">
+          Cannot find the right service <span class="dot">·</span> no slot or coverage <span class="dot">·</span> unclear inclusions or price <span class="dot">·</span> low trust from a prior issue
+        </div>
+        <div class="cell levers">
+          <div class="lever">
+            <div class="lever-id">A03</div>
+            <div><div class="lever-title">Find the right service and a real slot</div><div class="lever-desc">Service finder plus honest availability and location coverage before effort is invested.</div></div>
+          </div>
+          <div class="lever">
+            <div class="lever-id">A04</div>
+            <div><div class="lever-title">Know inclusions and charges before confirming</div><div class="lever-desc">Upfront scope, exclusions, materials, visit charges and likely add-ons.</div></div>
+          </div>
+        </div>
+        <div class="cell evidence">
+          <div class="ev"><span class="ev-id">A03</span><span class="ev-n">n=41</span><span class="pill strong">STRONG</span></div>
+          <div class="ev"><span class="ev-id">A04</span><span class="ev-n">n=53</span><span class="pill strong">STRONG</span></div>
+        </div>
+      </div>
+
+      <div class="row data">
+        <div class="cell rate">
+          <span class="tag">C</span>
+          <div class="rate-name">Completion ≤90 days</div>
+          <div class="formula">B90 / S90</div>
+          <div class="rate-sub">Second booking completed in window</div>
+        </div>
+        <div class="cell loss">
+          Customer cancels <span class="dot">·</span> professional cancels or no-shows <span class="dot">·</span> reschedule slips past 90 days <span class="dot">·</span> doorstep price shock <span class="dot">·</span> payment or refund failure
+        </div>
+        <div class="cell levers">
+          <div class="lever">
+            <div class="lever-id">A05</div>
+            <div><div class="lever-title">See and control booking changes</div><div class="lever-desc">Live status, proactive delay/cancel alerts and customer-approved rescheduling.</div></div>
+          </div>
+          <div class="lever">
+            <div class="lever-id">A06</div>
+            <div><div class="lever-title">Verify promised work and report gaps</div><div class="lever-desc">Completion checklist, observable-scope confirmation and easy issue reporting.</div></div>
+          </div>
+        </div>
+        <div class="cell evidence">
+          <div class="ev"><span class="ev-id">A05</span><span class="ev-n">n=32</span><span class="pill strong">STRONG</span></div>
+          <div class="ev"><span class="ev-id">A06</span><span class="ev-n">n=29</span><span class="pill moderate">MODERATE</span></div>
+        </div>
+      </div>
+
+      <div class="row data trust">
+        <div class="cell rate">
+          <span class="tag">TRUST LOOP</span>
+          <div class="rate-name">Feeds A &amp; B</div>
+          <div class="formula">Not a separate rate</div>
+          <div class="rate-sub">Post-service recovery memory</div>
+        </div>
+        <div class="cell loss trust-cell">
+          Support unreachable <span class="dot">·</span> warranty unresolved <span class="dot">·</span> refund delayed <span class="dot">·</span> bad memory suppresses rebooking
+        </div>
+        <div class="cell levers">
+          <div class="lever">
+            <div class="lever-id">A07</div>
+            <div><div class="lever-title">Reach a human and track resolution</div><div class="lever-desc">Clear support route, warranty eligibility and complaint progress after the service.</div></div>
+          </div>
+          <div class="lever">
+            <div class="lever-id">A08</div>
+            <div><div class="lever-title">Track refunds and financial disputes</div><div class="lever-desc">Refund status, next steps and evidence upload for cancellations and incomplete work.</div></div>
+          </div>
+        </div>
+        <div class="cell evidence">
+          <div class="ev"><span class="ev-id">A07</span><span class="ev-n">n=80</span><span class="pill strong">STRONG</span></div>
+          <div class="ev"><span class="ev-id">A08</span><span class="ev-n">n=26</span><span class="pill moderate">MODERATE</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="foot-card">
+      <div class="foot-label">Measure with</div>
+      <div class="foot-text"><strong>Customer survey:</strong> “After your completed service, did you need another home service in 90 days? Did you start a booking? Did it complete? If not, why?”</div>
+      <div class="foot-text" style="margin-top:5px;color:var(--muted)"><strong>Public proxy:</strong> need-trigger posts, search/slot/price complaints, cancellation/no-show/refund themes.</div>
+    </div>
+    <div class="foot-card">
+      <div class="foot-label">Cuts to test</div>
+      <div class="foot-text"><strong>Category</strong> × <strong>city</strong> × <strong>household type</strong> × <strong>source / star rating</strong>.</div>
+      <div class="foot-text" style="margin-top:5px;color:var(--muted)">Expect higher re-need in cleaning/pest; more start friction in low-supply cities; more completion sensitivity in high-ticket repairs.</div>
+    </div>
+    <div class="foot-card" style="background:var(--accent-soft);border-color:#ddd2ff">
+      <div class="foot-label" style="color:var(--accent)">Priority read</div>
+      <div class="foot-text"><span class="accent">Most controllable: B</span> — A04 + A03. <strong>Highest evidence: A07.</strong> <strong>Cheapest recall lever: A02.</strong></div>
+      <div class="foot-text" style="margin-top:5px;color:var(--muted)">Use public evidence to choose the lever; use cohort/survey data to estimate the rate.</div>
+    </div>
+  </footer>
+
+  <div class="disclaimer">
+    <span><strong>n</strong> = public responses in the primary reviewed theme; an evidence count, not prevalence or causal lift.</span>
+    <span>Public reviews over-represent negative experiences; silent churners leave no trace.</span>
+  </div>
+</div>
+</body>
+</html>

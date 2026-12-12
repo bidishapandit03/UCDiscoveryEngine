@@ -1,0 +1,347 @@
+{
+  "id": "reason_rebooked_or_not-20",
+  "field": "reason_rebooked_or_not",
+  "fieldLabel": "Rebooking reason",
+  "fieldDescription": "The service experience that explains repeat booking or churn.",
+  "tone": "churn",
+  "cluster": 20,
+  "name": "Poor service quality and damages",
+  "originalName": "Poor service quality and damages",
+  "definition": "Customers experienced poor service, property damage, theft, overcharging, and unhelpful support after bookings.",
+  "size": 9,
+  "fieldItems": 311,
+  "sharePct": 2.9,
+  "share": "9/311 (2.9%)",
+  "evidenceStrength": "thin",
+  "confidence": "high",
+  "coherent": true,
+  "splitSuggestion": "",
+  "mergedFrom": [],
+  "quotes": [
+    {
+      "id": "8400806da29e4d98",
+      "source_type": "app_store",
+      "text": "service was poor and damaged my charger"
+    },
+    {
+      "id": "cb904c7437038d32",
+      "source_type": "app_store",
+      "text": "refrigerator leakage issue returned within 7 days and customer support refused to help"
+    },
+    {
+      "id": "f6638f327124c24a",
+      "source_type": "app_store",
+      "text": "technician overcharged and no refund"
+    }
+  ],
+  "splits": {
+    "source_type": {
+      "app_store": {
+        "count": 4,
+        "percent": 44.4,
+        "display": "4 (44.4%)",
+        "flag": "small n"
+      },
+      "play_store": {
+        "count": 3,
+        "percent": 33.3,
+        "display": "3 (33.3%)",
+        "flag": "small n"
+      },
+      "reddit": {
+        "count": 1,
+        "percent": 11.1,
+        "display": "1 (11.1%)",
+        "flag": "small n"
+      },
+      "youtube": {
+        "count": 1,
+        "percent": 11.1,
+        "display": "1 (11.1%)",
+        "flag": "small n"
+      }
+    },
+    "star_band": {
+      "1-2": {
+        "count": 7,
+        "percent": 77.8,
+        "display": "7 (77.8%)",
+        "flag": "small n"
+      },
+      "3": {
+        "count": 0,
+        "percent": 0.0,
+        "display": "0 (0.0%)",
+        "flag": "small n"
+      },
+      "4-5": {
+        "count": 0,
+        "percent": 0.0,
+        "display": "0 (0.0%)",
+        "flag": "small n"
+      },
+      "not_rated": {
+        "count": 2,
+        "percent": 22.2,
+        "display": "2 (22.2%)",
+        "flag": "small n"
+      }
+    },
+    "category": {
+      "ac_service": {
+        "count": 1,
+        "percent": 11.1,
+        "display": "1 (11.1%)",
+        "flag": "small n"
+      },
+      "appliance_repair": {
+        "count": 4,
+        "percent": 44.4,
+        "display": "4 (44.4%)",
+        "flag": "small n"
+      },
+      "deep_clean": {
+        "count": 1,
+        "percent": 11.1,
+        "display": "1 (11.1%)",
+        "flag": "small n"
+      },
+      "electrical": {
+        "count": 1,
+        "percent": 11.1,
+        "display": "1 (11.1%)",
+        "flag": "small n"
+      },
+      "salon": {
+        "count": 1,
+        "percent": 11.1,
+        "display": "1 (11.1%)",
+        "flag": "small n"
+      },
+      "unknown": {
+        "count": 1,
+        "percent": 11.1,
+        "display": "1 (11.1%)",
+        "flag": "small n"
+      }
+    },
+    "rebooked": {
+      "no": {
+        "count": 9,
+        "percent": 100.0,
+        "display": "9 (100.0%)",
+        "flag": "small n"
+      }
+    },
+    "rebook_evidence": {
+      "explicit_no": {
+        "count": 9,
+        "percent": 100.0,
+        "display": "9 (100.0%)",
+        "flag": "small n"
+      }
+    }
+  },
+  "sourceSplits": [
+    {
+      "label": "app_store",
+      "count": 4,
+      "percent": 44.4,
+      "display": "4 (44.4%)",
+      "smallN": true
+    },
+    {
+      "label": "play_store",
+      "count": 3,
+      "percent": 33.3,
+      "display": "3 (33.3%)",
+      "smallN": true
+    },
+    {
+      "label": "reddit",
+      "count": 1,
+      "percent": 11.1,
+      "display": "1 (11.1%)",
+      "smallN": true
+    },
+    {
+      "label": "youtube",
+      "count": 1,
+      "percent": 11.1,
+      "display": "1 (11.1%)",
+      "smallN": true
+    }
+  ],
+  "starSplits": [
+    {
+      "label": "1-2",
+      "count": 7,
+      "percent": 77.8,
+      "display": "7 (77.8%)",
+      "smallN": true
+    },
+    {
+      "label": "not_rated",
+      "count": 2,
+      "percent": 22.2,
+      "display": "2 (22.2%)",
+      "smallN": true
+    },
+    {
+      "label": "3",
+      "count": 0,
+      "percent": 0.0,
+      "display": "0 (0.0%)",
+      "smallN": true
+    },
+    {
+      "label": "4-5",
+      "count": 0,
+      "percent": 0.0,
+      "display": "0 (0.0%)",
+      "smallN": true
+    }
+  ],
+  "topSource": {
+    "label": "app_store",
+    "count": 4,
+    "percent": 44.4,
+    "display": "4 (44.4%)",
+    "smallN": true
+  },
+  "topStarBand": {
+    "label": "1-2",
+    "count": 7,
+    "percent": 77.8,
+    "display": "7 (77.8%)",
+    "smallN": true
+  },
+  "evidenceFile": "evidence/reason_rebooked_or_not-20.json",
+  "limitation": "Public posts over-represent bad experiences, and silent churners leave no trace. Treat these clusters as patterns in public text, not population estimates.",
+  "generatedAt": "2026-12-03T05:13:17.402203+00:00",
+  "allSplits": {
+    "source_type": [
+      {
+        "label": "app_store",
+        "count": 4,
+        "percent": 44.4,
+        "display": "4 (44.4%)",
+        "smallN": true
+      },
+      {
+        "label": "play_store",
+        "count": 3,
+        "percent": 33.3,
+        "display": "3 (33.3%)",
+        "smallN": true
+      },
+      {
+        "label": "reddit",
+        "count": 1,
+        "percent": 11.1,
+        "display": "1 (11.1%)",
+        "smallN": true
+      },
+      {
+        "label": "youtube",
+        "count": 1,
+        "percent": 11.1,
+        "display": "1 (11.1%)",
+        "smallN": true
+      }
+    ],
+    "star_band": [
+      {
+        "label": "1-2",
+        "count": 7,
+        "percent": 77.8,
+        "display": "7 (77.8%)",
+        "smallN": true
+      },
+      {
+        "label": "not_rated",
+        "count": 2,
+        "percent": 22.2,
+        "display": "2 (22.2%)",
+        "smallN": true
+      },
+      {
+        "label": "3",
+        "count": 0,
+        "percent": 0.0,
+        "display": "0 (0.0%)",
+        "smallN": true
+      },
+      {
+        "label": "4-5",
+        "count": 0,
+        "percent": 0.0,
+        "display": "0 (0.0%)",
+        "smallN": true
+      }
+    ],
+    "category": [
+      {
+        "label": "appliance_repair",
+        "count": 4,
+        "percent": 44.4,
+        "display": "4 (44.4%)",
+        "smallN": true
+      },
+      {
+        "label": "ac_service",
+        "count": 1,
+        "percent": 11.1,
+        "display": "1 (11.1%)",
+        "smallN": true
+      },
+      {
+        "label": "deep_clean",
+        "count": 1,
+        "percent": 11.1,
+        "display": "1 (11.1%)",
+        "smallN": true
+      },
+      {
+        "label": "electrical",
+        "count": 1,
+        "percent": 11.1,
+        "display": "1 (11.1%)",
+        "smallN": true
+      },
+      {
+        "label": "salon",
+        "count": 1,
+        "percent": 11.1,
+        "display": "1 (11.1%)",
+        "smallN": true
+      },
+      {
+        "label": "unknown",
+        "count": 1,
+        "percent": 11.1,
+        "display": "1 (11.1%)",
+        "smallN": true
+      }
+    ],
+    "rebooked": [
+      {
+        "label": "no",
+        "count": 9,
+        "percent": 100.0,
+        "display": "9 (100.0%)",
+        "smallN": true
+      }
+    ],
+    "rebook_evidence": [
+      {
+        "label": "explicit_no",
+        "count": 9,
+        "percent": 100.0,
+        "display": "9 (100.0%)",
+        "smallN": true
+      }
+    ]
+  },
+  "reviewNote": "This theme retained its AI-generated name after review."
+}

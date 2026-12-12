@@ -1,0 +1,52 @@
+theme_id,field,theme_name,size,used_in_areas,leaf_id,prefilled,note
+need_trigger:0,need_trigger,Purchasing Native RO and services,34,,none,true,"complaint or competitor mention, not a trigger"
+need_trigger:1,need_trigger,Looking for a full-time maid,15,A01,context,true,"Need trigger only, not evidence of a lost booking; full-time maid demand may be outside the core service scope."
+need_trigger:2,need_trigger,Pest control and odor concerns,9,A01,context,true,
+need_trigger:3,need_trigger,Home repair and maintenance needs,26,A01,context,true,
+need_trigger:4,need_trigger,Need home and kitchen cleaning,53,A01,context,true,
+need_trigger:5,need_trigger,Water purifier issues and servicing,36,A01,context,true,
+need_trigger:6,need_trigger,Sudden appliance breakdown or failure,47,,context,true,"Retained prefilled context: examples are appliance faults; JSON flags broader cluster as incoherent, so not a clean loss measure."
+need_trigger:7,need_trigger,Booking for festivals and events,14,A01,context,true,
+need_trigger:8,need_trigger,Booking Errors and Service Delays,53,,none,true,"complaint or competitor mention, not a trigger"
+need_trigger:9,need_trigger,Dealing with severe bedbug infestations,34,,context,true,Retained prefilled context: examples concern bedbugs; JSON flags broader cluster as incoherent.
+need_trigger:10,need_trigger,Need for beauty and painting services,15,A01,context,true,
+need_trigger:11,need_trigger,Fixing leaking pipes and drainage,39,,context,true,Retained prefilled context: examples concern plumbing leaks; JSON flags broader cluster as incoherent.
+need_trigger:12,need_trigger,Specific Home Repairs and Treatments,33,A01,context,true,
+need_trigger:13,need_trigger,Need AC Service And Repair,21,A01,context,true,
+need_trigger:14,need_trigger,Moving home and missing help,21,A01,context,true,
+post_service_expectation:1,post_service_expectation,Improve Communication and Scheduling Control,13,A05,D2,true,B6 secondary: direct human executive contact; scheduling control is the main theme.
+post_service_expectation:2,post_service_expectation,Timely service completion and effective issue resolution,26,A06,D2,false,Timing is explicit in completion and solving problems on time; additional matching cluster statements mention delayed installation appointments and expected service duration. D3 is secondary (effective fixes); B6 also appears in support and warranty expectations. Mixed theme.
+post_service_expectation:4,post_service_expectation,Cleaning quality and post-service cleanup,18,A06,D3,true,
+post_service_expectation:5,post_service_expectation,Expectations for thorough technical service,19,A06,D3,true,
+post_service_expectation:6,post_service_expectation,Reliable Service and After-Sales Support,16,A07,B6,true,C1 secondary: service availability; after-sales reliability is the primary theme.
+post_service_expectation:7,post_service_expectation,Timely arrival and schedule updates,17,A05,D2,true,
+post_service_expectation:8,post_service_expectation,Demanding refunds and financial resolution,11,A08,D4,true,D3 and D2 secondary: poor/incomplete work and delays motivate the refund request.
+reason_rebooked_or_not:0,reason_rebooked_or_not,"Unprofessional conduct, service refusal and technician misconduct",29,A06,none,false,"Primarily refusal, lack of training, discourtesy and misconduct; outside professional-management scope. D3 (work not done), D2 (non-arrival) and D4 (charges without service) are secondary, not a single dominant failure."
+reason_rebooked_or_not:2,reason_rebooked_or_not,Poor customer support and general service dissatisfaction,25,A07,B6,true,D3 secondary: misleading diagnosis/poor service; lack of customer care response is the specific B6 mechanism.
+reason_rebooked_or_not:3,reason_rebooked_or_not,Last-minute booking cancellations by professionals,27,A05,D1,true,"B6 secondary: ineffective chatbot; cancellations dominate. Definition also includes automatic cancellations, so professional actor is not established for every member."
+reason_rebooked_or_not:6,reason_rebooked_or_not,Extremely poor service and support,62,A07,none,false,"Generic negative service and support experiences; examples do not identify a single failure mechanism. B6 and D3 appear in additional matching cluster statements, but neither represents the entire theme."
+reason_rebooked_or_not:8,reason_rebooked_or_not,"Service non-arrival, unavailable slots and poor communication",32,A05,D2,true,C2 secondary: unavailable slots; B6 secondary: unreachable support. Non-arrival and poor rescheduling communication dominate examples.
+reason_rebooked_or_not:10,reason_rebooked_or_not,"Failed repairs, recurring faults and poor repair quality",22,A06;A07,D3,true,C6 secondary: price complaint in one example; failed fixes are primary.
+reason_rebooked_or_not:11,reason_rebooked_or_not,Excellent and professional service quality,20,A02,positive,true,
+reason_rebooked_or_not:12,reason_rebooked_or_not,Excessive and Unreasonable Service Charges,26,A04,C6,true,
+reason_rebooked_or_not:15,reason_rebooked_or_not,financial loss and unprofessional behavior,22,A08,D4,true,Behaviour alone is out of scope; financial loss/fraud is the specific D4 mechanism.
+reason_rebooked_or_not:18,reason_rebooked_or_not,App options and technician availability,3,A03,C3,false,Removed Single Bathroom cleaning option directly supports missing service options. C1 (unavailable technician) and D3 (poor cleaning) are secondary; limited to the three supplied examples.
+reason_rebooked_or_not:19,reason_rebooked_or_not,Appliance damage and broken parts,11,A06,D3,true,
+reason_rebooked_or_not:20,reason_rebooked_or_not,Poor service quality and damages,9,A06,D3,false,"Poor service, damaged charger and recurring refrigerator leakage fit work quality and damage. B6 (support refusal) and D4 (overcharge/no refund) are secondary; limited to three supplied examples."
+reason_rebooked_or_not:21,reason_rebooked_or_not,Poor App And Local Parts Used,2,,none,false,"Only two examples: generic bad app experience and use of local parts affecting device health. D3 is plausible for the parts complaint, but the theme combines unrelated issues."
+reason_rebooked_or_not:22,reason_rebooked_or_not,App usability and service satisfaction,4,,none,false,"Incoherent mix of ease of use, satisfactory punctual service and support frustration. Positive and B6 are possible for subsets, but no single loss or return reason is supported; three supplied examples."
+reason_rebooked_or_not:23,reason_rebooked_or_not,Service cancellations and ineffective treatments,7,,none,false,"Incoherent mix of cancellations, inconsistent cleaning and recurring pests; cancellation actor is not established. D1 is possible, D3 covers ineffective work and D4 covers cancellation charges/credit; three supplied examples."
+reason_rebooked_or_not:24,reason_rebooked_or_not,Frequent rescheduling and installation delays,7,A05,D2,false,"All three supplied examples concern rescheduling, installation delays or non-arrival; not an explicit professional cancellation."
+reason_rebooked_or_not:25,reason_rebooked_or_not,Short service warranty duration,3,A07,B6,false,Short warranty and lack of support after coverage ends indicate post-service trust risk. D3 is secondary for recurring faults; changing warranty duration itself may be outside customer-side scope. Three supplied examples.
+unmet_need:0,unmet_need,Demand for Maid and Professional Services,41,,none,false,"Incoherent mix dominated in supplied examples by full-time or month-long maid demand, likely InstaHelp-type/out-of-scope; additional matching cluster statements concern staffing/training. C1 and D2 are secondary for provider availability and arrival."
+unmet_need:1,unmet_need,Transparent and reasonable pricing,53,A04,C5,true,"Mixed C5/C6: pricing clarity, hidden charges and advance disclosure of extra charges support C5; fair/better prices and high-price complaints support C6 (out of brief). Keep C5 as instructed; no numerical split inferred."
+unmet_need:3,unmet_need,"Service scope, workmanship and missing materials",35,A04,C4,true,D3 secondary: incomplete work and workmanship; materials and inclusions support C4.
+unmet_need:4,unmet_need,Local service coverage and provider availability,68,,C1,true,"Retained C1: supplied examples concern location coverage; JSON flags cluster as incoherent, so interpret cautiously."
+unmet_need:5,unmet_need,Refunds and cancellations processing issues,26,A08,D4,true,D1 possible for cancellation-related cases where the professional initiates cancellation; refund processing is primary.
+unmet_need:6,unmet_need,Unavailable Time Slots And Booking Issues,41,A03,C2,true,
+unmet_need:8,unmet_need,Missing specific cleaning and service options,37,A03,C3,true,
+unmet_need:9,unmet_need,Human customer support access and issue resolution,80,A07,B6,true,
+unmet_need:10,unmet_need,Unable to contact customer support,15,A07,B6,true,
+unmet_need:11,unmet_need,Service or location not available,19,A03,C1,true,C3 secondary: specific service unavailable; B6 secondary: missing support. Provider/location coverage is primary.
+unmet_need:12,unmet_need,Warranty Claims Not Honored Properly,6,A07,B6,false,Warranty claims not honored or trusted and warranty clarification concern post-service support and trust; no explicit refund dispute in the three supplied examples.
+unmet_need:13,unmet_need,Lack of clear service details,6,A04,C4,false,"Name and definition concern unclear service details and procedures; full inspection and filter repair expectations support scope ambiguity. D3 is secondary (actual workmanship/product quality). Three supplied examples are mixed, so mapping is tentative."

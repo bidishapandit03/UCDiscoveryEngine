@@ -1,0 +1,355 @@
+{
+  "id": "need_trigger-11",
+  "field": "need_trigger",
+  "fieldLabel": "Need trigger",
+  "fieldDescription": "The moment, event, or task that creates demand for a home service.",
+  "tone": "demand",
+  "cluster": 11,
+  "name": "Fixing leaking pipes and drainage",
+  "originalName": "Fixing leaking pipes and drainage",
+  "definition": "Customers needed help repairing leaking water pipes, faulty pipe outlets, and ongoing valve leaks.",
+  "size": 39,
+  "fieldItems": 450,
+  "sharePct": 8.7,
+  "share": "39/450 (8.7%)",
+  "evidenceStrength": "strong",
+  "confidence": "medium",
+  "coherent": false,
+  "splitSuggestion": "Separate pipe and water leakage issues from electrical, gas, and pricing concerns.",
+  "mergedFrom": [],
+  "quotes": [
+    {
+      "id": "63d80139c85450c2",
+      "source_type": "youtube",
+      "text": "leaking water pipes"
+    },
+    {
+      "id": "e69a3e36876c8b04",
+      "source_type": "app_store",
+      "text": "water pipe leakage"
+    },
+    {
+      "id": "afc92c63074f602c",
+      "source_type": "youtube",
+      "text": "pipe ka outlet galat hai"
+    }
+  ],
+  "splits": {
+    "source_type": {
+      "app_store": {
+        "count": 4,
+        "percent": 10.3,
+        "display": "4 (10.3%)",
+        "flag": "small n"
+      },
+      "play_store": {
+        "count": 3,
+        "percent": 7.7,
+        "display": "3 (7.7%)",
+        "flag": "small n"
+      },
+      "reddit": {
+        "count": 7,
+        "percent": 17.9,
+        "display": "7 (17.9%)",
+        "flag": "small n"
+      },
+      "youtube": {
+        "count": 25,
+        "percent": 64.1,
+        "display": "25 (64.1%)"
+      }
+    },
+    "star_band": {
+      "1-2": {
+        "count": 6,
+        "percent": 15.4,
+        "display": "6 (15.4%)",
+        "flag": "small n"
+      },
+      "3": {
+        "count": 0,
+        "percent": 0.0,
+        "display": "0 (0.0%)",
+        "flag": "small n"
+      },
+      "4-5": {
+        "count": 1,
+        "percent": 2.6,
+        "display": "1 (2.6%)",
+        "flag": "small n"
+      },
+      "not_rated": {
+        "count": 32,
+        "percent": 82.1,
+        "display": "32 (82.1%)"
+      }
+    },
+    "category": {
+      "ac_service": {
+        "count": 8,
+        "percent": 20.5,
+        "display": "8 (20.5%)",
+        "flag": "small n"
+      },
+      "appliance_repair": {
+        "count": 9,
+        "percent": 23.1,
+        "display": "9 (23.1%)",
+        "flag": "small n"
+      },
+      "electrical": {
+        "count": 3,
+        "percent": 7.7,
+        "display": "3 (7.7%)",
+        "flag": "small n"
+      },
+      "plumbing": {
+        "count": 18,
+        "percent": 46.2,
+        "display": "18 (46.2%)"
+      },
+      "unknown": {
+        "count": 1,
+        "percent": 2.6,
+        "display": "1 (2.6%)",
+        "flag": "small n"
+      }
+    },
+    "rebooked": {
+      "no": {
+        "count": 6,
+        "percent": 15.4,
+        "display": "6 (15.4%)",
+        "flag": "small n"
+      },
+      "unclear": {
+        "count": 33,
+        "percent": 84.6,
+        "display": "33 (84.6%)"
+      }
+    },
+    "rebook_evidence": {
+      "explicit_no": {
+        "count": 6,
+        "percent": 15.4,
+        "display": "6 (15.4%)",
+        "flag": "small n"
+      },
+      "not_mentioned": {
+        "count": 33,
+        "percent": 84.6,
+        "display": "33 (84.6%)"
+      }
+    }
+  },
+  "sourceSplits": [
+    {
+      "label": "youtube",
+      "count": 25,
+      "percent": 64.1,
+      "display": "25 (64.1%)",
+      "smallN": false
+    },
+    {
+      "label": "reddit",
+      "count": 7,
+      "percent": 17.9,
+      "display": "7 (17.9%)",
+      "smallN": true
+    },
+    {
+      "label": "app_store",
+      "count": 4,
+      "percent": 10.3,
+      "display": "4 (10.3%)",
+      "smallN": true
+    },
+    {
+      "label": "play_store",
+      "count": 3,
+      "percent": 7.7,
+      "display": "3 (7.7%)",
+      "smallN": true
+    }
+  ],
+  "starSplits": [
+    {
+      "label": "not_rated",
+      "count": 32,
+      "percent": 82.1,
+      "display": "32 (82.1%)",
+      "smallN": false
+    },
+    {
+      "label": "1-2",
+      "count": 6,
+      "percent": 15.4,
+      "display": "6 (15.4%)",
+      "smallN": true
+    },
+    {
+      "label": "4-5",
+      "count": 1,
+      "percent": 2.6,
+      "display": "1 (2.6%)",
+      "smallN": true
+    },
+    {
+      "label": "3",
+      "count": 0,
+      "percent": 0.0,
+      "display": "0 (0.0%)",
+      "smallN": true
+    }
+  ],
+  "topSource": {
+    "label": "youtube",
+    "count": 25,
+    "percent": 64.1,
+    "display": "25 (64.1%)",
+    "smallN": false
+  },
+  "topStarBand": {
+    "label": "not_rated",
+    "count": 32,
+    "percent": 82.1,
+    "display": "32 (82.1%)",
+    "smallN": false
+  },
+  "evidenceFile": "evidence/need_trigger-11.json",
+  "limitation": "Public posts over-represent bad experiences, and silent churners leave no trace. Treat these clusters as patterns in public text, not population estimates.",
+  "generatedAt": "2026-12-03T05:13:17.402203+00:00",
+  "allSplits": {
+    "source_type": [
+      {
+        "label": "youtube",
+        "count": 25,
+        "percent": 64.1,
+        "display": "25 (64.1%)",
+        "smallN": false
+      },
+      {
+        "label": "reddit",
+        "count": 7,
+        "percent": 17.9,
+        "display": "7 (17.9%)",
+        "smallN": true
+      },
+      {
+        "label": "app_store",
+        "count": 4,
+        "percent": 10.3,
+        "display": "4 (10.3%)",
+        "smallN": true
+      },
+      {
+        "label": "play_store",
+        "count": 3,
+        "percent": 7.7,
+        "display": "3 (7.7%)",
+        "smallN": true
+      }
+    ],
+    "star_band": [
+      {
+        "label": "not_rated",
+        "count": 32,
+        "percent": 82.1,
+        "display": "32 (82.1%)",
+        "smallN": false
+      },
+      {
+        "label": "1-2",
+        "count": 6,
+        "percent": 15.4,
+        "display": "6 (15.4%)",
+        "smallN": true
+      },
+      {
+        "label": "4-5",
+        "count": 1,
+        "percent": 2.6,
+        "display": "1 (2.6%)",
+        "smallN": true
+      },
+      {
+        "label": "3",
+        "count": 0,
+        "percent": 0.0,
+        "display": "0 (0.0%)",
+        "smallN": true
+      }
+    ],
+    "category": [
+      {
+        "label": "plumbing",
+        "count": 18,
+        "percent": 46.2,
+        "display": "18 (46.2%)",
+        "smallN": false
+      },
+      {
+        "label": "appliance_repair",
+        "count": 9,
+        "percent": 23.1,
+        "display": "9 (23.1%)",
+        "smallN": true
+      },
+      {
+        "label": "ac_service",
+        "count": 8,
+        "percent": 20.5,
+        "display": "8 (20.5%)",
+        "smallN": true
+      },
+      {
+        "label": "electrical",
+        "count": 3,
+        "percent": 7.7,
+        "display": "3 (7.7%)",
+        "smallN": true
+      },
+      {
+        "label": "unknown",
+        "count": 1,
+        "percent": 2.6,
+        "display": "1 (2.6%)",
+        "smallN": true
+      }
+    ],
+    "rebooked": [
+      {
+        "label": "unclear",
+        "count": 33,
+        "percent": 84.6,
+        "display": "33 (84.6%)",
+        "smallN": false
+      },
+      {
+        "label": "no",
+        "count": 6,
+        "percent": 15.4,
+        "display": "6 (15.4%)",
+        "smallN": true
+      }
+    ],
+    "rebook_evidence": [
+      {
+        "label": "not_mentioned",
+        "count": 33,
+        "percent": 84.6,
+        "display": "33 (84.6%)",
+        "smallN": false
+      },
+      {
+        "label": "explicit_no",
+        "count": 6,
+        "percent": 15.4,
+        "display": "6 (15.4%)",
+        "smallN": true
+      }
+    ]
+  },
+  "reviewNote": "This theme retained its AI-generated name after review."
+}

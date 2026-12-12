@@ -1,0 +1,384 @@
+{
+  "id": "unmet_need-11",
+  "field": "unmet_need",
+  "fieldLabel": "Unmet need",
+  "fieldDescription": "What customers say is missing, unavailable, or poorly handled.",
+  "tone": "gap",
+  "cluster": 11,
+  "name": "Service or location not available",
+  "originalName": "Service or location not available",
+  "definition": "Customers reported that services were unavailable in their location or for specific needs, and experienced a lack of support.",
+  "size": 19,
+  "fieldItems": 427,
+  "sharePct": 4.4,
+  "share": "19/427 (4.4%)",
+  "evidenceStrength": "moderate",
+  "confidence": "high",
+  "coherent": true,
+  "splitSuggestion": "",
+  "mergedFrom": [],
+  "quotes": [
+    {
+      "id": "dac0afaad7519a41",
+      "source_type": "play_store",
+      "text": "service provider will not be available"
+    },
+    {
+      "id": "8cc1b96c85de6790",
+      "source_type": "reddit",
+      "text": "service was not available near me"
+    },
+    {
+      "id": "7697bb7580a38363",
+      "source_type": "play_store",
+      "text": "no customer support service"
+    }
+  ],
+  "splits": {
+    "source_type": {
+      "app_store": {
+        "count": 3,
+        "percent": 15.8,
+        "display": "3 (15.8%)",
+        "flag": "small n"
+      },
+      "play_store": {
+        "count": 10,
+        "percent": 52.6,
+        "display": "10 (52.6%)",
+        "flag": "small n"
+      },
+      "reddit": {
+        "count": 5,
+        "percent": 26.3,
+        "display": "5 (26.3%)",
+        "flag": "small n"
+      },
+      "youtube": {
+        "count": 1,
+        "percent": 5.3,
+        "display": "1 (5.3%)",
+        "flag": "small n"
+      }
+    },
+    "star_band": {
+      "1-2": {
+        "count": 10,
+        "percent": 52.6,
+        "display": "10 (52.6%)",
+        "flag": "small n"
+      },
+      "3": {
+        "count": 1,
+        "percent": 5.3,
+        "display": "1 (5.3%)",
+        "flag": "small n"
+      },
+      "4-5": {
+        "count": 2,
+        "percent": 10.5,
+        "display": "2 (10.5%)",
+        "flag": "small n"
+      },
+      "not_rated": {
+        "count": 6,
+        "percent": 31.6,
+        "display": "6 (31.6%)",
+        "flag": "small n"
+      }
+    },
+    "category": {
+      "ac_service": {
+        "count": 1,
+        "percent": 5.3,
+        "display": "1 (5.3%)",
+        "flag": "small n"
+      },
+      "appliance_repair": {
+        "count": 4,
+        "percent": 21.1,
+        "display": "4 (21.1%)",
+        "flag": "small n"
+      },
+      "deep_clean": {
+        "count": 4,
+        "percent": 21.1,
+        "display": "4 (21.1%)",
+        "flag": "small n"
+      },
+      "other": {
+        "count": 1,
+        "percent": 5.3,
+        "display": "1 (5.3%)",
+        "flag": "small n"
+      },
+      "plumbing": {
+        "count": 1,
+        "percent": 5.3,
+        "display": "1 (5.3%)",
+        "flag": "small n"
+      },
+      "salon": {
+        "count": 2,
+        "percent": 10.5,
+        "display": "2 (10.5%)",
+        "flag": "small n"
+      },
+      "unknown": {
+        "count": 6,
+        "percent": 31.6,
+        "display": "6 (31.6%)",
+        "flag": "small n"
+      }
+    },
+    "rebooked": {
+      "no": {
+        "count": 3,
+        "percent": 15.8,
+        "display": "3 (15.8%)",
+        "flag": "small n"
+      },
+      "unclear": {
+        "count": 16,
+        "percent": 84.2,
+        "display": "16 (84.2%)"
+      }
+    },
+    "rebook_evidence": {
+      "explicit_no": {
+        "count": 3,
+        "percent": 15.8,
+        "display": "3 (15.8%)",
+        "flag": "small n"
+      },
+      "not_mentioned": {
+        "count": 16,
+        "percent": 84.2,
+        "display": "16 (84.2%)"
+      }
+    }
+  },
+  "sourceSplits": [
+    {
+      "label": "play_store",
+      "count": 10,
+      "percent": 52.6,
+      "display": "10 (52.6%)",
+      "smallN": true
+    },
+    {
+      "label": "reddit",
+      "count": 5,
+      "percent": 26.3,
+      "display": "5 (26.3%)",
+      "smallN": true
+    },
+    {
+      "label": "app_store",
+      "count": 3,
+      "percent": 15.8,
+      "display": "3 (15.8%)",
+      "smallN": true
+    },
+    {
+      "label": "youtube",
+      "count": 1,
+      "percent": 5.3,
+      "display": "1 (5.3%)",
+      "smallN": true
+    }
+  ],
+  "starSplits": [
+    {
+      "label": "1-2",
+      "count": 10,
+      "percent": 52.6,
+      "display": "10 (52.6%)",
+      "smallN": true
+    },
+    {
+      "label": "not_rated",
+      "count": 6,
+      "percent": 31.6,
+      "display": "6 (31.6%)",
+      "smallN": true
+    },
+    {
+      "label": "4-5",
+      "count": 2,
+      "percent": 10.5,
+      "display": "2 (10.5%)",
+      "smallN": true
+    },
+    {
+      "label": "3",
+      "count": 1,
+      "percent": 5.3,
+      "display": "1 (5.3%)",
+      "smallN": true
+    }
+  ],
+  "topSource": {
+    "label": "play_store",
+    "count": 10,
+    "percent": 52.6,
+    "display": "10 (52.6%)",
+    "smallN": true
+  },
+  "topStarBand": {
+    "label": "1-2",
+    "count": 10,
+    "percent": 52.6,
+    "display": "10 (52.6%)",
+    "smallN": true
+  },
+  "evidenceFile": "evidence/unmet_need-11.json",
+  "limitation": "Public posts over-represent bad experiences, and silent churners leave no trace. Treat these clusters as patterns in public text, not population estimates.",
+  "generatedAt": "2026-12-03T05:13:17.402203+00:00",
+  "allSplits": {
+    "source_type": [
+      {
+        "label": "play_store",
+        "count": 10,
+        "percent": 52.6,
+        "display": "10 (52.6%)",
+        "smallN": true
+      },
+      {
+        "label": "reddit",
+        "count": 5,
+        "percent": 26.3,
+        "display": "5 (26.3%)",
+        "smallN": true
+      },
+      {
+        "label": "app_store",
+        "count": 3,
+        "percent": 15.8,
+        "display": "3 (15.8%)",
+        "smallN": true
+      },
+      {
+        "label": "youtube",
+        "count": 1,
+        "percent": 5.3,
+        "display": "1 (5.3%)",
+        "smallN": true
+      }
+    ],
+    "star_band": [
+      {
+        "label": "1-2",
+        "count": 10,
+        "percent": 52.6,
+        "display": "10 (52.6%)",
+        "smallN": true
+      },
+      {
+        "label": "not_rated",
+        "count": 6,
+        "percent": 31.6,
+        "display": "6 (31.6%)",
+        "smallN": true
+      },
+      {
+        "label": "4-5",
+        "count": 2,
+        "percent": 10.5,
+        "display": "2 (10.5%)",
+        "smallN": true
+      },
+      {
+        "label": "3",
+        "count": 1,
+        "percent": 5.3,
+        "display": "1 (5.3%)",
+        "smallN": true
+      }
+    ],
+    "category": [
+      {
+        "label": "unknown",
+        "count": 6,
+        "percent": 31.6,
+        "display": "6 (31.6%)",
+        "smallN": true
+      },
+      {
+        "label": "appliance_repair",
+        "count": 4,
+        "percent": 21.1,
+        "display": "4 (21.1%)",
+        "smallN": true
+      },
+      {
+        "label": "deep_clean",
+        "count": 4,
+        "percent": 21.1,
+        "display": "4 (21.1%)",
+        "smallN": true
+      },
+      {
+        "label": "salon",
+        "count": 2,
+        "percent": 10.5,
+        "display": "2 (10.5%)",
+        "smallN": true
+      },
+      {
+        "label": "ac_service",
+        "count": 1,
+        "percent": 5.3,
+        "display": "1 (5.3%)",
+        "smallN": true
+      },
+      {
+        "label": "other",
+        "count": 1,
+        "percent": 5.3,
+        "display": "1 (5.3%)",
+        "smallN": true
+      },
+      {
+        "label": "plumbing",
+        "count": 1,
+        "percent": 5.3,
+        "display": "1 (5.3%)",
+        "smallN": true
+      }
+    ],
+    "rebooked": [
+      {
+        "label": "unclear",
+        "count": 16,
+        "percent": 84.2,
+        "display": "16 (84.2%)",
+        "smallN": false
+      },
+      {
+        "label": "no",
+        "count": 3,
+        "percent": 15.8,
+        "display": "3 (15.8%)",
+        "smallN": true
+      }
+    ],
+    "rebook_evidence": [
+      {
+        "label": "not_mentioned",
+        "count": 16,
+        "percent": 84.2,
+        "display": "16 (84.2%)",
+        "smallN": false
+      },
+      {
+        "label": "explicit_no",
+        "count": 3,
+        "percent": 15.8,
+        "display": "3 (15.8%)",
+        "smallN": true
+      }
+    ]
+  },
+  "reviewNote": "This theme retained its AI-generated name after review."
+}

@@ -1,0 +1,395 @@
+{
+  "id": "post_service_expectation-5",
+  "field": "post_service_expectation",
+  "fieldLabel": "Post-service expectation",
+  "fieldDescription": "What customers expect after a job is marked complete.",
+  "tone": "expectation",
+  "cluster": 5,
+  "name": "Expectations for thorough technical service",
+  "originalName": "Expectations for thorough technical service",
+  "definition": "Customers expect detailed inspections, proper procedures, and specific technical actions like cleaning, replacements, and safety measures during the service.",
+  "size": 19,
+  "fieldItems": 122,
+  "sharePct": 15.6,
+  "share": "19/122 (15.6%)",
+  "evidenceStrength": "moderate",
+  "confidence": "high",
+  "coherent": true,
+  "splitSuggestion": "",
+  "mergedFrom": [
+    5,
+    9
+  ],
+  "quotes": [
+    {
+      "id": "7af8b63c826cfde2",
+      "source_type": "youtube",
+      "text": "take the lid off and put some coil cleaner"
+    },
+    {
+      "id": "3a43b1b1010601c4",
+      "source_type": "youtube",
+      "text": "detailed inspection and replacement with precision"
+    },
+    {
+      "id": "a06d1e3478bad40a",
+      "source_type": "app_store",
+      "text": "good stain removal solution"
+    }
+  ],
+  "splits": {
+    "source_type": {
+      "app_store": {
+        "count": 3,
+        "percent": 15.8,
+        "display": "3 (15.8%)",
+        "flag": "small n"
+      },
+      "play_store": {
+        "count": 3,
+        "percent": 15.8,
+        "display": "3 (15.8%)",
+        "flag": "small n"
+      },
+      "youtube": {
+        "count": 13,
+        "percent": 68.4,
+        "display": "13 (68.4%)",
+        "flag": "small n"
+      }
+    },
+    "star_band": {
+      "1-2": {
+        "count": 5,
+        "percent": 26.3,
+        "display": "5 (26.3%)",
+        "flag": "small n"
+      },
+      "3": {
+        "count": 0,
+        "percent": 0.0,
+        "display": "0 (0.0%)",
+        "flag": "small n"
+      },
+      "4-5": {
+        "count": 1,
+        "percent": 5.3,
+        "display": "1 (5.3%)",
+        "flag": "small n"
+      },
+      "not_rated": {
+        "count": 13,
+        "percent": 68.4,
+        "display": "13 (68.4%)",
+        "flag": "small n"
+      }
+    },
+    "category": {
+      "ac_service": {
+        "count": 4,
+        "percent": 21.1,
+        "display": "4 (21.1%)",
+        "flag": "small n"
+      },
+      "appliance_repair": {
+        "count": 5,
+        "percent": 26.3,
+        "display": "5 (26.3%)",
+        "flag": "small n"
+      },
+      "deep_clean": {
+        "count": 3,
+        "percent": 15.8,
+        "display": "3 (15.8%)",
+        "flag": "small n"
+      },
+      "electrical": {
+        "count": 1,
+        "percent": 5.3,
+        "display": "1 (5.3%)",
+        "flag": "small n"
+      },
+      "other": {
+        "count": 1,
+        "percent": 5.3,
+        "display": "1 (5.3%)",
+        "flag": "small n"
+      },
+      "pest_control": {
+        "count": 1,
+        "percent": 5.3,
+        "display": "1 (5.3%)",
+        "flag": "small n"
+      },
+      "plumbing": {
+        "count": 2,
+        "percent": 10.5,
+        "display": "2 (10.5%)",
+        "flag": "small n"
+      },
+      "salon": {
+        "count": 1,
+        "percent": 5.3,
+        "display": "1 (5.3%)",
+        "flag": "small n"
+      },
+      "unknown": {
+        "count": 1,
+        "percent": 5.3,
+        "display": "1 (5.3%)",
+        "flag": "small n"
+      }
+    },
+    "rebooked": {
+      "no": {
+        "count": 6,
+        "percent": 31.6,
+        "display": "6 (31.6%)",
+        "flag": "small n"
+      },
+      "unclear": {
+        "count": 13,
+        "percent": 68.4,
+        "display": "13 (68.4%)",
+        "flag": "small n"
+      }
+    },
+    "rebook_evidence": {
+      "explicit_no": {
+        "count": 6,
+        "percent": 31.6,
+        "display": "6 (31.6%)",
+        "flag": "small n"
+      },
+      "not_mentioned": {
+        "count": 13,
+        "percent": 68.4,
+        "display": "13 (68.4%)",
+        "flag": "small n"
+      }
+    }
+  },
+  "sourceSplits": [
+    {
+      "label": "youtube",
+      "count": 13,
+      "percent": 68.4,
+      "display": "13 (68.4%)",
+      "smallN": true
+    },
+    {
+      "label": "app_store",
+      "count": 3,
+      "percent": 15.8,
+      "display": "3 (15.8%)",
+      "smallN": true
+    },
+    {
+      "label": "play_store",
+      "count": 3,
+      "percent": 15.8,
+      "display": "3 (15.8%)",
+      "smallN": true
+    }
+  ],
+  "starSplits": [
+    {
+      "label": "not_rated",
+      "count": 13,
+      "percent": 68.4,
+      "display": "13 (68.4%)",
+      "smallN": true
+    },
+    {
+      "label": "1-2",
+      "count": 5,
+      "percent": 26.3,
+      "display": "5 (26.3%)",
+      "smallN": true
+    },
+    {
+      "label": "4-5",
+      "count": 1,
+      "percent": 5.3,
+      "display": "1 (5.3%)",
+      "smallN": true
+    },
+    {
+      "label": "3",
+      "count": 0,
+      "percent": 0.0,
+      "display": "0 (0.0%)",
+      "smallN": true
+    }
+  ],
+  "topSource": {
+    "label": "youtube",
+    "count": 13,
+    "percent": 68.4,
+    "display": "13 (68.4%)",
+    "smallN": true
+  },
+  "topStarBand": {
+    "label": "not_rated",
+    "count": 13,
+    "percent": 68.4,
+    "display": "13 (68.4%)",
+    "smallN": true
+  },
+  "evidenceFile": "evidence/post_service_expectation-5.json",
+  "limitation": "Public posts over-represent bad experiences, and silent churners leave no trace. Treat these clusters as patterns in public text, not population estimates.",
+  "generatedAt": "2026-12-03T05:13:17.402203+00:00",
+  "allSplits": {
+    "source_type": [
+      {
+        "label": "youtube",
+        "count": 13,
+        "percent": 68.4,
+        "display": "13 (68.4%)",
+        "smallN": true
+      },
+      {
+        "label": "app_store",
+        "count": 3,
+        "percent": 15.8,
+        "display": "3 (15.8%)",
+        "smallN": true
+      },
+      {
+        "label": "play_store",
+        "count": 3,
+        "percent": 15.8,
+        "display": "3 (15.8%)",
+        "smallN": true
+      }
+    ],
+    "star_band": [
+      {
+        "label": "not_rated",
+        "count": 13,
+        "percent": 68.4,
+        "display": "13 (68.4%)",
+        "smallN": true
+      },
+      {
+        "label": "1-2",
+        "count": 5,
+        "percent": 26.3,
+        "display": "5 (26.3%)",
+        "smallN": true
+      },
+      {
+        "label": "4-5",
+        "count": 1,
+        "percent": 5.3,
+        "display": "1 (5.3%)",
+        "smallN": true
+      },
+      {
+        "label": "3",
+        "count": 0,
+        "percent": 0.0,
+        "display": "0 (0.0%)",
+        "smallN": true
+      }
+    ],
+    "category": [
+      {
+        "label": "appliance_repair",
+        "count": 5,
+        "percent": 26.3,
+        "display": "5 (26.3%)",
+        "smallN": true
+      },
+      {
+        "label": "ac_service",
+        "count": 4,
+        "percent": 21.1,
+        "display": "4 (21.1%)",
+        "smallN": true
+      },
+      {
+        "label": "deep_clean",
+        "count": 3,
+        "percent": 15.8,
+        "display": "3 (15.8%)",
+        "smallN": true
+      },
+      {
+        "label": "plumbing",
+        "count": 2,
+        "percent": 10.5,
+        "display": "2 (10.5%)",
+        "smallN": true
+      },
+      {
+        "label": "electrical",
+        "count": 1,
+        "percent": 5.3,
+        "display": "1 (5.3%)",
+        "smallN": true
+      },
+      {
+        "label": "other",
+        "count": 1,
+        "percent": 5.3,
+        "display": "1 (5.3%)",
+        "smallN": true
+      },
+      {
+        "label": "pest_control",
+        "count": 1,
+        "percent": 5.3,
+        "display": "1 (5.3%)",
+        "smallN": true
+      },
+      {
+        "label": "salon",
+        "count": 1,
+        "percent": 5.3,
+        "display": "1 (5.3%)",
+        "smallN": true
+      },
+      {
+        "label": "unknown",
+        "count": 1,
+        "percent": 5.3,
+        "display": "1 (5.3%)",
+        "smallN": true
+      }
+    ],
+    "rebooked": [
+      {
+        "label": "unclear",
+        "count": 13,
+        "percent": 68.4,
+        "display": "13 (68.4%)",
+        "smallN": true
+      },
+      {
+        "label": "no",
+        "count": 6,
+        "percent": 31.6,
+        "display": "6 (31.6%)",
+        "smallN": true
+      }
+    ],
+    "rebook_evidence": [
+      {
+        "label": "not_mentioned",
+        "count": 13,
+        "percent": 68.4,
+        "display": "13 (68.4%)",
+        "smallN": true
+      },
+      {
+        "label": "explicit_no",
+        "count": 6,
+        "percent": 31.6,
+        "display": "6 (31.6%)",
+        "smallN": true
+      }
+    ]
+  },
+  "reviewNote": "This theme was renamed or merged during manual review."
+}

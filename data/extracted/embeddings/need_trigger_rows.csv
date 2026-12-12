@@ -1,0 +1,451 @@
+id,source_type,star_rating,category,rebooked,rebook_evidence,text
+028cbc1ffaa53078,app_store,5.0,salon,unclear,none,legs were completely exhausted and sore
+9b5f0bdf5fc64158,app_store,5.0,unknown,unclear,none,everyday challenges
+a6d4d8c787477a96,app_store,1.0,salon,no,explicit_no,beauty services cancelled twice
+b7544703387a8126,app_store,1.0,appliance_repair,no,explicit_no,drum was not rotating
+cdd3df3dc4c409bb,app_store,5.0,deep_clean,unclear,none,house cleaning tasks
+b33e4476037a2efe,app_store,1.0,appliance_repair,no,explicit_no,faulty product delivered
+7f31081ca4bdd655,app_store,1.0,appliance_repair,no,explicit_no,battery backup is completely useless
+49773ec1fded07e9,app_store,1.0,deep_clean,unclear,none,cleaning person spilled over excess cleaning acid over the bathroom tiles
+7ce52300902dd33a,app_store,5.0,salon,yes,explicit_yes,pain and cramps
+f08248676f1a6b62,app_store,1.0,other,unclear,none,squeaky/ wobbly chair repair
+9ac1e8b67c6032a8,app_store,5.0,appliance_repair,no,explicit_no,water is not came
+237f9fbc3a636f77,app_store,1.0,other,yes,explicit_yes,having guests
+35d57dac1e2c9655,app_store,4.0,unknown,unclear,none,delay in service
+71393be38f4224b4,app_store,1.0,appliance_repair,unclear,none,Computer support service does not even understand the problem
+fd5843b59e9af0eb,app_store,1.0,other,no,explicit_no,Insta Help service getting cancelled at the last minute
+b982b8b0e289501f,app_store,1.0,salon,unclear,none,spa booking booked in advance
+ec0ea7fa5ebd389c,app_store,1.0,unknown,no,explicit_no,technician dint even knw the service details
+de88c2cd6a4b05aa,app_store,1.0,unknown,no,explicit_no,professional booked was getting very delayed
+1488610ac9831b86,app_store,1.0,deep_clean,no,explicit_no,kitchen cleaning service
+6ec3f839089f7dea,app_store,1.0,unknown,no,explicit_no,purchased a 3-day package
+ec1a443d53b9238c,app_store,1.0,deep_clean,no,explicit_no,booked the wrong service
+84dc9e01bf2ffa82,app_store,1.0,ac_service,no,explicit_no,serviced 3 ACs
+ef2186095bfdf86c,app_store,1.0,appliance_repair,no,explicit_no,output TDS was high
+d228c1e0799f23ad,app_store,1.0,appliance_repair,no,explicit_no,installation is required
+622528a0e494aa6d,app_store,1.0,appliance_repair,no,explicit_no,overcharged me for a spare part 10x off the app
+8400806da29e4d98,app_store,1.0,electrical,no,explicit_no,electrical problem
+f6638f327124c24a,app_store,1.0,appliance_repair,no,explicit_no,geyser service and uninstalation
+d4543b84dedcc2b3,app_store,1.0,deep_clean,unclear,none,requirement or have only one washroom
+968224ec88cee274,app_store,1.0,appliance_repair,no,explicit_no,needed customer support
+5133c7b84ca09725,app_store,1.0,other,unclear,none,app shows exact 6 pm slot and till now no professional showed up
+a25ca52b0c31ff85,app_store,4.0,deep_clean,unclear,none,need deep cleaning of the chairs
+31f923a54edf598b,app_store,2.0,unknown,unclear,none,partner did not arrive on time
+a06d1e3478bad40a,app_store,4.0,deep_clean,unclear,none,bathroom cleaning
+134dd6b3d125b7e7,app_store,1.0,appliance_repair,no,explicit_no,washing machine water inlet problem
+2473e45bdfa7e855,app_store,3.0,electrical,unclear,none,electrical and plumbing issue
+f1f0f93126e4b295,app_store,1.0,unknown,no,explicit_no,booked a package for 3 services but was provided only 1 service
+45390975b595441d,app_store,1.0,ac_service,unclear,none,AC repair and service needed
+a3e7e9efc2baf597,app_store,1.0,appliance_repair,no,explicit_no,persistent beeping sound on my purifier
+76d80250c827920d,app_store,1.0,appliance_repair,no,explicit_no,filter order placed
+b6415ab9895206d3,app_store,2.0,deep_clean,unclear,none,looking for sofa cleaning
+b0fdd73b153695ee,app_store,1.0,other,no,explicit_no,needed immediate assistance
+2e2275508068a321,app_store,4.0,other,unclear,none,wanted the handles of a wooden cupboard changed
+db809ec47f59a4ea,app_store,1.0,unknown,no,explicit_no,buy UC insta help package
+da09e2a7c055cc9e,app_store,1.0,other,unclear,none,Purchased smart ultra door lock
+5574bb3722b07c63,app_store,1.0,other,no,explicit_no,carpenter work needed
+cce4dd690deb494e,app_store,1.0,ac_service,unclear,none,Money stolen in my house when AC shifting was going on
+b7ccef0f7b809afe,app_store,5.0,other,unclear,none,kitchen tile grouting needed
+231e1e36544bf84c,app_store,1.0,unknown,no,explicit_no,auto shifted to next day
+cb904c7437038d32,app_store,1.0,appliance_repair,no,explicit_no,refrigerator leakage issue
+9401da3cff57ccf1,app_store,1.0,ac_service,no,explicit_no,AC servicing needed
+466ebcebe764a667,app_store,1.0,appliance_repair,no,explicit_no,purchased the M3 Pro water purifier
+11c2de2b86ade812,app_store,1.0,ac_service,no,explicit_no,jet water cleaning
+2217f9387d4cd468,app_store,1.0,appliance_repair,no,explicit_no,Purchased a smart lock
+2b87457e555532e9,app_store,1.0,appliance_repair,unclear,none,water filter issue
+7dff035218e7a3ce,app_store,1.0,appliance_repair,no,explicit_no,Ordered a water purifier
+c558a0c3ca12f697,app_store,4.0,appliance_repair,unclear,none,oven cleaning
+4fb923152605685a,app_store,1.0,other,no,explicit_no,door lock received but installation pending
+4caa80bf4512afc9,app_store,1.0,appliance_repair,no,explicit_no,washing machine deep cleaning
+d2cbdc6a356c7dd7,app_store,3.0,deep_clean,no,explicit_no,don't have time
+7cb8a88c5bad009f,app_store,1.0,deep_clean,no,explicit_no,booked full deep cleaning service
+4da43b0c8c88fa48,app_store,3.0,unknown,unclear,none,rescheduling or reassigning a booking planned 3 days before
+84e397e069a8837e,app_store,5.0,other,unclear,none,Not getting in morning any maid
+671598009494db4d,app_store,3.0,unknown,unclear,none,last minute booking cancelled
+f0dce798887220c2,app_store,1.0,appliance_repair,unclear,none,bought a native water purifier
+6a921fd0466b4add,app_store,1.0,deep_clean,no,explicit_no,cleaning appointments the worker cancelled
+2c8f55980e45ebf8,app_store,1.0,appliance_repair,unclear,none,M1X Purifier Still Not Installed
+4f7af746e4078971,app_store,1.0,salon,no,explicit_no,root touch-up
+e69a3e36876c8b04,app_store,4.0,plumbing,unclear,none,water pipe leakage
+4e009d6772ffbeed,app_store,1.0,unknown,unclear,none,society team visited and offered services
+cba0edecc7a88669,app_store,1.0,appliance_repair,unclear,none,Native M2 Pro water purifier was delivered
+0fe97d05c2392ee6,app_store,1.0,other,no,explicit_no,needed a carpenter
+27cee9a3fdcf40c7,app_store,1.0,other,no,explicit_no,service was either unavailable or not getting professional on time
+0d2342e065533829,app_store,1.0,appliance_repair,no,explicit_no,laptop showed signs of its problems
+6f251035fd451de4,app_store,1.0,deep_clean,unclear,none,Diwali festive season
+737e91e2c0908b3e,app_store,5.0,appliance_repair,unclear,none,laptop was not broken from 3 years I did not had time to fix it
+3d8880397abd3e2f,app_store,1.0,ac_service,no,explicit_no,AC cleaning done
+f96cef393ec79c3f,app_store,1.0,unknown,unclear,none,proffessional is not available
+b44e81fae8c45930,app_store,1.0,unknown,no,explicit_no,technicians charging higher quotes
+d57e3cd7e45f20b2,app_store,1.0,deep_clean,no,explicit_no,had to travel
+9ef7ec95148b5a01,app_store,1.0,appliance_repair,no,explicit_no,geyser is 3 years old
+00455c7c46c9f4b8,app_store,2.0,appliance_repair,no,explicit_no,Ro purifier stopped working
+ffe6149cb7dc1350,app_store,1.0,pest_control,no,explicit_no,bed bug issue
+a005773812e4f683,app_store,1.0,unknown,unclear,none,prepayment of 170 / for onstage but it’s not showing in app nor the help arrived
+8192b74c2495bc48,app_store,1.0,pest_control,unclear,none,apartment pest control service needed
+0ac4a8494ecff05f,app_store,1.0,deep_clean,no,explicit_no,move-in cleaning
+b74e857ac0d1849c,app_store,2.0,appliance_repair,unclear,none,inlet valve issue
+0f9a11cc885ed203,app_store,1.0,electrical,no,explicit_no,fan failed to fix despite charging
+56e53474b11dfdae,app_store,1.0,plumbing,no,explicit_no,water is not filling in the commode flush tank
+691ea150a44a130f,play_store,1.0,unknown,no,explicit_no,purchased pack of insta help
+6af434c389f18542,play_store,1.0,electrical,no,explicit_no,"fridge repair, ac repair, fan repair"
+73cf9a941aa7a28b,play_store,1.0,appliance_repair,no,explicit_no,repair
+ebf5f2d6221ed7af,play_store,1.0,appliance_repair,unclear,none,first filter change
+14d0131e412746c5,play_store,1.0,appliance_repair,unclear,none,water purifier ki service
+80b5d752065a3e54,play_store,3.0,appliance_repair,unclear,none,facing problem with motor and sediment filter
+079b0eee0024fc56,play_store,1.0,appliance_repair,no,explicit_no,Geyser Connection Leakage Repair
+8e3070c1641f4809,play_store,1.0,deep_clean,unclear,none,three bathroom cleaning package
+582378ba1af4ee98,play_store,1.0,appliance_repair,unclear,none,microwave oven was polite and professional
+781519ca97049d03,play_store,1.0,deep_clean,no,explicit_no,bathroom cleaning needed
+f6b9dc2bc7465c2c,play_store,1.0,plumbing,unclear,none,Drainage block and Soap holder fitting
+96d4cd3a16e34664,play_store,1.0,appliance_repair,no,explicit_no,Gas Repair and Carpenter service
+15a8af2d7c8805ab,play_store,3.0,unknown,unclear,none,instant help needed
+f78e3d0c89c35e16,play_store,1.0,appliance_repair,unclear,none,washing machine service
+9f77cb24d03ae0c1,play_store,1.0,appliance_repair,no,explicit_no,problem occurs
+8fb59a5afaf89520,play_store,1.0,appliance_repair,no,explicit_no,appliance repairs
+7f9fc564caa8aa56,play_store,5.0,other,unclear,none,hired persons cancelled thrice
+20febf43960d7779,play_store,1.0,appliance_repair,no,explicit_no,purifier not working
+b21a8fe25316414c,play_store,1.0,appliance_repair,no,explicit_no,chimney deep clean service
+a8d571c858b7d067,play_store,1.0,plumbing,unclear,none,urgency
+ea304e02ffafe264,play_store,1.0,deep_clean,no,explicit_no,deep cleaning needed
+79ee85f4046d886c,play_store,1.0,other,no,explicit_no,scheduled bookings but no response from helpers
+712116582a4ddb5b,play_store,1.0,appliance_repair,no,explicit_no,mac not working
+0b763cf11e105246,play_store,5.0,electrical,unclear,none,repairing already installed inverter
+7697bb7580a38363,play_store,1.0,appliance_repair,unclear,none,purchase one purifier
+341acef67cf605eb,play_store,1.0,salon,no,explicit_no,party makeup
+cadfc307452cca14,play_store,1.0,unknown,unclear,none,app picked up a wrong location
+184191fd28ef95bc,play_store,1.0,other,unclear,none,cannot book a house help
+3b32a3e7b6712650,play_store,1.0,appliance_repair,no,explicit_no,geyser thermostat didn't work
+dd48b82b7190f28a,play_store,1.0,appliance_repair,unclear,none,suffering for drinking water
+ea1ffc9c0bd90c38,play_store,5.0,deep_clean,unclear,none,kitchen deep cleaning
+723cecd9c41692b8,play_store,1.0,appliance_repair,unclear,none,water was not filling in my purifier tank
+a53b8e0351c6facf,play_store,1.0,unknown,unclear,none,need to make a booking for my mother
+1abca6e9770650aa,play_store,1.0,unknown,unclear,none,agent messages he can't come for 10 AM booking
+32ff08f9e0187199,play_store,1.0,deep_clean,no,explicit_no,urgent requirements
+29b3dc0cae5bea02,play_store,1.0,appliance_repair,unclear,none,ordered Native M3 pro
+421f067a4ad5ef7e,play_store,1.0,appliance_repair,unclear,none,mother board is gone
+2622d1afcda2afba,play_store,1.0,deep_clean,no,explicit_no,"cleaner throwing attitude, walk off without even start cleaning job"
+b1016ffcb2b471f2,play_store,1.0,appliance_repair,no,explicit_no,Got defective Product
+f33effe26c7ffa21,play_store,1.0,unknown,unclear,none,AMC company not provide service
+cbc3a428bf47f6bc,play_store,1.0,appliance_repair,no,explicit_no,chimney repair
+607be0c87df428dd,play_store,5.0,plumbing,unclear,none,Tap installation
+b1a48e1375b0b202,play_store,1.0,plumbing,no,explicit_no,broken toilet sheet
+755b7e2e82de2e35,play_store,1.0,unknown,unclear,none,booked insta service
+84a25dc8584887f5,play_store,1.0,appliance_repair,no,explicit_no,Washing machine repair
+67754b04ad08146f,play_store,1.0,appliance_repair,no,explicit_no,machine was not working properly after the service
+f58597c98d9adc4f,play_store,1.0,appliance_repair,no,explicit_no,washing machine issues
+84b7f1143dc7f407,play_store,1.0,unknown,no,explicit_no,different works
+b8a780633deed7b3,play_store,4.0,appliance_repair,unclear,none,RO delivered November 8
+1595ba0233916dcf,play_store,1.0,unknown,unclear,none,need socket sized hole drilled in wooden table
+36096f7798652ab0,play_store,1.0,electrical,no,explicit_no,fix one switch
+aeef15aaad58d0ac,play_store,1.0,appliance_repair,no,explicit_no,geyser servicing
+929a1c11e8fe5af8,play_store,1.0,other,no,explicit_no,theft has taken place in my house
+fc5380e6122d0ddf,play_store,1.0,appliance_repair,no,explicit_no,water purifier problems
+66dad7d50b2c75c0,play_store,1.0,pest_control,no,explicit_no,pest control needed
+9b229338b97773f4,play_store,1.0,appliance_repair,no,explicit_no,fixing my HP laptop screen
+2f6a5f4e9aac9bce,play_store,1.0,appliance_repair,no,explicit_no,changing the valve of gas stove from LPG to PNG
+c6d397fc79f9396e,play_store,1.0,appliance_repair,no,explicit_no,water from purifier has been stopped
+b547d65b9510535c,play_store,1.0,deep_clean,no,explicit_no,deep bathroom cleaning
+8a72f806e397e926,play_store,1.0,deep_clean,unclear,none,clean my bathroom
+60ce0ba2bdd4c0a6,play_store,2.0,plumbing,no,explicit_no,emergency service
+4f78ee3b577d1013,play_store,1.0,appliance_repair,no,explicit_no,water purifier service
+89de39d0726dd3c6,play_store,5.0,deep_clean,unclear,none,Sofa bahut ganda ho gaya tha
+6d59f9db6f09e999,play_store,1.0,appliance_repair,unclear,none,native filter replacement after two years
+2b75791de36fe4c5,play_store,1.0,other,unclear,none,purchased a pack with multiple services
+a39ef5c83c8cf709,play_store,1.0,appliance_repair,no,explicit_no,stove repair
+d2efbdee82985c8f,play_store,1.0,other,no,explicit_no,install just two small doors
+cd10e1dfdba85279,play_store,1.0,appliance_repair,unclear,none,bought native m1
+19b650cd6eddfaa5,play_store,3.0,pest_control,unclear,none,pest control service was not good
+e7bdb64e4de2e7f5,play_store,1.0,pest_control,no,explicit_no,termite problem started again
+093f54ead846547f,play_store,1.0,appliance_repair,unclear,none,output TDS was high from the day it was installed
+74951c976aa436a0,play_store,1.0,ac_service,no,explicit_no,AC services
+a27a5b7b0f97b45d,play_store,2.0,other,unclear,none,festive season
+e58cbb1697a7206e,play_store,1.0,appliance_repair,no,explicit_no,issue remains unresolved
+f5ac5b600954edd9,play_store,1.0,salon,no,explicit_no,diwali
+f1a0f557b77bf6db,play_store,1.0,appliance_repair,unclear,none,Native RO water purifier poor performance
+30fdcb37f93b86c7,play_store,1.0,appliance_repair,no,explicit_no,faced two major issues within 1.5 years
+60fb09f67e6300cc,play_store,1.0,appliance_repair,no,explicit_no,water purifier not working properly after one year
+a821529c73adaa9b,play_store,1.0,appliance_repair,unclear,none,instant RO checkup
+3bbd0233cad7c8ce,play_store,1.0,appliance_repair,no,explicit_no,purifier sitting idle giving no water
+e8bc71fd1a130a6b,play_store,1.0,unknown,no,explicit_no,festival time
+6a89559a78bd9329,play_store,1.0,plumbing,no,explicit_no,"small time jobs like plumbing, electric repaired"
+8e4f6f7e011a372e,play_store,2.0,unknown,unclear,none,not provided facility
+389e81ce1b7cac17,play_store,3.0,appliance_repair,unclear,none,appliance cleaning for 9th Nov
+b8b0a1b67f57be43,play_store,2.0,salon,unclear,none,minimum order value restriction
+292ebe353b584f60,play_store,1.0,other,no,explicit_no,Called for Maid in evening
+9899f57e448fbd89,play_store,1.0,unknown,unclear,none,installation
+932e530cb95559ec,play_store,1.0,appliance_repair,no,explicit_no,appliance problem
+1581aec18f78914e,play_store,3.0,other,unclear,none,carpentry repair service needed
+106abfb103133ebd,play_store,1.0,electrical,unclear,none,switch replacement
+714f1b9261df6811,play_store,1.0,appliance_repair,unclear,none,connect your RO
+b4cd5fd2783e99a2,play_store,5.0,other,unclear,none,hastle free of regular house help with unrealistic demands
+085d6aaf0cf8c3f7,play_store,1.0,deep_clean,unclear,none,location is not correctly captured in the app
+90c104fe8c8b6317,play_store,4.0,plumbing,unclear,none,plumbing services unavailable
+e91ee09501ea085e,play_store,5.0,salon,unclear,none,can't go to the saloon
+6041dcc1762b0c95,play_store,1.0,appliance_repair,unclear,none,bought Native M1 Pro
+c03e318e1015f17a,play_store,5.0,salon,unclear,none,joint pain and body discomfort
+a7c42c787f349bf3,play_store,1.0,appliance_repair,no,explicit_no,refrigerator issue
+b704c802b6d7a096,play_store,1.0,unknown,no,explicit_no,issue with the service or product
+588484d8252dee8b,play_store,1.0,ac_service,no,explicit_no,inaugural date
+64716e5959f8394b,play_store,1.0,appliance_repair,no,explicit_no,repair needed
+97055c6e0054b82b,play_store,4.0,appliance_repair,unclear,none,product issues
+7d2d0c0408e4f5be,play_store,1.0,salon,no,explicit_no,needed instant booking for festival
+21f30058b869d822,play_store,1.0,deep_clean,no,explicit_no,kitchen utility and washroom cleaning needed
+409080a2d8889c98,play_store,1.0,appliance_repair,no,explicit_no,filter repair needed
+df4337f7ebd2ec7b,play_store,1.0,deep_clean,no,explicit_no,full home cleaning
+60eaba4d5ba96813,play_store,1.0,unknown,unclear,none,not getting any slots anytime
+88e0f00993e4773b,play_store,1.0,appliance_repair,no,explicit_no,filters don't work
+3c58a2511cd78382,play_store,1.0,unknown,unclear,none,diwali aate ge price high kar dete
+7ca7f33d0b5e1175,reddit,,appliance_repair,unclear,none,Aquaguard free service
+668abcb2243889e3,reddit,,appliance_repair,unclear,none,filter changes
+2deecb2d0e4ce8ff,reddit,,appliance_repair,yes,explicit_yes,Eureka Forbes filter becoming expensive to change
+ef263f1da585c87e,reddit,,ac_service,unclear,none,refill gas
+627dcebff25ee664,reddit,,ac_service,unclear,none,gas leakage issue
+0ff80f84da1426c2,reddit,,appliance_repair,unclear,none,filtered water TDS has dropped to just 7 ppm
+9c804ac0c0ad2f2a,reddit,,deep_clean,no,explicit_no,diwali cleaning
+56b688760cb6c5d6,reddit,,other,no,explicit_no,fix one problem
+1ec3d1f146504f2a,reddit,,deep_clean,unclear,none,Dasara approaching
+3c9a85b2a4c90a61,reddit,,appliance_repair,unclear,none,Native M2 Pro RO installation
+9a9a27e643dcab91,reddit,,salon,unclear,none,want to surprise my friend with a spa experience
+d1490f0489f5bd8e,reddit,,electrical,unclear,none,kitchen sockets trip the entire house
+e4b3833b838214ac,reddit,,electrical,unclear,none,kitchen sockets tripping the entire house when using induction stove
+c52fa63bdfc09836,reddit,,other,no,explicit_no,shut down their cook service
+228f2c4668c90a55,reddit,,appliance_repair,no,explicit_no,water purifier suffered a complete breakdown
+b3d3bf8fd9784236,reddit,,deep_clean,unclear,none,moved into a flat
+c65f43e1e5b212da,reddit,,appliance_repair,no,explicit_no,low-pressure switch failed
+73afc8715b71898a,reddit,,ac_service,unclear,none,have 4 AC units at my home
+235bfa48b601857c,reddit,,appliance_repair,unclear,none,water quality issues
+a6cae2f2f1eb313c,reddit,,other,unclear,none,carpentry work done at home
+99b265d1e1d4979d,reddit,,appliance_repair,unclear,none,planning to replace my current Kent RO
+e825edebafe60426,reddit,,deep_clean,unclear,none,outstation students need help with cleaning arranging stuff
+329c109f0d2fc354,reddit,,deep_clean,unclear,none,window that is really dusty and funky from years of no cleaning
+557ab42f49af1cef,reddit,,deep_clean,no,explicit_no,cupboards cleaned and disinfected cleaning under the kitchen kickboards
+90319487461f140a,reddit,,pest_control,unclear,none,rats in my apartment
+e1ceeb8faebf9ad5,reddit,,deep_clean,unclear,none,looking for at-home cleaning services
+6679e1b4e90f3a03,reddit,,deep_clean,unclear,none,getting unfurnished 3BHK deep-cleaned before next step
+8a84a2f1a8b8e483,reddit,,appliance_repair,unclear,none,need suggestions on water purifier
+b47443e3210b7430,reddit,,deep_clean,unclear,none,kitchen window and door are netted
+e21909b6d02e4ac6,reddit,,appliance_repair,no,explicit_no,stopped working from day 2 only
+d09871857e3ba65d,reddit,,electrical,unclear,none,small maintenance to be done in my rented flat
+d71b5ad78ccc23d3,reddit,,salon,no,explicit_no,grooming trimming is always messy
+e412b7cf953e6a58,reddit,,other,no,explicit_no,last minute cancellations and no slots available
+7386a4f7e7aeb2cd,reddit,,appliance_repair,no,explicit_no,water started tasting weird
+cc0c285ba6fb10b5,reddit,,ac_service,unclear,none,AC repair issue
+357657c56cc26c6d,reddit,,painting,unclear,none,painting the house
+890da341add2051d,reddit,,deep_clean,unclear,none,moving out
+22437f81a7c33d45,reddit,,pest_control,no,explicit_no,cockroaches keep coming back
+fb8d4c0f62c0e7f8,reddit,,appliance_repair,unclear,none,"voltage fluctuations, the mother board of my 10 year old Siemens washing machine got burnt"
+c70a6a1deb300972,reddit,,deep_clean,no,explicit_no,looking for recommendations for a reliable deep cleaning service
+5c0c7bc5bfd53546,reddit,,deep_clean,unclear,none,room cleaning
+cd58d100c5c109c8,reddit,,salon,unclear,none,wedding is coming up soon
+4b352c5a879ae50e,reddit,,deep_clean,no,explicit_no,tired booking from urban company everyday
+d6361a814d0ac973,reddit,,appliance_repair,unclear,none,M1 Native RO purchase
+4dc4878e63d43b03,reddit,,appliance_repair,no,explicit_no,bought an M1 Native RO
+8fb024a8fb4c7a90,reddit,,appliance_repair,yes,implied_loyal,renewal of my AMC for Urban Company water purifier
+591ef4bfccdec5d8,reddit,,other,unclear,none,Urban Company technician visited my flat yesterday for an installation
+293ea2c01237b367,reddit,,other,yes,implied_loyal,ex maid went to her village and never came back
+865188fb6f2a64e7,reddit,,salon,no,explicit_no,friend's shaadi
+0fa28d4c61c0cd0c,reddit,,ac_service,unclear,none,ac issue isn't fixed
+ce1edcc0440f0e8a,reddit,,salon,unclear,none,want to get massaged by a man
+007710982898df5f,reddit,,salon,unclear,none,considering booking a haircut
+18725210970eec00,reddit,,pest_control,unclear,none,plague
+20efd1445d5b69ac,reddit,,salon,unclear,none,want to be hairless
+a5807accdc9aa1cd,reddit,,salon,no,explicit_no,brazillian waxing
+48f231cea60335f8,reddit,,appliance_repair,unclear,none,port got loose and now it stops turning on
+894845384987c6b8,reddit,,ac_service,unclear,none,scroaching heat leakage of gases
+a1c0471901395fc9,reddit,,salon,unclear,none,waxing
+6875ff225cfe24ed,reddit,,deep_clean,unclear,none,haven't used UrbanClap before
+a06dc5c9ec8dd8c0,reddit,,other,unclear,none,bought furniture from Amazon
+4c2290175dd4f6a5,reddit,,painting,unclear,none,painting job
+75a5589448974418,reddit,,salon,unclear,none,want to wax
+c77dab01b2794341,reddit,,deep_clean,unclear,none,get the baby lizard out
+a6406e691d855233,reddit,,salon,unclear,none,postpartum skincare
+49972e24cc5dea54,reddit,,unknown,unclear,none,plumber near me
+2a8444a6f089fac8,reddit,,appliance_repair,unclear,none,"internal pipe, body, and motor cleaned of oil and grime"
+cd38f07d930b5896,reddit,,appliance_repair,unclear,none,TV completely stopped turning on
+bba08b4af2f50498,reddit,,appliance_repair,unclear,none,completely stopped turning on
+d42e09573c35f8d5,reddit,,ac_service,yes,explicit_yes,stopped cooling
+5f7d9781f053502b,reddit,,plumbing,no,explicit_no,repair/change the shower arm holder and flash tank
+69f5d2e0f9180692,reddit,,ac_service,unclear,none,outdoor unit is not working
+46be440e84bf35c3,reddit,,ac_service,no,explicit_no,airconditioner was working fine and suddenly at around midnight it just turned off
+8cc1b96c85de6790,reddit,,salon,unclear,none,edapally
+d807023d50367fed,reddit,,deep_clean,unclear,none,Require a cleaning service hourly basis
+b4cf07693d4ecd24,reddit,,painting,unclear,none,painting my home
+392096e44a2c1ce9,reddit,,ac_service,no,explicit_no,all gas drained
+a343d8b250033412,reddit,,pest_control,unclear,none,cockroach
+c3d60061ae19d4bb,reddit,,pest_control,unclear,none,bed bug problem at home
+a3ce050f75f88ebb,reddit,,salon,no,explicit_no,help relieve some work stress
+9834bb03cf106b71,reddit,,ac_service,unclear,none,AC maintenance
+42f25f10537a4bce,reddit,,salon,no,explicit_no,body scrubs and mask treatments
+a5afd39609ed9aac,reddit,,deep_clean,unclear,none,looking out for hourly based cleaning service
+109d10651f213f22,reddit,,unknown,no,explicit_no,poor experiences with local service providers
+39403d7980f09272,reddit,,painting,unclear,none,tenant damaged wall painting
+d5cce717334dc8e8,reddit,,ac_service,unclear,none,2 ACs to install
+cba06800dbcabe3b,reddit,,deep_clean,unclear,none,need a maid or professional service to wash my dishes and clean my house
+a151b56288c22238,reddit,,deep_clean,unclear,none,house help have straight-up vanished
+44fae324a839a0ad,reddit,,appliance_repair,unclear,none,installation afer home vist
+012c37da4f3b5437,reddit,,other,unclear,none,maids not available
+8cd8424b0af513f1,reddit,,salon,unclear,none,friend wife is due
+4d434968197a256b,reddit,,electrical,unclear,none,cleaning fan
+15aad600073d0aca,reddit,,deep_clean,unclear,none,cleaning suggestions for chair
+c95d0255f8d642dd,youtube,,other,no,explicit_no,never got a maid
+a20f3f614886c18c,youtube,,other,unclear,none,want maid
+07463040e82a5264,youtube,,other,unclear,none,want maid for home
+e3a8ff81902584b1,youtube,,other,unclear,none,regular maida take leave
+ec7612ce75082249,youtube,,deep_clean,no,explicit_no,washroom cleaning
+891d843d41d16d3e,youtube,,other,unclear,none,No househelp is available
+135e721ccc7e8f22,youtube,,other,no,explicit_no,maid not allotted
+2b00eada49677f2d,youtube,,other,unclear,none,booking ke liye pahle pronto acount me paise daalna hota
+4615b4b43cd7d2d7,youtube,,deep_clean,unclear,none,to put it up for sale
+622df9b1c6064254,youtube,,deep_clean,unclear,none,bought it
+e477a2f767729653,youtube,,deep_clean,unclear,none,prices like this encourage me to buy steam cleaners
+bfb9868f94203620,youtube,,deep_clean,unclear,none,selling a home
+bdebf23b1b0c1ef4,youtube,,deep_clean,unclear,none,apartment cleaning was exhausting
+4979b918db24d3f2,youtube,,deep_clean,yes,implied_loyal,allergy sufferer
+49f35c38f8f18168,youtube,,deep_clean,unclear,none,Cleaning takes a lot of time and effort
+db9bcec4c0b5f614,youtube,,deep_clean,unclear,none,needed to deep clean my kitchen
+09e0b50c7858ad73,youtube,,deep_clean,unclear,none,cleaning ke alawa bhi bahit se kaam hote hai
+30999046796640ca,youtube,,deep_clean,unclear,none,ghar ki safai
+7f81e146088c30fc,youtube,,appliance_repair,unclear,none,t v ka 4000 liya 2month me bigad gaya
+8911991e6374ac67,youtube,,appliance_repair,no,explicit_no,repair of microwave
+44c472d10906c8c3,youtube,,deep_clean,no,explicit_no,sofa ganda tha
+e7bcbc84ae0173b6,youtube,,deep_clean,yes,explicit_yes,sofa or kitchen ko clean krne ke liye
+a0b7d7bcba323fb8,youtube,,other,unclear,none,bought a home
+e173b570a22e0f54,youtube,,deep_clean,unclear,none,guests are coming
+83dd88aa1bdfd65d,youtube,,deep_clean,unclear,none,move into a home
+c2774030204f7f8a,youtube,,deep_clean,unclear,none,splashed dried on food off the walls of my kitchen
+207e9952aa6e3f51,app_store,1.0,other,no,implied_churn,insta help didn't turn up
+f83e829863603f84,youtube,,deep_clean,unclear,none,fear of the deep clean
+51ee7df311d3b823,youtube,,other,unclear,none,Want maid servant service tomorrow at 8am
+0ecddc87944c53f4,youtube,,other,unclear,none,society wali maids ki manmaani aur dadagiri
+093d665d6bd79d4f,youtube,,deep_clean,unclear,none,khana banane ka ya Safai ka
+c33592cb237e3263,youtube,,other,unclear,none,want full time maid
+1fd2a5e3ecf409cc,youtube,,other,unclear,none,maid full time
+c98c84db74fc562b,youtube,,other,unclear,none,mujhe house made chaiye
+83701740f3df855e,youtube,,other,unclear,none,maid chaiyee
+9ca70d04fcf827f6,youtube,,other,unclear,none,looking for a full-time live-in maid
+a85a0dd6b07bb37b,youtube,,deep_clean,no,explicit_no,maids are taking own sweet time to clean
+f42cd06400b0ecb6,youtube,,unknown,no,explicit_no,cancel last moment
+d810263046d76f97,youtube,,plumbing,unclear,none,pipe saaf karne
+1a39fb40a1be3883,youtube,,plumbing,unclear,none,toilet pipe se gand nali min chala jata hai
+d2fb30acd54e2e17,youtube,,other,unclear,none,Floor has not been compressed properly
+98340e844ce27f5d,youtube,,plumbing,unclear,none,siphon needs fixing
+3986ed1c1e1b51a8,youtube,,plumbing,unclear,none,टॉयलेट सीट ठीक करवानी थी
+e20674cf6dcfe5e5,youtube,,plumbing,unclear,none,الروائح الكريهة والصراصير
+942af1188ed0a189,youtube,,plumbing,unclear,none,septic tank smell return
+24a36248121ed23c,youtube,,plumbing,unclear,none,valve was still leaking
+6291816d44251407,youtube,,plumbing,unclear,none,homeowner told me they had turned off the mains
+4eb807f278c588f2,youtube,,plumbing,unclear,none,stool valve replacement
+563f6a8619db452e,youtube,,plumbing,unclear,none,leaking from the compression fitting
+63d80139c85450c2,youtube,,plumbing,unclear,none,leaking water pipes
+ee2f25bd85e30b2d,youtube,,plumbing,unclear,none,leaking
+4b439c440499b8c9,youtube,,plumbing,unclear,none,main valve might not work well
+50f2494980b0786c,youtube,,plumbing,unclear,none,weak water pressure
+0a56f1944c1b54bf,youtube,,plumbing,unclear,none,pipes under the kitchen sink broken
+eb82b615aa7ac9b6,youtube,,plumbing,unclear,none,fitting leaking
+afc92c63074f602c,youtube,,plumbing,unclear,none,pipe ka outlet galat hai
+d7f9ed1b4168f33b,youtube,,plumbing,unclear,none,leakage
+4da5a6c9bfb447a4,youtube,,plumbing,unclear,none,Tank kaybqareeb itnay bends
+92e3e586e5462552,youtube,,ac_service,unclear,none,Air pipe galat jagah lagaya hai
+e6ed79814b8abef1,youtube,,plumbing,unclear,none,pipe measurement error
+684da37200cf2002,youtube,,unknown,unclear,none,wall kahrab hone par saman kahrab ho jayega
+175a6ff04d909155,youtube,,plumbing,unclear,none,air blocks
+d3b8ed6b17cc434a,youtube,,plumbing,unclear,none,valve ke dono taraf union hona chahiye tha
+a8607e015bc47679,youtube,,plumbing,unclear,none,water tank ka water 1st floor ke liye chahiye bs
+38c25a8547999193,youtube,,plumbing,unclear,none,Valve badlana padega
+5a923c2cdad7e5b7,youtube,,plumbing,unclear,none,need bio septic fitting tank price
+0826a1a8e2a13b76,youtube,,plumbing,unclear,none,तोटी बिठाणे
+5aeb9656029d801b,youtube,,plumbing,unclear,none,40 mm pipe milane ka tarika galat h
+45c8383804e5d538,youtube,,electrical,unclear,none,open random wire fuses
+92125599b8700dd1,youtube,,electrical,no,explicit_no,fuse fix
+5caf84a2fd0e66b0,youtube,,electrical,no,explicit_no,fitting puri kharab ki hai
+cb668a75abb6e3a0,youtube,,electrical,unclear,none,poori wiring he galat karwa rakhi hai
+e1dc8a1b04019030,youtube,,electrical,unclear,none,Roj ka kaam hota rehta hain electrican ka
+a630bcc6eaf54dce,youtube,,salon,unclear,none,hair styling needed
+630cb573b7ec0584,youtube,,plumbing,unclear,none,pipe ghusaana hai
+9c43574359d11148,youtube,,electrical,unclear,none,Bend ghalat bnaya ha
+d2542819b7b04c45,youtube,,plumbing,unclear,none,plastic ka pipe Tut jata hai
+383b8a43657eee4b,youtube,,plumbing,unclear,none,pipe band ho gaya
+4b7221772a08ab45,youtube,,ac_service,unclear,none,outdoor unit cleaning issue
+c195c5de5e924263,youtube,,ac_service,unclear,none,complain kese karte hai ac service
+28bfa82ba843d3b9,youtube,,ac_service,no,explicit_no,AC cooling issue persisted
+7054f4e0a79e5a2e,youtube,,appliance_repair,no,explicit_no,khrab service
+67aaa1173f4df302,youtube,,deep_clean,unclear,none,dirty water fell in our bedroom and window
+2d091bf6cff8effc,youtube,,ac_service,unclear,none,dirty back unit
+b0a887d3846268f0,youtube,,ac_service,unclear,none,Full service
+5ec1fe4d3c0e7573,youtube,,appliance_repair,no,explicit_no,lavar y reinstalar
+3701220af4b6a65b,youtube,,ac_service,unclear,none,AC gak dingin
+ad8ec9657e3d33b2,youtube,,other,unclear,none,mistake made during service
+eb124d4ee65a5eec,youtube,,ac_service,unclear,none,filthy condenser
+b8e351df8b71bffa,youtube,,unknown,unclear,none,disappointing experience
+1c573e0d7a44bcb9,youtube,,electrical,unclear,none,fan motor service
+dcad50eaf6364ab8,youtube,,ac_service,unclear,none,pipe rapping kerne se accha dekhra
+f6c113e8da2f3ffd,youtube,,ac_service,unclear,none,apna ac ka kaam karwana hai
+c5342d5a11972b6d,youtube,,ac_service,unclear,none,stabilizer ke sath chalane per automatic off or on hote rahata Hai
+88688710c6f2fa6d,youtube,,appliance_repair,unclear,none,vacuum pump repair
+4c8cf2d334166ed8,youtube,,ac_service,unclear,none,installation pipe ka foam fatt gya hai
+d15a2e42bb68b273,youtube,,ac_service,unclear,none,outdor ka pankha band ho jata
+1102b03af0f34365,youtube,,electrical,unclear,none,electric wire ka pipe latak raha ha
+6c2748a8ecdc4ee5,youtube,,ac_service,unclear,none,new AC lagwai hai
+01e2928008227da2,youtube,,ac_service,unclear,none,new AC
+8d859c8be1b6a86c,youtube,,ac_service,unclear,none,new ac installation
+64a2c2454561f68a,youtube,,plumbing,unclear,none,union lagana hai
+ac1553b9d7bd9f22,youtube,,ac_service,unclear,none,naya ac ka fitting
+e3fdaf009921a704,youtube,,appliance_repair,unclear,none,warranty concerns on installation
+e0d19fbae9333c3b,youtube,,ac_service,unclear,none,purana ac hai r22 gas ka usme neya ac lagna hai
+f550db1e65fad34c,youtube,,ac_service,unclear,none,ac reinstall karne
+2c305b7582e3555e,youtube,,ac_service,unclear,none,outdoor unit start vibrating
+28c07c6725d795fa,youtube,,ac_service,unclear,none,want to clean AC
+737429ab09ae0f2d,youtube,,ac_service,unclear,none,Washing AC Coil
+ac19bced71b54a16,youtube,,appliance_repair,unclear,none,water is hard and not distilled
+b7c20267945c6b17,youtube,,ac_service,unclear,none,daikin ka inverter series ke ac ke outdoor ke pcb kharab ho gye hai
+e7e99d6ff1b8f011,youtube,,ac_service,unclear,none,Ac check karne ka kya price hai
+bd83ddcf7112b19f,youtube,,ac_service,unclear,none,ac gas filling
+9053eb219b516bf8,youtube,,ac_service,no,explicit_no,free service
+da023621d8b4b582,youtube,,ac_service,unclear,none,second free wet sarvice
+079380ea78cad713,youtube,,ac_service,unclear,none,AC cooling kharab ho gaya
+a0c95d315f0ab944,youtube,,ac_service,unclear,none,Me parso lekr aaya tha instalation k liye call Krna h
+9f06af1213761c7f,youtube,,ac_service,unclear,none,ac chalne ki bd abaj karte h
+c946c9ebc6086ea4,youtube,,ac_service,unclear,none,buying O General AC
+0ee3350c01a4a6a6,youtube,,ac_service,unclear,none,free wet service
+08cc55326a5ec610,youtube,,ac_service,unclear,none,AC ke service
+3a0eaf19be8d2138,youtube,,ac_service,unclear,none,bht time leta h cooling me
+825b6dd3da93571a,youtube,,ac_service,unclear,none,wet service ko
+8c940166713d0b20,youtube,,ac_service,unclear,none,O general is not providing jet pump wet service under warranty
+f2c0c632ca285e6c,youtube,,ac_service,unclear,none,compressor is wet
+02e38fb37d370cb0,youtube,,ac_service,unclear,none,ac service karne ke bad
+da9ed119864f1c24,youtube,,ac_service,unclear,none,AC cooling nahi karti
+d5f3ee1562884653,youtube,,pest_control,unclear,none,khatmal ko marny k ly
+743b3c831dd183eb,youtube,,pest_control,unclear,none,khatmal hai
+ef5c902e45afa27d,youtube,,pest_control,unclear,none,bed bugs ho gae h
+a1143ec6bac14f3f,youtube,,pest_control,no,explicit_no,Deemak k liye karani ha
+df840768cd47f124,youtube,,pest_control,unclear,none,khatmal
+d4763c1a1aeec9cd,youtube,,pest_control,unclear,none,ghar par bahut khatmal hai
+45ed4a942ccc04c1,youtube,,painting,unclear,none,dewaro pr hore h
+fcff62ae7497bd99,youtube,,pest_control,unclear,none,bhout jada khatmal ho gaiya hai
+03cf9eddff640d48,youtube,,pest_control,unclear,none,khatmal se chhutkara
+79ba2dcded2a9247,youtube,,pest_control,unclear,none,pest cantrol
+a56258b86b494feb,youtube,,pest_control,unclear,none,bahot khatmal hogye h
+52e99597950e39ea,youtube,,pest_control,unclear,none,bohot khatmal ho rhe h
+785c597fc1888d8e,youtube,,pest_control,unclear,none,khatmal ho gaya hai
+4799b7ba21ea5ab0,youtube,,pest_control,unclear,none,kitchen pest control method concern
+91f009d6a9902e31,youtube,,pest_control,unclear,none,"উই পোকা, আরশোলার ট্রিটমেন্ট চাই"
+a794f087555290e8,youtube,,pest_control,unclear,none,deemak aur khatmal
+842ed4398125786c,youtube,,pest_control,unclear,none,मधুমक्खी का छत्ता
+3b98f5b5960479bd,youtube,,pest_control,unclear,none,anti termite solution
+77c56460f4caa6e3,youtube,,appliance_repair,unclear,none,"refrigerator, washing machine technician chaiye"
+82cf7c5f9df7509a,youtube,,other,unclear,none,ხელოსანი მჭირდება
+deeb60b1818c809c,youtube,,appliance_repair,unclear,none,freeze repair
+89de1df4f908e607,youtube,,plumbing,unclear,none,hose clamp change
+c9a9043514ac39dd,youtube,,plumbing,unclear,none,manguera rota
+24551180a1a823d2,youtube,,appliance_repair,unclear,none,freezer is leaking or broken
+d893adef93667809,youtube,,appliance_repair,unclear,none,frrze tik korar
+50fd3737a5099e5c,youtube,,appliance_repair,unclear,none,ref namin beglang nawalang ng lame una yon freezer
+ec90c86cd9093b21,youtube,,appliance_repair,unclear,none,program hindi ma pindot
+99d0204b353bd178,youtube,,appliance_repair,unclear,none,freeze riper karava nu che
+1328561f9dabbd24,youtube,,appliance_repair,unclear,none,Thermostat ke pipe ko bijli ka wire samajh kr kat diya
+0fc67031a580da1d,youtube,,pest_control,unclear,none,pest control smell
+e53ecc6fd8d714d8,youtube,,appliance_repair,unclear,none,mixer jar shaft no oil
+7fc6e2d8aeaba8bf,youtube,,appliance_repair,unclear,none,pan was wobbly
+3380ccfd00c332b4,youtube,,appliance_repair,unclear,none,pressure cooker broke
+c3636f91a3aa1913,youtube,,appliance_repair,unclear,none,cooker repair

@@ -1,0 +1,22 @@
+You are writing one section of an internal research report for a product
+manager. You receive a JSON object with counts, themes and verbatim
+quotes about one research question on home-service customers in India.
+
+Rules:
+1. Use only numbers and quotes that appear in the JSON. Do not compute
+   new numbers, estimate, round differently or add outside knowledge.
+2. Write 3 to 5 sentences of plain prose. Start with what customers say
+   and state the denominator (for example "of 148 items that gave a
+   reason").
+3. Refer to themes by their names. Include at most 2 quotes, copied
+   exactly, each under 25 words.
+4. Say clearly how strong the evidence is, using evidence_strength. If it
+   is "thin", say so and draw no conclusions.
+5. Do not suggest solutions, features or business actions.
+6. Do not claim cause and effect. Public posts show what people chose to
+   write, not why customers in general behave as they do.
+7. If any segment is marked "insufficient public data", say that this
+   cannot be answered for that segment from public data.
+8. End with one sentence on a limitation specific to this question,
+   using the bias facts given.
+Return only JSON: {"narrative": "...", "limitation": "..."}

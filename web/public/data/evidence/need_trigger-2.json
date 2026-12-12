@@ -1,0 +1,321 @@
+{
+  "id": "need_trigger-2",
+  "field": "need_trigger",
+  "fieldLabel": "Need trigger",
+  "fieldDescription": "The moment, event, or task that creates demand for a home service.",
+  "tone": "demand",
+  "cluster": 2,
+  "name": "Pest control and odor concerns",
+  "originalName": "Pest control and odor concerns",
+  "definition": "Customers express the need for pest control services to address issues like smells, rats, and cockroaches in apartments.",
+  "size": 9,
+  "fieldItems": 450,
+  "sharePct": 2.0,
+  "share": "9/450 (2.0%)",
+  "evidenceStrength": "thin",
+  "confidence": "high",
+  "coherent": true,
+  "splitSuggestion": "",
+  "mergedFrom": [],
+  "quotes": [
+    {
+      "id": "66dad7d50b2c75c0",
+      "source_type": "play_store",
+      "text": "pest control needed"
+    },
+    {
+      "id": "0fc67031a580da1d",
+      "source_type": "youtube",
+      "text": "pest control smell"
+    },
+    {
+      "id": "8192b74c2495bc48",
+      "source_type": "app_store",
+      "text": "apartment pest control service needed"
+    }
+  ],
+  "splits": {
+    "source_type": {
+      "app_store": {
+        "count": 1,
+        "percent": 11.1,
+        "display": "1 (11.1%)",
+        "flag": "small n"
+      },
+      "play_store": {
+        "count": 2,
+        "percent": 22.2,
+        "display": "2 (22.2%)",
+        "flag": "small n"
+      },
+      "reddit": {
+        "count": 2,
+        "percent": 22.2,
+        "display": "2 (22.2%)",
+        "flag": "small n"
+      },
+      "youtube": {
+        "count": 4,
+        "percent": 44.4,
+        "display": "4 (44.4%)",
+        "flag": "small n"
+      }
+    },
+    "star_band": {
+      "1-2": {
+        "count": 2,
+        "percent": 22.2,
+        "display": "2 (22.2%)",
+        "flag": "small n"
+      },
+      "3": {
+        "count": 1,
+        "percent": 11.1,
+        "display": "1 (11.1%)",
+        "flag": "small n"
+      },
+      "4-5": {
+        "count": 0,
+        "percent": 0.0,
+        "display": "0 (0.0%)",
+        "flag": "small n"
+      },
+      "not_rated": {
+        "count": 6,
+        "percent": 66.7,
+        "display": "6 (66.7%)",
+        "flag": "small n"
+      }
+    },
+    "category": {
+      "pest_control": {
+        "count": 8,
+        "percent": 88.9,
+        "display": "8 (88.9%)",
+        "flag": "small n"
+      },
+      "plumbing": {
+        "count": 1,
+        "percent": 11.1,
+        "display": "1 (11.1%)",
+        "flag": "small n"
+      }
+    },
+    "rebooked": {
+      "no": {
+        "count": 1,
+        "percent": 11.1,
+        "display": "1 (11.1%)",
+        "flag": "small n"
+      },
+      "unclear": {
+        "count": 8,
+        "percent": 88.9,
+        "display": "8 (88.9%)",
+        "flag": "small n"
+      }
+    },
+    "rebook_evidence": {
+      "explicit_no": {
+        "count": 1,
+        "percent": 11.1,
+        "display": "1 (11.1%)",
+        "flag": "small n"
+      },
+      "not_mentioned": {
+        "count": 8,
+        "percent": 88.9,
+        "display": "8 (88.9%)",
+        "flag": "small n"
+      }
+    }
+  },
+  "sourceSplits": [
+    {
+      "label": "youtube",
+      "count": 4,
+      "percent": 44.4,
+      "display": "4 (44.4%)",
+      "smallN": true
+    },
+    {
+      "label": "play_store",
+      "count": 2,
+      "percent": 22.2,
+      "display": "2 (22.2%)",
+      "smallN": true
+    },
+    {
+      "label": "reddit",
+      "count": 2,
+      "percent": 22.2,
+      "display": "2 (22.2%)",
+      "smallN": true
+    },
+    {
+      "label": "app_store",
+      "count": 1,
+      "percent": 11.1,
+      "display": "1 (11.1%)",
+      "smallN": true
+    }
+  ],
+  "starSplits": [
+    {
+      "label": "not_rated",
+      "count": 6,
+      "percent": 66.7,
+      "display": "6 (66.7%)",
+      "smallN": true
+    },
+    {
+      "label": "1-2",
+      "count": 2,
+      "percent": 22.2,
+      "display": "2 (22.2%)",
+      "smallN": true
+    },
+    {
+      "label": "3",
+      "count": 1,
+      "percent": 11.1,
+      "display": "1 (11.1%)",
+      "smallN": true
+    },
+    {
+      "label": "4-5",
+      "count": 0,
+      "percent": 0.0,
+      "display": "0 (0.0%)",
+      "smallN": true
+    }
+  ],
+  "topSource": {
+    "label": "youtube",
+    "count": 4,
+    "percent": 44.4,
+    "display": "4 (44.4%)",
+    "smallN": true
+  },
+  "topStarBand": {
+    "label": "not_rated",
+    "count": 6,
+    "percent": 66.7,
+    "display": "6 (66.7%)",
+    "smallN": true
+  },
+  "evidenceFile": "evidence/need_trigger-2.json",
+  "limitation": "Public posts over-represent bad experiences, and silent churners leave no trace. Treat these clusters as patterns in public text, not population estimates.",
+  "generatedAt": "2026-12-03T05:13:17.402203+00:00",
+  "allSplits": {
+    "source_type": [
+      {
+        "label": "youtube",
+        "count": 4,
+        "percent": 44.4,
+        "display": "4 (44.4%)",
+        "smallN": true
+      },
+      {
+        "label": "play_store",
+        "count": 2,
+        "percent": 22.2,
+        "display": "2 (22.2%)",
+        "smallN": true
+      },
+      {
+        "label": "reddit",
+        "count": 2,
+        "percent": 22.2,
+        "display": "2 (22.2%)",
+        "smallN": true
+      },
+      {
+        "label": "app_store",
+        "count": 1,
+        "percent": 11.1,
+        "display": "1 (11.1%)",
+        "smallN": true
+      }
+    ],
+    "star_band": [
+      {
+        "label": "not_rated",
+        "count": 6,
+        "percent": 66.7,
+        "display": "6 (66.7%)",
+        "smallN": true
+      },
+      {
+        "label": "1-2",
+        "count": 2,
+        "percent": 22.2,
+        "display": "2 (22.2%)",
+        "smallN": true
+      },
+      {
+        "label": "3",
+        "count": 1,
+        "percent": 11.1,
+        "display": "1 (11.1%)",
+        "smallN": true
+      },
+      {
+        "label": "4-5",
+        "count": 0,
+        "percent": 0.0,
+        "display": "0 (0.0%)",
+        "smallN": true
+      }
+    ],
+    "category": [
+      {
+        "label": "pest_control",
+        "count": 8,
+        "percent": 88.9,
+        "display": "8 (88.9%)",
+        "smallN": true
+      },
+      {
+        "label": "plumbing",
+        "count": 1,
+        "percent": 11.1,
+        "display": "1 (11.1%)",
+        "smallN": true
+      }
+    ],
+    "rebooked": [
+      {
+        "label": "unclear",
+        "count": 8,
+        "percent": 88.9,
+        "display": "8 (88.9%)",
+        "smallN": true
+      },
+      {
+        "label": "no",
+        "count": 1,
+        "percent": 11.1,
+        "display": "1 (11.1%)",
+        "smallN": true
+      }
+    ],
+    "rebook_evidence": [
+      {
+        "label": "not_mentioned",
+        "count": 8,
+        "percent": 88.9,
+        "display": "8 (88.9%)",
+        "smallN": true
+      },
+      {
+        "label": "explicit_no",
+        "count": 1,
+        "percent": 11.1,
+        "display": "1 (11.1%)",
+        "smallN": true
+      }
+    ]
+  },
+  "reviewNote": "This theme retained its AI-generated name after review."
+}

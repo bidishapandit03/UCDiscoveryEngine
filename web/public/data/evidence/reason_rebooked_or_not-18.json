@@ -1,0 +1,275 @@
+{
+  "id": "reason_rebooked_or_not-18",
+  "field": "reason_rebooked_or_not",
+  "fieldLabel": "Rebooking reason",
+  "fieldDescription": "The service experience that explains repeat booking or churn.",
+  "tone": "churn",
+  "cluster": 18,
+  "name": "App options and technician availability",
+  "originalName": "App options and technician availability",
+  "definition": "Customers note missing app options and unavailable technicians for specific services.",
+  "size": 3,
+  "fieldItems": 311,
+  "sharePct": 1.0,
+  "share": "3/311 (1.0%)",
+  "evidenceStrength": "thin",
+  "confidence": "medium",
+  "coherent": true,
+  "splitSuggestion": "",
+  "mergedFrom": [],
+  "quotes": [
+    {
+      "id": "c4aafa114a77ed6f",
+      "source_type": "reddit",
+      "text": "scrubbed that too with machine for barely 10 mins and then adviced us to clean our bathroom regularly with acid"
+    },
+    {
+      "id": "d7ef1f53b6ad0439",
+      "source_type": "app_store",
+      "text": "removed Single Bathroom cleaning option from the app"
+    },
+    {
+      "id": "c6d397fc79f9396e",
+      "source_type": "play_store",
+      "text": "no Native water purifier Technician"
+    }
+  ],
+  "splits": {
+    "source_type": {
+      "app_store": {
+        "count": 1,
+        "percent": 33.3,
+        "display": "1 (33.3%)",
+        "flag": "small n"
+      },
+      "play_store": {
+        "count": 1,
+        "percent": 33.3,
+        "display": "1 (33.3%)",
+        "flag": "small n"
+      },
+      "reddit": {
+        "count": 1,
+        "percent": 33.3,
+        "display": "1 (33.3%)",
+        "flag": "small n"
+      }
+    },
+    "star_band": {
+      "1-2": {
+        "count": 2,
+        "percent": 66.7,
+        "display": "2 (66.7%)",
+        "flag": "small n"
+      },
+      "3": {
+        "count": 0,
+        "percent": 0.0,
+        "display": "0 (0.0%)",
+        "flag": "small n"
+      },
+      "4-5": {
+        "count": 0,
+        "percent": 0.0,
+        "display": "0 (0.0%)",
+        "flag": "small n"
+      },
+      "not_rated": {
+        "count": 1,
+        "percent": 33.3,
+        "display": "1 (33.3%)",
+        "flag": "small n"
+      }
+    },
+    "category": {
+      "appliance_repair": {
+        "count": 1,
+        "percent": 33.3,
+        "display": "1 (33.3%)",
+        "flag": "small n"
+      },
+      "deep_clean": {
+        "count": 2,
+        "percent": 66.7,
+        "display": "2 (66.7%)",
+        "flag": "small n"
+      }
+    },
+    "rebooked": {
+      "no": {
+        "count": 3,
+        "percent": 100.0,
+        "display": "3 (100.0%)",
+        "flag": "small n"
+      }
+    },
+    "rebook_evidence": {
+      "explicit_no": {
+        "count": 3,
+        "percent": 100.0,
+        "display": "3 (100.0%)",
+        "flag": "small n"
+      }
+    }
+  },
+  "sourceSplits": [
+    {
+      "label": "app_store",
+      "count": 1,
+      "percent": 33.3,
+      "display": "1 (33.3%)",
+      "smallN": true
+    },
+    {
+      "label": "play_store",
+      "count": 1,
+      "percent": 33.3,
+      "display": "1 (33.3%)",
+      "smallN": true
+    },
+    {
+      "label": "reddit",
+      "count": 1,
+      "percent": 33.3,
+      "display": "1 (33.3%)",
+      "smallN": true
+    }
+  ],
+  "starSplits": [
+    {
+      "label": "1-2",
+      "count": 2,
+      "percent": 66.7,
+      "display": "2 (66.7%)",
+      "smallN": true
+    },
+    {
+      "label": "not_rated",
+      "count": 1,
+      "percent": 33.3,
+      "display": "1 (33.3%)",
+      "smallN": true
+    },
+    {
+      "label": "3",
+      "count": 0,
+      "percent": 0.0,
+      "display": "0 (0.0%)",
+      "smallN": true
+    },
+    {
+      "label": "4-5",
+      "count": 0,
+      "percent": 0.0,
+      "display": "0 (0.0%)",
+      "smallN": true
+    }
+  ],
+  "topSource": {
+    "label": "app_store",
+    "count": 1,
+    "percent": 33.3,
+    "display": "1 (33.3%)",
+    "smallN": true
+  },
+  "topStarBand": {
+    "label": "1-2",
+    "count": 2,
+    "percent": 66.7,
+    "display": "2 (66.7%)",
+    "smallN": true
+  },
+  "evidenceFile": "evidence/reason_rebooked_or_not-18.json",
+  "limitation": "Public posts over-represent bad experiences, and silent churners leave no trace. Treat these clusters as patterns in public text, not population estimates.",
+  "generatedAt": "2026-12-03T05:13:17.402203+00:00",
+  "allSplits": {
+    "source_type": [
+      {
+        "label": "app_store",
+        "count": 1,
+        "percent": 33.3,
+        "display": "1 (33.3%)",
+        "smallN": true
+      },
+      {
+        "label": "play_store",
+        "count": 1,
+        "percent": 33.3,
+        "display": "1 (33.3%)",
+        "smallN": true
+      },
+      {
+        "label": "reddit",
+        "count": 1,
+        "percent": 33.3,
+        "display": "1 (33.3%)",
+        "smallN": true
+      }
+    ],
+    "star_band": [
+      {
+        "label": "1-2",
+        "count": 2,
+        "percent": 66.7,
+        "display": "2 (66.7%)",
+        "smallN": true
+      },
+      {
+        "label": "not_rated",
+        "count": 1,
+        "percent": 33.3,
+        "display": "1 (33.3%)",
+        "smallN": true
+      },
+      {
+        "label": "3",
+        "count": 0,
+        "percent": 0.0,
+        "display": "0 (0.0%)",
+        "smallN": true
+      },
+      {
+        "label": "4-5",
+        "count": 0,
+        "percent": 0.0,
+        "display": "0 (0.0%)",
+        "smallN": true
+      }
+    ],
+    "category": [
+      {
+        "label": "deep_clean",
+        "count": 2,
+        "percent": 66.7,
+        "display": "2 (66.7%)",
+        "smallN": true
+      },
+      {
+        "label": "appliance_repair",
+        "count": 1,
+        "percent": 33.3,
+        "display": "1 (33.3%)",
+        "smallN": true
+      }
+    ],
+    "rebooked": [
+      {
+        "label": "no",
+        "count": 3,
+        "percent": 100.0,
+        "display": "3 (100.0%)",
+        "smallN": true
+      }
+    ],
+    "rebook_evidence": [
+      {
+        "label": "explicit_no",
+        "count": 3,
+        "percent": 100.0,
+        "display": "3 (100.0%)",
+        "smallN": true
+      }
+    ]
+  },
+  "reviewNote": "This theme retained its AI-generated name after review."
+}

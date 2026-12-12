@@ -1,0 +1,6319 @@
+{
+  "Q1": {
+    "question_id": "Q1",
+    "fields": [
+      "post_service_expectation"
+    ],
+    "n_present": 140,
+    "n_total": 1392,
+    "evidence_strength": "strong",
+    "n_present_by_field": {
+      "post_service_expectation": 140
+    },
+    "filters": {
+      "is_about_service_booking": true,
+      "instahelp_exclusion_method": "text",
+      "excluded_instahelp_count": 28,
+      "excluded_not_booking_count": 1813,
+      "n_before_filters": 3233,
+      "n_after_filters": 1392
+    },
+    "bias_facts": {
+      "n": 140,
+      "rated_n": 101,
+      "one_two_star_count": 71,
+      "one_two_star_share_of_rated_pct": 70.3,
+      "one_two_star_share_of_all_pct": 50.7,
+      "star_band_counts": {
+        "1-2": 71,
+        "3": 12,
+        "4-5": 18,
+        "not_rated": 39
+      },
+      "source_type_counts": {
+        "app_store": 45,
+        "play_store": 56,
+        "reddit": 11,
+        "youtube": 28
+      }
+    },
+    "limitation": "Public posts over-represent bad experiences, and silent churners leave no trace. Treat these clusters as patterns in public text, not population estimates.",
+    "top_values": {
+      "post_service_expectation": [
+        {
+          "value": "warranty honoured",
+          "count": 19,
+          "share_of_present_pct": 13.6,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "1488610ac9831b86",
+              "source_type": "app_store",
+              "text": "I would seriously reconsider using Urban Company again."
+            },
+            {
+              "id": "cb904c7437038d32",
+              "source_type": "app_store",
+              "text": "Deleting this app."
+            },
+            {
+              "id": "0d2342e065533829",
+              "source_type": "app_store",
+              "text": "Would not recommend"
+            }
+          ]
+        },
+        {
+          "value": "pro should clean up after",
+          "count": 2,
+          "share_of_present_pct": 1.4,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "a50be3d6472c31b3",
+              "source_type": "play_store",
+              "text": "professional was deliberately working slow"
+            },
+            {
+              "id": "5ec1a36bc0c1d18e",
+              "source_type": "youtube",
+              "text": "He’s literally stepping in the same place where he’s just cleaned"
+            }
+          ]
+        },
+        {
+          "value": "100% chhutkara",
+          "count": 1,
+          "share_of_present_pct": 0.7,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "03cf9eddff640d48",
+              "source_type": "youtube",
+              "text": "Kya pest control karvane se khatmal se 100% chhutkara Pa sakte hain"
+            }
+          ]
+        },
+        {
+          "value": "1 hr standard service",
+          "count": 1,
+          "share_of_present_pct": 0.7,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "cd6e189d8cedd6fc",
+              "source_type": "play_store",
+              "text": "instead of 1 hr standard service, you provide only 45 minutes"
+            }
+          ]
+        },
+        {
+          "value": "A home cleaning service is supposed to give us peac",
+          "count": 1,
+          "share_of_present_pct": 0.7,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "cc733831e9b0c58a",
+              "source_type": "play_store",
+              "text": "We booked their full house cleaning service"
+            }
+          ]
+        },
+        {
+          "value": "after sales service is not provided properly",
+          "count": 1,
+          "share_of_present_pct": 0.7,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "904256f0a1eb196f",
+              "source_type": "play_store",
+              "text": "After sales service is not provided properly."
+            }
+          ]
+        },
+        {
+          "value": "allow me to check after finishing work",
+          "count": 1,
+          "share_of_present_pct": 0.7,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "ea1ffc9c0bd90c38",
+              "source_type": "play_store",
+              "text": "i booked for kitchen deep cleaning they did it very well"
+            }
+          ]
+        },
+        {
+          "value": "appointment time kept",
+          "count": 1,
+          "share_of_present_pct": 0.7,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "56e19fd8ac197cfa",
+              "source_type": "app_store",
+              "text": "appointment ka mtlb he kya hai if person re-schedule he krta rhega?"
+            }
+          ]
+        },
+        {
+          "value": "arrange an alternative professional if the originally assigned person cannot make it",
+          "count": 1,
+          "share_of_present_pct": 0.7,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "6ec3f839089f7dea",
+              "source_type": "app_store",
+              "text": "the professional scheduled for the third day never showed up"
+            }
+          ]
+        },
+        {
+          "value": "At least the courtesy to acknowledge the gap could help other customers in managing the bookings",
+          "count": 1,
+          "share_of_present_pct": 0.7,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "4da43b0c8c88fa48",
+              "source_type": "app_store",
+              "text": "Being a user on this platform since last 10 years I have never seen such rescheduling or reassigning a booking planned 3 days before"
+            }
+          ]
+        }
+      ]
+    },
+    "top_themes": {
+      "post_service_expectation": [
+        {
+          "theme": "Timely service completion and effective issue resolution",
+          "cluster_ids": [
+            2
+          ],
+          "count": 25,
+          "share_of_themed_pct": 21.2,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "029ed70a738301fa",
+              "source_type": "app_store",
+              "text": "Some time you are not sending trained maid."
+            },
+            {
+              "id": "9ac1e8b67c6032a8",
+              "source_type": "app_store",
+              "text": "Very Bad Product Don’t Buy"
+            },
+            {
+              "id": "1488610ac9831b86",
+              "source_type": "app_store",
+              "text": "I would seriously reconsider using Urban Company again."
+            }
+          ]
+        },
+        {
+          "theme": "Expectations for thorough technical service",
+          "cluster_ids": [
+            5
+          ],
+          "count": 19,
+          "share_of_themed_pct": 16.1,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "a06d1e3478bad40a",
+              "source_type": "app_store",
+              "text": "Please provide the good stain removal solution for bathroom cleaning"
+            },
+            {
+              "id": "cce4dd690deb494e",
+              "source_type": "app_store",
+              "text": "Money stolen in my house when AC shifting was going on."
+            },
+            {
+              "id": "9ef7ec95148b5a01",
+              "source_type": "app_store",
+              "text": "There was a short circuit and my geyser was burnt."
+            }
+          ]
+        },
+        {
+          "theme": "Cleaning quality and post-service cleanup",
+          "cluster_ids": [
+            4
+          ],
+          "count": 18,
+          "share_of_themed_pct": 15.3,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "5574bb3722b07c63",
+              "source_type": "app_store",
+              "text": "carpenters come and make excuses to get extra money, and cancel the job if they can’t get the money.. but they still get laid"
+            },
+            {
+              "id": "4181710c59bc4810",
+              "source_type": "app_store",
+              "text": "The wall was spoiled and not cleaned"
+            },
+            {
+              "id": "a50be3d6472c31b3",
+              "source_type": "play_store",
+              "text": "professional was deliberately working slow"
+            }
+          ]
+        },
+        {
+          "theme": "Timely arrival and schedule updates",
+          "cluster_ids": [
+            7
+          ],
+          "count": 17,
+          "share_of_themed_pct": 14.4,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "e515228f40041d06",
+              "source_type": "app_store",
+              "text": "None of the technicians arrive on time"
+            },
+            {
+              "id": "7d67c5914fb30912",
+              "source_type": "app_store",
+              "text": "Did not get service on schedule time."
+            },
+            {
+              "id": "e7943d91644ba038",
+              "source_type": "app_store",
+              "text": "Service will not receive at time"
+            }
+          ]
+        },
+        {
+          "theme": "Reliable Service and After-Sales Support",
+          "cluster_ids": [
+            6
+          ],
+          "count": 15,
+          "share_of_themed_pct": 12.7,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "7f31081ca4bdd655",
+              "source_type": "app_store",
+              "text": "I would not recommend this product unless Native improves its product reliability and customer service."
+            },
+            {
+              "id": "b84a07f80da72e07",
+              "source_type": "app_store",
+              "text": "Will switch immediately once I found better option"
+            },
+            {
+              "id": "4e009d6772ffbeed",
+              "source_type": "app_store",
+              "text": "No professional helper is available."
+            }
+          ]
+        },
+        {
+          "theme": "Improve Communication and Scheduling Control",
+          "cluster_ids": [
+            1
+          ],
+          "count": 13,
+          "share_of_themed_pct": 11.0,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "81833d2399cb6706",
+              "source_type": "app_store",
+              "text": "There's no easy way to reach an actual person."
+            },
+            {
+              "id": "35d57dac1e2c9655",
+              "source_type": "app_store",
+              "text": "Need a manual call from ur side if any delay in service"
+            },
+            {
+              "id": "f9e52637516d0257",
+              "source_type": "app_store",
+              "text": "Workers are good but punctuality must be maintained"
+            }
+          ]
+        },
+        {
+          "theme": "Demanding refunds and financial resolution",
+          "cluster_ids": [
+            8
+          ],
+          "count": 11,
+          "share_of_themed_pct": 9.3,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "b7544703387a8126",
+              "source_type": "app_store",
+              "text": "I would think twice before using this platform again!"
+            },
+            {
+              "id": "49773ec1fded07e9",
+              "source_type": "app_store",
+              "text": "The cleaning person spilled over excess cleaning acid over the bathroom tiles and damaged tiles."
+            },
+            {
+              "id": "f6638f327124c24a",
+              "source_type": "app_store",
+              "text": "they are not trustworthy"
+            }
+          ]
+        }
+      ]
+    },
+    "n_unmapped_by_theme_field": {
+      "post_service_expectation": 22
+    }
+  },
+  "Q2": {
+    "question_id": "Q2",
+    "fields": [
+      "need_trigger",
+      "need_timing"
+    ],
+    "n_present": 456,
+    "n_total": 1392,
+    "evidence_strength": "strong",
+    "n_present_by_field": {
+      "need_trigger": 453,
+      "need_timing": 129
+    },
+    "filters": {
+      "is_about_service_booking": true,
+      "instahelp_exclusion_method": "text",
+      "excluded_instahelp_count": 28,
+      "excluded_not_booking_count": 1813,
+      "n_before_filters": 3233,
+      "n_after_filters": 1392
+    },
+    "bias_facts": {
+      "n": 456,
+      "rated_n": 195,
+      "one_two_star_count": 161,
+      "one_two_star_share_of_rated_pct": 82.6,
+      "one_two_star_share_of_all_pct": 35.3,
+      "star_band_counts": {
+        "1-2": 161,
+        "3": 9,
+        "4-5": 25,
+        "not_rated": 261
+      },
+      "source_type_counts": {
+        "app_store": 85,
+        "play_store": 110,
+        "reddit": 94,
+        "youtube": 167
+      }
+    },
+    "limitation": "Public posts over-represent bad experiences, and silent churners leave no trace. Treat these clusters as patterns in public text, not population estimates.",
+    "top_values": {
+      "need_trigger": [
+        {
+          "value": "diwali",
+          "count": 4,
+          "share_of_present_pct": 0.9,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "f5ac5b600954edd9",
+              "source_type": "play_store",
+              "text": "Pathetic service really.."
+            },
+            {
+              "id": "9f3637e61950f6f5",
+              "source_type": "play_store",
+              "text": "During diwali just now I paid triple rates fr the Insta Maids"
+            },
+            {
+              "id": "762003654f5c24f0",
+              "source_type": "play_store",
+              "text": "I'm trying to book a bathroom clean service since before Diwali."
+            }
+          ]
+        },
+        {
+          "value": "installation",
+          "count": 3,
+          "share_of_present_pct": 0.7,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "9899f57e448fbd89",
+              "source_type": "play_store",
+              "text": "very rude behavior when call for installation"
+            },
+            {
+              "id": "3c0255c3ddd3f3bd",
+              "source_type": "play_store",
+              "text": "Deleting my account and uninstalling the app."
+            },
+            {
+              "id": "94c27fe9aa61513a",
+              "source_type": "youtube",
+              "text": "Daikin is doing installation by non professionals who dont measure wires"
+            }
+          ]
+        },
+        {
+          "value": "delay in service",
+          "count": 2,
+          "share_of_present_pct": 0.4,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "35d57dac1e2c9655",
+              "source_type": "app_store",
+              "text": "Need a manual call from ur side if any delay in service"
+            },
+            {
+              "id": "333234fa86345884",
+              "source_type": "app_store",
+              "text": "wanna report the delay in service but no proper channel"
+            }
+          ]
+        },
+        {
+          "value": "electrical problem",
+          "count": 2,
+          "share_of_present_pct": 0.4,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "8400806da29e4d98",
+              "source_type": "app_store",
+              "text": "service was poor. While connecting his equipment to my power box, he damaged my charger"
+            },
+            {
+              "id": "e26ebec8bb703960",
+              "source_type": "play_store",
+              "text": "Today my electrical problem solved by Rajgopal electrician."
+            }
+          ]
+        },
+        {
+          "value": "repair needed",
+          "count": 2,
+          "share_of_present_pct": 0.4,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "64716e5959f8394b",
+              "source_type": "play_store",
+              "text": "please stay away from this cheat App."
+            },
+            {
+              "id": "beaf9c69a5efbbd6",
+              "source_type": "youtube",
+              "text": "Repair krne waala ❌ sman ko todne wala"
+            }
+          ]
+        },
+        {
+          "value": "2 ACs to install",
+          "count": 1,
+          "share_of_present_pct": 0.2,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "d5cce717334dc8e8",
+              "source_type": "reddit",
+              "text": "Does anyone know if urban clap AC installation has core cutting included in it?"
+            }
+          ]
+        },
+        {
+          "value": "40 mm pipe milane ka tarika galat h",
+          "count": 1,
+          "share_of_present_pct": 0.2,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "5aeb9656029d801b",
+              "source_type": "youtube",
+              "text": "40 mm pipe milane ka tarika galat h"
+            }
+          ]
+        },
+        {
+          "value": "ac chalne ki bd abaj karte h",
+          "count": 1,
+          "share_of_present_pct": 0.2,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "9f06af1213761c7f",
+              "source_type": "youtube",
+              "text": "Bhai ye ac chalne ki bd abaj karte h kiya"
+            }
+          ]
+        },
+        {
+          "value": "Ac check karne ka kya price hai",
+          "count": 1,
+          "share_of_present_pct": 0.2,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "e7e99d6ff1b8f011",
+              "source_type": "youtube",
+              "text": "Ac check karne ka kya price hai"
+            }
+          ]
+        },
+        {
+          "value": "AC cleaning done",
+          "count": 1,
+          "share_of_present_pct": 0.2,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "3d8880397abd3e2f",
+              "source_type": "app_store",
+              "text": "I HIGHLY NOT RECOMMEND."
+            }
+          ]
+        }
+      ],
+      "need_timing": [
+        {
+          "value": "reactive_breakdown",
+          "count": 97,
+          "share_of_present_pct": 75.2,
+          "evidence_strength": "moderate",
+          "quotes": [
+            {
+              "id": "b7544703387a8126",
+              "source_type": "app_store",
+              "text": "I would think twice before using this platform again!"
+            },
+            {
+              "id": "7f31081ca4bdd655",
+              "source_type": "app_store",
+              "text": "I would not recommend this product unless Native improves its product reliability and customer service."
+            },
+            {
+              "id": "9ac1e8b67c6032a8",
+              "source_type": "app_store",
+              "text": "Very Bad Product Don’t Buy"
+            }
+          ]
+        },
+        {
+          "value": "event_driven",
+          "count": 24,
+          "share_of_present_pct": 18.6,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "6f251035fd451de4",
+              "source_type": "app_store",
+              "text": "you have now cancelled my booking altogether."
+            },
+            {
+              "id": "0ac4a8494ecff05f",
+              "source_type": "app_store",
+              "text": "No one showed up. And there was no replacement"
+            },
+            {
+              "id": "341acef67cf605eb",
+              "source_type": "play_store",
+              "text": "never rely on them keeping the commitment"
+            }
+          ]
+        },
+        {
+          "value": "planned_routine",
+          "count": 7,
+          "share_of_present_pct": 5.4,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "8a72f806e397e926",
+              "source_type": "play_store",
+              "text": "every month I book to clean my bathroom but from 15days i am not getting a option to select"
+            },
+            {
+              "id": "7ca7f33d0b5e1175",
+              "source_type": "reddit",
+              "text": "NATIVE by urban company brand nok ."
+            },
+            {
+              "id": "e50cadf6222dd183",
+              "source_type": "reddit",
+              "text": "Once a month Urban Company. This has been my saviour"
+            }
+          ]
+        },
+        {
+          "value": "seasonal",
+          "count": 1,
+          "share_of_present_pct": 0.8,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "bbdda1421c40eae3",
+              "source_type": "youtube",
+              "text": "Dont use UC at any cost"
+            }
+          ]
+        }
+      ]
+    },
+    "top_themes": {
+      "need_trigger": [
+        {
+          "theme": "Need home and kitchen cleaning",
+          "cluster_ids": [
+            4
+          ],
+          "count": 53,
+          "share_of_themed_pct": 12.0,
+          "evidence_strength": "moderate",
+          "quotes": [
+            {
+              "id": "cdd3df3dc4c409bb",
+              "source_type": "app_store",
+              "text": "it has become very easy for us to book services"
+            },
+            {
+              "id": "49773ec1fded07e9",
+              "source_type": "app_store",
+              "text": "The cleaning person spilled over excess cleaning acid over the bathroom tiles and damaged tiles."
+            },
+            {
+              "id": "1488610ac9831b86",
+              "source_type": "app_store",
+              "text": "I would seriously reconsider using Urban Company again."
+            }
+          ]
+        },
+        {
+          "theme": "Booking Errors and Service Delays",
+          "cluster_ids": [
+            8
+          ],
+          "count": 50,
+          "share_of_themed_pct": 11.3,
+          "evidence_strength": "moderate",
+          "quotes": [
+            {
+              "id": "a6d4d8c787477a96",
+              "source_type": "app_store",
+              "text": "Last 2 days beauty services cancelled twice at the last minute by them."
+            },
+            {
+              "id": "35d57dac1e2c9655",
+              "source_type": "app_store",
+              "text": "Need a manual call from ur side if any delay in service"
+            },
+            {
+              "id": "71393be38f4224b4",
+              "source_type": "app_store",
+              "text": "Computer support service does not even understand the problem"
+            }
+          ]
+        },
+        {
+          "theme": "Sudden appliance breakdown or failure",
+          "cluster_ids": [
+            6
+          ],
+          "count": 46,
+          "share_of_themed_pct": 10.4,
+          "evidence_strength": "moderate",
+          "quotes": [
+            {
+              "id": "028cbc1ffaa53078",
+              "source_type": "app_store",
+              "text": "it was the best decision"
+            },
+            {
+              "id": "b7544703387a8126",
+              "source_type": "app_store",
+              "text": "I would think twice before using this platform again!"
+            },
+            {
+              "id": "7f31081ca4bdd655",
+              "source_type": "app_store",
+              "text": "I would not recommend this product unless Native improves its product reliability and customer service."
+            }
+          ]
+        },
+        {
+          "theme": "Fixing leaking pipes and drainage",
+          "cluster_ids": [
+            11
+          ],
+          "count": 39,
+          "share_of_themed_pct": 8.8,
+          "evidence_strength": "moderate",
+          "quotes": [
+            {
+              "id": "cb904c7437038d32",
+              "source_type": "app_store",
+              "text": "Deleting this app."
+            },
+            {
+              "id": "e69a3e36876c8b04",
+              "source_type": "app_store",
+              "text": "No-where does it specify that this service is not available for internal water pipes."
+            },
+            {
+              "id": "b44e81fae8c45930",
+              "source_type": "app_store",
+              "text": "when i made another booking for the issue, the booking again went to the same technician"
+            }
+          ]
+        },
+        {
+          "theme": "Water purifier issues and servicing",
+          "cluster_ids": [
+            5
+          ],
+          "count": 36,
+          "share_of_themed_pct": 8.2,
+          "evidence_strength": "moderate",
+          "quotes": [
+            {
+              "id": "9ac1e8b67c6032a8",
+              "source_type": "app_store",
+              "text": "Very Bad Product Don’t Buy"
+            },
+            {
+              "id": "134dd6b3d125b7e7",
+              "source_type": "app_store",
+              "text": "Truly pathetic urban company."
+            },
+            {
+              "id": "466ebcebe764a667",
+              "source_type": "app_store",
+              "text": "I have decided never to purchase any products from this brand again"
+            }
+          ]
+        },
+        {
+          "theme": "Dealing with severe bedbug infestations",
+          "cluster_ids": [
+            9
+          ],
+          "count": 34,
+          "share_of_themed_pct": 7.7,
+          "evidence_strength": "moderate",
+          "quotes": [
+            {
+              "id": "3c58a2511cd78382",
+              "source_type": "play_store",
+              "text": "diwali aate ge price high kar dete"
+            },
+            {
+              "id": "865188fb6f2a64e7",
+              "source_type": "reddit",
+              "text": "Urban company is fine if you're in a stitch."
+            },
+            {
+              "id": "2b00eada49677f2d",
+              "source_type": "youtube",
+              "text": "Location dalne ke baad booking ke liye pahle pronto acount me paise daalna hota"
+            }
+          ]
+        },
+        {
+          "theme": "Specific Home Repairs and Treatments",
+          "cluster_ids": [
+            12
+          ],
+          "count": 33,
+          "share_of_themed_pct": 7.5,
+          "evidence_strength": "moderate",
+          "quotes": [
+            {
+              "id": "9b5f0bdf5fc64158",
+              "source_type": "app_store",
+              "text": "Excellent service!"
+            },
+            {
+              "id": "d2cbdc6a356c7dd7",
+              "source_type": "app_store",
+              "text": "So, be careful"
+            },
+            {
+              "id": "9ef7ec95148b5a01",
+              "source_type": "app_store",
+              "text": "There was a short circuit and my geyser was burnt."
+            }
+          ]
+        },
+        {
+          "theme": "Purchasing Native RO and services",
+          "cluster_ids": [
+            0
+          ],
+          "count": 32,
+          "share_of_themed_pct": 7.3,
+          "evidence_strength": "moderate",
+          "quotes": [
+            {
+              "id": "b33e4476037a2efe",
+              "source_type": "app_store",
+              "text": "Highly disappointed and feel scammed."
+            },
+            {
+              "id": "6ec3f839089f7dea",
+              "source_type": "app_store",
+              "text": "the professional scheduled for the third day never showed up"
+            },
+            {
+              "id": "d228c1e0799f23ad",
+              "source_type": "app_store",
+              "text": "Not recommended!"
+            }
+          ]
+        },
+        {
+          "theme": "Home repair and maintenance needs",
+          "cluster_ids": [
+            3
+          ],
+          "count": 26,
+          "share_of_themed_pct": 5.9,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "2473e45bdfa7e855",
+              "source_type": "app_store",
+              "text": "The electrician and plumber comes and says the next booking is there in 30 mins and leaves."
+            },
+            {
+              "id": "2e2275508068a321",
+              "source_type": "app_store",
+              "text": "put very specifically with a picture of various handles and their charges."
+            },
+            {
+              "id": "5574bb3722b07c63",
+              "source_type": "app_store",
+              "text": "carpenters come and make excuses to get extra money, and cancel the job if they can’t get the money.. but they still get laid"
+            }
+          ]
+        },
+        {
+          "theme": "Need AC Service And Repair",
+          "cluster_ids": [
+            13
+          ],
+          "count": 21,
+          "share_of_themed_pct": 4.8,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "84dc9e01bf2ffa82",
+              "source_type": "app_store",
+              "text": "never use this app for any kind of AC servicing"
+            },
+            {
+              "id": "45390975b595441d",
+              "source_type": "app_store",
+              "text": "it takes forever to load i had to close the app and reopen the app."
+            },
+            {
+              "id": "9401da3cff57ccf1",
+              "source_type": "app_store",
+              "text": "will now quit urban company and rely solely on local service providers"
+            }
+          ]
+        }
+      ]
+    },
+    "n_unmapped_by_theme_field": {
+      "need_trigger": 12
+    }
+  },
+  "Q3": {
+    "question_id": "Q3",
+    "fields": [
+      "alternative_used",
+      "category"
+    ],
+    "n_present": 136,
+    "n_total": 1392,
+    "evidence_strength": "strong",
+    "n_present_by_field": {
+      "alternative_used": 136,
+      "category": 1392
+    },
+    "filters": {
+      "is_about_service_booking": true,
+      "instahelp_exclusion_method": "text",
+      "excluded_instahelp_count": 28,
+      "excluded_not_booking_count": 1813,
+      "n_before_filters": 3233,
+      "n_after_filters": 1392
+    },
+    "bias_facts": {
+      "n": 136,
+      "rated_n": 57,
+      "one_two_star_count": 45,
+      "one_two_star_share_of_rated_pct": 78.9,
+      "one_two_star_share_of_all_pct": 33.1,
+      "star_band_counts": {
+        "1-2": 45,
+        "3": 3,
+        "4-5": 9,
+        "not_rated": 79
+      },
+      "source_type_counts": {
+        "app_store": 28,
+        "play_store": 29,
+        "reddit": 58,
+        "youtube": 21
+      }
+    },
+    "limitation": "Public posts over-represent bad experiences, and silent churners leave no trace. Treat these clusters as patterns in public text, not population estimates.",
+    "top_values": {
+      "alternative_used": [
+        {
+          "value": "local_provider",
+          "count": 70,
+          "share_of_present_pct": 51.5,
+          "evidence_strength": "moderate",
+          "quotes": [
+            {
+              "id": "b7544703387a8126",
+              "source_type": "app_store",
+              "text": "I would think twice before using this platform again!"
+            },
+            {
+              "id": "e22ad4cf60598d12",
+              "source_type": "app_store",
+              "text": "I have been using urban company for AC services since last 5 year"
+            },
+            {
+              "id": "077b3997c6ca29ac",
+              "source_type": "app_store",
+              "text": "Try any other service provider other than Urban Company"
+            }
+          ]
+        },
+        {
+          "value": "other_app",
+          "count": 51,
+          "share_of_present_pct": 37.5,
+          "evidence_strength": "moderate",
+          "quotes": [
+            {
+              "id": "9ac1e8b67c6032a8",
+              "source_type": "app_store",
+              "text": "Very Bad Product Don’t Buy"
+            },
+            {
+              "id": "07b47f8fcc3ac6cb",
+              "source_type": "app_store",
+              "text": "No point in booking these expensive slots. I use native lock pro."
+            },
+            {
+              "id": "93727309bfc8a7b5",
+              "source_type": "app_store",
+              "text": "Better options available in narket than this fraud company"
+            }
+          ]
+        },
+        {
+          "value": "diy",
+          "count": 12,
+          "share_of_present_pct": 8.8,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "0ca0ee8e5a6cbfa3",
+              "source_type": "reddit",
+              "text": "Book urbanclap or go to a parlour"
+            },
+            {
+              "id": "a1c0471901395fc9",
+              "source_type": "reddit",
+              "text": "Go to a salon for waxing or book urbanclap."
+            },
+            {
+              "id": "75a5589448974418",
+              "source_type": "reddit",
+              "text": "book urbanclap at home or go to a parlour"
+            }
+          ]
+        },
+        {
+          "value": "neighbour_family",
+          "count": 2,
+          "share_of_present_pct": 1.5,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "a6cae2f2f1eb313c",
+              "source_type": "reddit",
+              "text": "We eventually found a carpenter through a relative."
+            },
+            {
+              "id": "46be440e84bf35c3",
+              "source_type": "reddit",
+              "text": "Dont trust Urbanclap technicians blindly."
+            }
+          ]
+        },
+        {
+          "value": "whatsapp_group",
+          "count": 1,
+          "share_of_present_pct": 0.7,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "49972e24cc5dea54",
+              "source_type": "reddit",
+              "text": "I’ve tried justdial, urbanclap too, all are decent enough"
+            }
+          ]
+        }
+      ],
+      "category": [
+        {
+          "value": "unknown",
+          "count": 585,
+          "share_of_present_pct": 42.0,
+          "evidence_strength": "strong",
+          "quotes": [
+            {
+              "id": "845a1da557335ce5",
+              "source_type": "app_store",
+              "text": "But from now I m deleting Worse customer service and prices"
+            },
+            {
+              "id": "9e237c12ecc0a95b",
+              "source_type": "app_store",
+              "text": "Would not recommend this app to anyone."
+            },
+            {
+              "id": "533d0bd736f6c767",
+              "source_type": "app_store",
+              "text": "Better not to use this"
+            }
+          ]
+        },
+        {
+          "value": "deep_clean",
+          "count": 205,
+          "share_of_present_pct": 14.7,
+          "evidence_strength": "strong",
+          "quotes": [
+            {
+              "id": "cdd3df3dc4c409bb",
+              "source_type": "app_store",
+              "text": "it has become very easy for us to book services"
+            },
+            {
+              "id": "49773ec1fded07e9",
+              "source_type": "app_store",
+              "text": "The cleaning person spilled over excess cleaning acid over the bathroom tiles and damaged tiles."
+            },
+            {
+              "id": "446c1cfb9c0c3357",
+              "source_type": "app_store",
+              "text": "I highly recommend urban clap for deep cleaning"
+            }
+          ]
+        },
+        {
+          "value": "appliance_repair",
+          "count": 149,
+          "share_of_present_pct": 10.7,
+          "evidence_strength": "strong",
+          "quotes": [
+            {
+              "id": "b7544703387a8126",
+              "source_type": "app_store",
+              "text": "I would think twice before using this platform again!"
+            },
+            {
+              "id": "b33e4476037a2efe",
+              "source_type": "app_store",
+              "text": "Highly disappointed and feel scammed."
+            },
+            {
+              "id": "7f31081ca4bdd655",
+              "source_type": "app_store",
+              "text": "I would not recommend this product unless Native improves its product reliability and customer service."
+            }
+          ]
+        },
+        {
+          "value": "other",
+          "count": 106,
+          "share_of_present_pct": 7.6,
+          "evidence_strength": "strong",
+          "quotes": [
+            {
+              "id": "ef5f751c06964c0a",
+              "source_type": "app_store",
+              "text": "Wish they could add car wash and gardening service and also maid service."
+            },
+            {
+              "id": "029ed70a738301fa",
+              "source_type": "app_store",
+              "text": "Some time you are not sending trained maid."
+            },
+            {
+              "id": "f08248676f1a6b62",
+              "source_type": "app_store",
+              "text": "Pricing of some items like squeaky/ wobbly chair repair is misleading."
+            }
+          ]
+        },
+        {
+          "value": "ac_service",
+          "count": 99,
+          "share_of_present_pct": 7.1,
+          "evidence_strength": "moderate",
+          "quotes": [
+            {
+              "id": "e22ad4cf60598d12",
+              "source_type": "app_store",
+              "text": "I have been using urban company for AC services since last 5 year"
+            },
+            {
+              "id": "a1be54ca7f4aceff",
+              "source_type": "app_store",
+              "text": "We are UC customers since many years now."
+            },
+            {
+              "id": "84dc9e01bf2ffa82",
+              "source_type": "app_store",
+              "text": "never use this app for any kind of AC servicing"
+            }
+          ]
+        },
+        {
+          "value": "salon",
+          "count": 96,
+          "share_of_present_pct": 6.9,
+          "evidence_strength": "moderate",
+          "quotes": [
+            {
+              "id": "66ed0f85bf36880b",
+              "source_type": "app_store",
+              "text": "company should include butt waxing in full body wax"
+            },
+            {
+              "id": "028cbc1ffaa53078",
+              "source_type": "app_store",
+              "text": "it was the best decision"
+            },
+            {
+              "id": "6815be47a41d6e6f",
+              "source_type": "app_store",
+              "text": "make seperate option for O3 and kenpeki"
+            }
+          ]
+        },
+        {
+          "value": "plumbing",
+          "count": 68,
+          "share_of_present_pct": 4.9,
+          "evidence_strength": "moderate",
+          "quotes": [
+            {
+              "id": "e69a3e36876c8b04",
+              "source_type": "app_store",
+              "text": "No-where does it specify that this service is not available for internal water pipes."
+            },
+            {
+              "id": "56e53474b11dfdae",
+              "source_type": "app_store",
+              "text": "I would not recommend Urban Company to anyone."
+            },
+            {
+              "id": "ee5a3ec8a9adb189",
+              "source_type": "play_store",
+              "text": "No fix done. Waste of money."
+            }
+          ]
+        },
+        {
+          "value": "electrical",
+          "count": 40,
+          "share_of_present_pct": 2.9,
+          "evidence_strength": "moderate",
+          "quotes": [
+            {
+              "id": "8400806da29e4d98",
+              "source_type": "app_store",
+              "text": "service was poor. While connecting his equipment to my power box, he damaged my charger"
+            },
+            {
+              "id": "2473e45bdfa7e855",
+              "source_type": "app_store",
+              "text": "The electrician and plumber comes and says the next booking is there in 30 mins and leaves."
+            },
+            {
+              "id": "0f9a11cc885ed203",
+              "source_type": "app_store",
+              "text": "I am so done w you guys."
+            }
+          ]
+        },
+        {
+          "value": "pest_control",
+          "count": 36,
+          "share_of_present_pct": 2.6,
+          "evidence_strength": "moderate",
+          "quotes": [
+            {
+              "id": "ffe6149cb7dc1350",
+              "source_type": "app_store",
+              "text": "Be very cautious before booking pest control through Urban Company."
+            },
+            {
+              "id": "8192b74c2495bc48",
+              "source_type": "app_store",
+              "text": "keeps on getting re-scheduled on the day of service"
+            },
+            {
+              "id": "66dad7d50b2c75c0",
+              "source_type": "play_store",
+              "text": "didn't show up helpline number no way to reach urban company"
+            }
+          ]
+        },
+        {
+          "value": "painting",
+          "count": 8,
+          "share_of_present_pct": 0.6,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "c70b35e2f68725c2",
+              "source_type": "play_store",
+              "text": "Do NOT go for expensive painting or waterproofing service."
+            },
+            {
+              "id": "ee49c759e08b56eb",
+              "source_type": "play_store",
+              "text": "very unreliable, booked for a painting service."
+            },
+            {
+              "id": "a53c206a0c829d90",
+              "source_type": "play_store",
+              "text": "After service is very very bad."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "Q4": {
+    "question_id": "Q4",
+    "fields": [
+      "reason_rebooked_or_not",
+      "rebooked",
+      "rebook_evidence"
+    ],
+    "n_present": 303,
+    "n_total": 1392,
+    "evidence_strength": "strong",
+    "n_present_by_field": {
+      "reason_rebooked_or_not": 303,
+      "rebooked": 1392,
+      "rebook_evidence": 340
+    },
+    "filters": {
+      "is_about_service_booking": true,
+      "instahelp_exclusion_method": "text",
+      "excluded_instahelp_count": 28,
+      "excluded_not_booking_count": 1813,
+      "n_before_filters": 3233,
+      "n_after_filters": 1392
+    },
+    "bias_facts": {
+      "n": 303,
+      "rated_n": 239,
+      "one_two_star_count": 206,
+      "one_two_star_share_of_rated_pct": 86.2,
+      "one_two_star_share_of_all_pct": 68.0,
+      "star_band_counts": {
+        "1-2": 206,
+        "3": 5,
+        "4-5": 28,
+        "not_rated": 64
+      },
+      "source_type_counts": {
+        "app_store": 113,
+        "play_store": 126,
+        "reddit": 26,
+        "youtube": 38
+      }
+    },
+    "limitation": "Public posts over-represent bad experiences, and silent churners leave no trace. Treat these clusters as patterns in public text, not population estimates.",
+    "top_values": {
+      "reason_rebooked_or_not": [
+        {
+          "value": "very bad experience",
+          "count": 2,
+          "share_of_present_pct": 0.7,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "04133f637bbddf01",
+              "source_type": "play_store",
+              "text": "Had a very bad experience with UC."
+            },
+            {
+              "id": "ef27ab471a150160",
+              "source_type": "play_store",
+              "text": "aap logo ko agar book kar ke apna time aur paisa dono barbad karna hai to ise book kare"
+            }
+          ]
+        },
+        {
+          "value": "2 different cleaning teams have visited on two different dates both denied job",
+          "count": 1,
+          "share_of_present_pct": 0.3,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "7cb8a88c5bad009f",
+              "source_type": "app_store",
+              "text": "I’m deleting their account also"
+            }
+          ]
+        },
+        {
+          "value": "3 days warranty is over and they will not stand with customers",
+          "count": 1,
+          "share_of_present_pct": 0.3,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "7b0e0a526945f18e",
+              "source_type": "youtube",
+              "text": "Think before u trust UC team as they will not stand with customers"
+            }
+          ]
+        },
+        {
+          "value": "4din me waps khrab",
+          "count": 1,
+          "share_of_present_pct": 0.3,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "7054f4e0a79e5a2e",
+              "source_type": "youtube",
+              "text": "Sach me khrab service dete h 7500rs lekr gye h,4din me waps khrab"
+            }
+          ]
+        },
+        {
+          "value": "AC stopped working due to PCB damage and refused proper resolution",
+          "count": 1,
+          "share_of_present_pct": 0.3,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "11c2de2b86ade812",
+              "source_type": "app_store",
+              "text": "Extremely unprofessional service and poor customer support."
+            }
+          ]
+        },
+        {
+          "value": "actual problem remains unresolved",
+          "count": 1,
+          "share_of_present_pct": 0.3,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "7f31081ca4bdd655",
+              "source_type": "app_store",
+              "text": "I would not recommend this product unless Native improves its product reliability and customer service."
+            }
+          ]
+        },
+        {
+          "value": "after-sales service is equally disappointing",
+          "count": 1,
+          "share_of_present_pct": 0.3,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "968224ec88cee274",
+              "source_type": "app_store",
+              "text": "Avoid this brand and consider established companies"
+            }
+          ]
+        },
+        {
+          "value": "after-sales support",
+          "count": 1,
+          "share_of_present_pct": 0.3,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "ef2186095bfdf86c",
+              "source_type": "app_store",
+              "text": "I wouldn’t recommend buying it."
+            }
+          ]
+        },
+        {
+          "value": "After service is very very bad",
+          "count": 1,
+          "share_of_present_pct": 0.3,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "a53c206a0c829d90",
+              "source_type": "play_store",
+              "text": "After service is very very bad."
+            }
+          ]
+        },
+        {
+          "value": "Agents simply cancel in the last min and the chat bot is pathetic",
+          "count": 1,
+          "share_of_present_pct": 0.3,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "7b263f50f9376e94",
+              "source_type": "play_store",
+              "text": "Would not recommend UC."
+            }
+          ]
+        }
+      ],
+      "rebooked": [
+        {
+          "value": "unclear",
+          "count": 1052,
+          "share_of_present_pct": 75.6,
+          "evidence_strength": "strong",
+          "quotes": [
+            {
+              "id": "ef5f751c06964c0a",
+              "source_type": "app_store",
+              "text": "Wish they could add car wash and gardening service and also maid service."
+            },
+            {
+              "id": "029ed70a738301fa",
+              "source_type": "app_store",
+              "text": "Some time you are not sending trained maid."
+            },
+            {
+              "id": "e034b745222adbaf",
+              "source_type": "app_store",
+              "text": "It’s very dificult to make the AI understand what we needed."
+            }
+          ]
+        },
+        {
+          "value": "no",
+          "count": 276,
+          "share_of_present_pct": 19.8,
+          "evidence_strength": "strong",
+          "quotes": [
+            {
+              "id": "845a1da557335ce5",
+              "source_type": "app_store",
+              "text": "But from now I m deleting Worse customer service and prices"
+            },
+            {
+              "id": "9e237c12ecc0a95b",
+              "source_type": "app_store",
+              "text": "Would not recommend this app to anyone."
+            },
+            {
+              "id": "533d0bd736f6c767",
+              "source_type": "app_store",
+              "text": "Better not to use this"
+            }
+          ]
+        },
+        {
+          "value": "yes",
+          "count": 64,
+          "share_of_present_pct": 4.6,
+          "evidence_strength": "moderate",
+          "quotes": [
+            {
+              "id": "fa8f45ac3bb62e3a",
+              "source_type": "app_store",
+              "text": "Hv been using varied services and overall always had a pleasant experience."
+            },
+            {
+              "id": "e22ad4cf60598d12",
+              "source_type": "app_store",
+              "text": "I have been using urban company for AC services since last 5 year"
+            },
+            {
+              "id": "7ce52300902dd33a",
+              "source_type": "app_store",
+              "text": "would recommend and book her anytime again!"
+            }
+          ]
+        }
+      ],
+      "rebook_evidence": [
+        {
+          "value": "explicit_no",
+          "count": 273,
+          "share_of_present_pct": 80.3,
+          "evidence_strength": "strong",
+          "quotes": [
+            {
+              "id": "845a1da557335ce5",
+              "source_type": "app_store",
+              "text": "But from now I m deleting Worse customer service and prices"
+            },
+            {
+              "id": "9e237c12ecc0a95b",
+              "source_type": "app_store",
+              "text": "Would not recommend this app to anyone."
+            },
+            {
+              "id": "533d0bd736f6c767",
+              "source_type": "app_store",
+              "text": "Better not to use this"
+            }
+          ]
+        },
+        {
+          "value": "implied_loyal",
+          "count": 44,
+          "share_of_present_pct": 12.9,
+          "evidence_strength": "moderate",
+          "quotes": [
+            {
+              "id": "fa8f45ac3bb62e3a",
+              "source_type": "app_store",
+              "text": "Hv been using varied services and overall always had a pleasant experience."
+            },
+            {
+              "id": "e22ad4cf60598d12",
+              "source_type": "app_store",
+              "text": "I have been using urban company for AC services since last 5 year"
+            },
+            {
+              "id": "b9783d5957250116",
+              "source_type": "app_store",
+              "text": "Last 2 carpenter visits were very satisfactory and punctual ."
+            }
+          ]
+        },
+        {
+          "value": "explicit_yes",
+          "count": 20,
+          "share_of_present_pct": 5.9,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "7ce52300902dd33a",
+              "source_type": "app_store",
+              "text": "would recommend and book her anytime again!"
+            },
+            {
+              "id": "59ef116698cfdc61",
+              "source_type": "app_store",
+              "text": "Writing this review after more than 20 bookings"
+            },
+            {
+              "id": "d8eadbd5508428a8",
+              "source_type": "app_store",
+              "text": "Will always be a regular customer in future."
+            }
+          ]
+        },
+        {
+          "value": "implied_churn",
+          "count": 3,
+          "share_of_present_pct": 0.9,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "111020b469a11bca",
+              "source_type": "app_store",
+              "text": "Using Urban Clap since years but now they have really decreased the value"
+            },
+            {
+              "id": "88f20755a6eebea9",
+              "source_type": "reddit",
+              "text": "Justlife is the worst with punctuality, it's why I stopped using them. Urban Company is slightly better, but I'm following too in case theres"
+            },
+            {
+              "id": "0f8aa7f00705ecc0",
+              "source_type": "play_store",
+              "text": "dynamic platform charges is an unnecessary additional charge and thus I'll reconsider using the app henceforth.."
+            }
+          ]
+        }
+      ]
+    },
+    "top_themes": {
+      "reason_rebooked_or_not": [
+        {
+          "theme": "Extremely poor service and support",
+          "cluster_ids": [
+            6
+          ],
+          "count": 60,
+          "share_of_themed_pct": 19.9,
+          "evidence_strength": "moderate",
+          "quotes": [
+            {
+              "id": "9ac1e8b67c6032a8",
+              "source_type": "app_store",
+              "text": "Very Bad Product Don’t Buy"
+            },
+            {
+              "id": "2d9946176f8271ff",
+              "source_type": "app_store",
+              "text": "Terrible operational discipline."
+            },
+            {
+              "id": "ad5c1da83d0e427c",
+              "source_type": "app_store",
+              "text": "Pathetic service..!! If you’re planning to book carpenter services, just stop right there.!"
+            }
+          ]
+        },
+        {
+          "theme": "Unprofessional conduct, service refusal and technician misconduct",
+          "cluster_ids": [
+            0
+          ],
+          "count": 28,
+          "share_of_themed_pct": 9.3,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "061b5a3dd7abf382",
+              "source_type": "app_store",
+              "text": "Avoid at all costs."
+            },
+            {
+              "id": "e0bb0548e06487fe",
+              "source_type": "app_store",
+              "text": "Pathetic , unprofessional people they have kept"
+            },
+            {
+              "id": "ec0ea7fa5ebd389c",
+              "source_type": "app_store",
+              "text": "Beyond it UC meaning less."
+            }
+          ]
+        },
+        {
+          "theme": "Last-minute booking cancellations by professionals",
+          "cluster_ids": [
+            3
+          ],
+          "count": 27,
+          "share_of_themed_pct": 9.0,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "a6d4d8c787477a96",
+              "source_type": "app_store",
+              "text": "Last 2 days beauty services cancelled twice at the last minute by them."
+            },
+            {
+              "id": "0d3d3162100260d8",
+              "source_type": "app_store",
+              "text": "cancelled the service within just 5 minutes."
+            },
+            {
+              "id": "1e7330f6b6ee02f4",
+              "source_type": "app_store",
+              "text": "Uninstalling this app"
+            }
+          ]
+        },
+        {
+          "theme": "Service non-arrival, unavailable slots and poor communication",
+          "cluster_ids": [
+            8
+          ],
+          "count": 27,
+          "share_of_themed_pct": 9.0,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "9e237c12ecc0a95b",
+              "source_type": "app_store",
+              "text": "Would not recommend this app to anyone."
+            },
+            {
+              "id": "368b1aa574ca6851",
+              "source_type": "app_store",
+              "text": "assigned help never arrives"
+            },
+            {
+              "id": "eb974ec18a8e230a",
+              "source_type": "app_store",
+              "text": "professional did not came, very frustrating experience"
+            }
+          ]
+        },
+        {
+          "theme": "Excessive and Unreasonable Service Charges",
+          "cluster_ids": [
+            12
+          ],
+          "count": 26,
+          "share_of_themed_pct": 8.6,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "845a1da557335ce5",
+              "source_type": "app_store",
+              "text": "But from now I m deleting Worse customer service and prices"
+            },
+            {
+              "id": "533d0bd736f6c767",
+              "source_type": "app_store",
+              "text": "Better not to use this"
+            },
+            {
+              "id": "7ab44a1dd6ab9feb",
+              "source_type": "app_store",
+              "text": "looks like UC is just interested in making money and not keeping their customers."
+            }
+          ]
+        },
+        {
+          "theme": "Poor customer support and general service dissatisfaction",
+          "cluster_ids": [
+            2
+          ],
+          "count": 25,
+          "share_of_themed_pct": 8.3,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "b7544703387a8126",
+              "source_type": "app_store",
+              "text": "I would think twice before using this platform again!"
+            },
+            {
+              "id": "93727309bfc8a7b5",
+              "source_type": "app_store",
+              "text": "Better options available in narket than this fraud company"
+            },
+            {
+              "id": "de88c2cd6a4b05aa",
+              "source_type": "app_store",
+              "text": "Never ever booking any service from UC absolutely disgusting and unsafe app."
+            }
+          ]
+        },
+        {
+          "theme": "Failed repairs, recurring faults and poor repair quality",
+          "cluster_ids": [
+            10
+          ],
+          "count": 22,
+          "share_of_themed_pct": 7.3,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "7f31081ca4bdd655",
+              "source_type": "app_store",
+              "text": "I would not recommend this product unless Native improves its product reliability and customer service."
+            },
+            {
+              "id": "0d2342e065533829",
+              "source_type": "app_store",
+              "text": "Would not recommend"
+            },
+            {
+              "id": "00455c7c46c9f4b8",
+              "source_type": "app_store",
+              "text": "MADE A BIG MISTAKE BUYING THEIR RO."
+            }
+          ]
+        },
+        {
+          "theme": "Excellent and professional service quality",
+          "cluster_ids": [
+            11
+          ],
+          "count": 20,
+          "share_of_themed_pct": 6.6,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "fa8f45ac3bb62e3a",
+              "source_type": "app_store",
+              "text": "Hv been using varied services and overall always had a pleasant experience."
+            },
+            {
+              "id": "e22ad4cf60598d12",
+              "source_type": "app_store",
+              "text": "I have been using urban company for AC services since last 5 year"
+            },
+            {
+              "id": "7ce52300902dd33a",
+              "source_type": "app_store",
+              "text": "would recommend and book her anytime again!"
+            }
+          ]
+        },
+        {
+          "theme": "financial loss and unprofessional behavior",
+          "cluster_ids": [
+            15
+          ],
+          "count": 20,
+          "share_of_themed_pct": 6.6,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "b33e4476037a2efe",
+              "source_type": "app_store",
+              "text": "Highly disappointed and feel scammed."
+            },
+            {
+              "id": "62049fddd845baa6",
+              "source_type": "app_store",
+              "text": "Don’t trust this brand"
+            },
+            {
+              "id": "077b3997c6ca29ac",
+              "source_type": "app_store",
+              "text": "Try any other service provider other than Urban Company"
+            }
+          ]
+        },
+        {
+          "theme": "Appliance damage and broken parts",
+          "cluster_ids": [
+            19
+          ],
+          "count": 11,
+          "share_of_themed_pct": 3.7,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "84dc9e01bf2ffa82",
+              "source_type": "app_store",
+              "text": "never use this app for any kind of AC servicing"
+            },
+            {
+              "id": "a3e7e9efc2baf597",
+              "source_type": "app_store",
+              "text": "Extremely disappointed and would not recommend."
+            },
+            {
+              "id": "11c2de2b86ade812",
+              "source_type": "app_store",
+              "text": "Extremely unprofessional service and poor customer support."
+            }
+          ]
+        }
+      ]
+    },
+    "n_unmapped_by_theme_field": {
+      "reason_rebooked_or_not": 2
+    }
+  },
+  "Q5": {
+    "question_id": "Q5",
+    "fields": [
+      "alternative_used"
+    ],
+    "n_present": 136,
+    "n_total": 1392,
+    "evidence_strength": "strong",
+    "n_present_by_field": {
+      "alternative_used": 136
+    },
+    "filters": {
+      "is_about_service_booking": true,
+      "instahelp_exclusion_method": "text",
+      "excluded_instahelp_count": 28,
+      "excluded_not_booking_count": 1813,
+      "n_before_filters": 3233,
+      "n_after_filters": 1392
+    },
+    "bias_facts": {
+      "n": 136,
+      "rated_n": 57,
+      "one_two_star_count": 45,
+      "one_two_star_share_of_rated_pct": 78.9,
+      "one_two_star_share_of_all_pct": 33.1,
+      "star_band_counts": {
+        "1-2": 45,
+        "3": 3,
+        "4-5": 9,
+        "not_rated": 79
+      },
+      "source_type_counts": {
+        "app_store": 28,
+        "play_store": 29,
+        "reddit": 58,
+        "youtube": 21
+      }
+    },
+    "limitation": "Public posts over-represent bad experiences, and silent churners leave no trace. Treat these clusters as patterns in public text, not population estimates.",
+    "top_values": {
+      "alternative_used": [
+        {
+          "value": "local_provider",
+          "count": 70,
+          "share_of_present_pct": 51.5,
+          "evidence_strength": "moderate",
+          "quotes": [
+            {
+              "id": "b7544703387a8126",
+              "source_type": "app_store",
+              "text": "I would think twice before using this platform again!"
+            },
+            {
+              "id": "e22ad4cf60598d12",
+              "source_type": "app_store",
+              "text": "I have been using urban company for AC services since last 5 year"
+            },
+            {
+              "id": "077b3997c6ca29ac",
+              "source_type": "app_store",
+              "text": "Try any other service provider other than Urban Company"
+            }
+          ]
+        },
+        {
+          "value": "other_app",
+          "count": 51,
+          "share_of_present_pct": 37.5,
+          "evidence_strength": "moderate",
+          "quotes": [
+            {
+              "id": "9ac1e8b67c6032a8",
+              "source_type": "app_store",
+              "text": "Very Bad Product Don’t Buy"
+            },
+            {
+              "id": "07b47f8fcc3ac6cb",
+              "source_type": "app_store",
+              "text": "No point in booking these expensive slots. I use native lock pro."
+            },
+            {
+              "id": "93727309bfc8a7b5",
+              "source_type": "app_store",
+              "text": "Better options available in narket than this fraud company"
+            }
+          ]
+        },
+        {
+          "value": "diy",
+          "count": 12,
+          "share_of_present_pct": 8.8,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "0ca0ee8e5a6cbfa3",
+              "source_type": "reddit",
+              "text": "Book urbanclap or go to a parlour"
+            },
+            {
+              "id": "a1c0471901395fc9",
+              "source_type": "reddit",
+              "text": "Go to a salon for waxing or book urbanclap."
+            },
+            {
+              "id": "75a5589448974418",
+              "source_type": "reddit",
+              "text": "book urbanclap at home or go to a parlour"
+            }
+          ]
+        },
+        {
+          "value": "neighbour_family",
+          "count": 2,
+          "share_of_present_pct": 1.5,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "a6cae2f2f1eb313c",
+              "source_type": "reddit",
+              "text": "We eventually found a carpenter through a relative."
+            },
+            {
+              "id": "46be440e84bf35c3",
+              "source_type": "reddit",
+              "text": "Dont trust Urbanclap technicians blindly."
+            }
+          ]
+        },
+        {
+          "value": "whatsapp_group",
+          "count": 1,
+          "share_of_present_pct": 0.7,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "49972e24cc5dea54",
+              "source_type": "reddit",
+              "text": "I’ve tried justdial, urbanclap too, all are decent enough"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "Q6": {
+    "question_id": "Q6",
+    "fields": [
+      "rebooked",
+      "rebook_evidence",
+      "reason_rebooked_or_not"
+    ],
+    "n_present": 303,
+    "n_total": 1392,
+    "evidence_strength": "strong",
+    "n_present_by_field": {
+      "rebooked": 1392,
+      "rebook_evidence": 340,
+      "reason_rebooked_or_not": 303
+    },
+    "filters": {
+      "is_about_service_booking": true,
+      "instahelp_exclusion_method": "text",
+      "excluded_instahelp_count": 28,
+      "excluded_not_booking_count": 1813,
+      "n_before_filters": 3233,
+      "n_after_filters": 1392
+    },
+    "bias_facts": {
+      "n": 303,
+      "rated_n": 239,
+      "one_two_star_count": 206,
+      "one_two_star_share_of_rated_pct": 86.2,
+      "one_two_star_share_of_all_pct": 68.0,
+      "star_band_counts": {
+        "1-2": 206,
+        "3": 5,
+        "4-5": 28,
+        "not_rated": 64
+      },
+      "source_type_counts": {
+        "app_store": 113,
+        "play_store": 126,
+        "reddit": 26,
+        "youtube": 38
+      }
+    },
+    "limitation": "Public posts over-represent bad experiences, and silent churners leave no trace. Treat these clusters as patterns in public text, not population estimates.",
+    "top_values": {
+      "rebooked": [
+        {
+          "value": "unclear",
+          "count": 1052,
+          "share_of_present_pct": 75.6,
+          "evidence_strength": "strong",
+          "quotes": [
+            {
+              "id": "ef5f751c06964c0a",
+              "source_type": "app_store",
+              "text": "Wish they could add car wash and gardening service and also maid service."
+            },
+            {
+              "id": "029ed70a738301fa",
+              "source_type": "app_store",
+              "text": "Some time you are not sending trained maid."
+            },
+            {
+              "id": "e034b745222adbaf",
+              "source_type": "app_store",
+              "text": "It’s very dificult to make the AI understand what we needed."
+            }
+          ]
+        },
+        {
+          "value": "no",
+          "count": 276,
+          "share_of_present_pct": 19.8,
+          "evidence_strength": "strong",
+          "quotes": [
+            {
+              "id": "845a1da557335ce5",
+              "source_type": "app_store",
+              "text": "But from now I m deleting Worse customer service and prices"
+            },
+            {
+              "id": "9e237c12ecc0a95b",
+              "source_type": "app_store",
+              "text": "Would not recommend this app to anyone."
+            },
+            {
+              "id": "533d0bd736f6c767",
+              "source_type": "app_store",
+              "text": "Better not to use this"
+            }
+          ]
+        },
+        {
+          "value": "yes",
+          "count": 64,
+          "share_of_present_pct": 4.6,
+          "evidence_strength": "moderate",
+          "quotes": [
+            {
+              "id": "fa8f45ac3bb62e3a",
+              "source_type": "app_store",
+              "text": "Hv been using varied services and overall always had a pleasant experience."
+            },
+            {
+              "id": "e22ad4cf60598d12",
+              "source_type": "app_store",
+              "text": "I have been using urban company for AC services since last 5 year"
+            },
+            {
+              "id": "7ce52300902dd33a",
+              "source_type": "app_store",
+              "text": "would recommend and book her anytime again!"
+            }
+          ]
+        }
+      ],
+      "rebook_evidence": [
+        {
+          "value": "explicit_no",
+          "count": 273,
+          "share_of_present_pct": 80.3,
+          "evidence_strength": "strong",
+          "quotes": [
+            {
+              "id": "845a1da557335ce5",
+              "source_type": "app_store",
+              "text": "But from now I m deleting Worse customer service and prices"
+            },
+            {
+              "id": "9e237c12ecc0a95b",
+              "source_type": "app_store",
+              "text": "Would not recommend this app to anyone."
+            },
+            {
+              "id": "533d0bd736f6c767",
+              "source_type": "app_store",
+              "text": "Better not to use this"
+            }
+          ]
+        },
+        {
+          "value": "implied_loyal",
+          "count": 44,
+          "share_of_present_pct": 12.9,
+          "evidence_strength": "moderate",
+          "quotes": [
+            {
+              "id": "fa8f45ac3bb62e3a",
+              "source_type": "app_store",
+              "text": "Hv been using varied services and overall always had a pleasant experience."
+            },
+            {
+              "id": "e22ad4cf60598d12",
+              "source_type": "app_store",
+              "text": "I have been using urban company for AC services since last 5 year"
+            },
+            {
+              "id": "b9783d5957250116",
+              "source_type": "app_store",
+              "text": "Last 2 carpenter visits were very satisfactory and punctual ."
+            }
+          ]
+        },
+        {
+          "value": "explicit_yes",
+          "count": 20,
+          "share_of_present_pct": 5.9,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "7ce52300902dd33a",
+              "source_type": "app_store",
+              "text": "would recommend and book her anytime again!"
+            },
+            {
+              "id": "59ef116698cfdc61",
+              "source_type": "app_store",
+              "text": "Writing this review after more than 20 bookings"
+            },
+            {
+              "id": "d8eadbd5508428a8",
+              "source_type": "app_store",
+              "text": "Will always be a regular customer in future."
+            }
+          ]
+        },
+        {
+          "value": "implied_churn",
+          "count": 3,
+          "share_of_present_pct": 0.9,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "111020b469a11bca",
+              "source_type": "app_store",
+              "text": "Using Urban Clap since years but now they have really decreased the value"
+            },
+            {
+              "id": "88f20755a6eebea9",
+              "source_type": "reddit",
+              "text": "Justlife is the worst with punctuality, it's why I stopped using them. Urban Company is slightly better, but I'm following too in case theres"
+            },
+            {
+              "id": "0f8aa7f00705ecc0",
+              "source_type": "play_store",
+              "text": "dynamic platform charges is an unnecessary additional charge and thus I'll reconsider using the app henceforth.."
+            }
+          ]
+        }
+      ],
+      "reason_rebooked_or_not": [
+        {
+          "value": "very bad experience",
+          "count": 2,
+          "share_of_present_pct": 0.7,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "04133f637bbddf01",
+              "source_type": "play_store",
+              "text": "Had a very bad experience with UC."
+            },
+            {
+              "id": "ef27ab471a150160",
+              "source_type": "play_store",
+              "text": "aap logo ko agar book kar ke apna time aur paisa dono barbad karna hai to ise book kare"
+            }
+          ]
+        },
+        {
+          "value": "2 different cleaning teams have visited on two different dates both denied job",
+          "count": 1,
+          "share_of_present_pct": 0.3,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "7cb8a88c5bad009f",
+              "source_type": "app_store",
+              "text": "I’m deleting their account also"
+            }
+          ]
+        },
+        {
+          "value": "3 days warranty is over and they will not stand with customers",
+          "count": 1,
+          "share_of_present_pct": 0.3,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "7b0e0a526945f18e",
+              "source_type": "youtube",
+              "text": "Think before u trust UC team as they will not stand with customers"
+            }
+          ]
+        },
+        {
+          "value": "4din me waps khrab",
+          "count": 1,
+          "share_of_present_pct": 0.3,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "7054f4e0a79e5a2e",
+              "source_type": "youtube",
+              "text": "Sach me khrab service dete h 7500rs lekr gye h,4din me waps khrab"
+            }
+          ]
+        },
+        {
+          "value": "AC stopped working due to PCB damage and refused proper resolution",
+          "count": 1,
+          "share_of_present_pct": 0.3,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "11c2de2b86ade812",
+              "source_type": "app_store",
+              "text": "Extremely unprofessional service and poor customer support."
+            }
+          ]
+        },
+        {
+          "value": "actual problem remains unresolved",
+          "count": 1,
+          "share_of_present_pct": 0.3,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "7f31081ca4bdd655",
+              "source_type": "app_store",
+              "text": "I would not recommend this product unless Native improves its product reliability and customer service."
+            }
+          ]
+        },
+        {
+          "value": "after-sales service is equally disappointing",
+          "count": 1,
+          "share_of_present_pct": 0.3,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "968224ec88cee274",
+              "source_type": "app_store",
+              "text": "Avoid this brand and consider established companies"
+            }
+          ]
+        },
+        {
+          "value": "after-sales support",
+          "count": 1,
+          "share_of_present_pct": 0.3,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "ef2186095bfdf86c",
+              "source_type": "app_store",
+              "text": "I wouldn’t recommend buying it."
+            }
+          ]
+        },
+        {
+          "value": "After service is very very bad",
+          "count": 1,
+          "share_of_present_pct": 0.3,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "a53c206a0c829d90",
+              "source_type": "play_store",
+              "text": "After service is very very bad."
+            }
+          ]
+        },
+        {
+          "value": "Agents simply cancel in the last min and the chat bot is pathetic",
+          "count": 1,
+          "share_of_present_pct": 0.3,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "7b263f50f9376e94",
+              "source_type": "play_store",
+              "text": "Would not recommend UC."
+            }
+          ]
+        }
+      ]
+    },
+    "top_themes": {
+      "reason_rebooked_or_not": [
+        {
+          "theme": "Extremely poor service and support",
+          "cluster_ids": [
+            6
+          ],
+          "count": 60,
+          "share_of_themed_pct": 19.9,
+          "evidence_strength": "moderate",
+          "quotes": [
+            {
+              "id": "9ac1e8b67c6032a8",
+              "source_type": "app_store",
+              "text": "Very Bad Product Don’t Buy"
+            },
+            {
+              "id": "2d9946176f8271ff",
+              "source_type": "app_store",
+              "text": "Terrible operational discipline."
+            },
+            {
+              "id": "ad5c1da83d0e427c",
+              "source_type": "app_store",
+              "text": "Pathetic service..!! If you’re planning to book carpenter services, just stop right there.!"
+            }
+          ]
+        },
+        {
+          "theme": "Unprofessional conduct, service refusal and technician misconduct",
+          "cluster_ids": [
+            0
+          ],
+          "count": 28,
+          "share_of_themed_pct": 9.3,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "061b5a3dd7abf382",
+              "source_type": "app_store",
+              "text": "Avoid at all costs."
+            },
+            {
+              "id": "e0bb0548e06487fe",
+              "source_type": "app_store",
+              "text": "Pathetic , unprofessional people they have kept"
+            },
+            {
+              "id": "ec0ea7fa5ebd389c",
+              "source_type": "app_store",
+              "text": "Beyond it UC meaning less."
+            }
+          ]
+        },
+        {
+          "theme": "Last-minute booking cancellations by professionals",
+          "cluster_ids": [
+            3
+          ],
+          "count": 27,
+          "share_of_themed_pct": 9.0,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "a6d4d8c787477a96",
+              "source_type": "app_store",
+              "text": "Last 2 days beauty services cancelled twice at the last minute by them."
+            },
+            {
+              "id": "0d3d3162100260d8",
+              "source_type": "app_store",
+              "text": "cancelled the service within just 5 minutes."
+            },
+            {
+              "id": "1e7330f6b6ee02f4",
+              "source_type": "app_store",
+              "text": "Uninstalling this app"
+            }
+          ]
+        },
+        {
+          "theme": "Service non-arrival, unavailable slots and poor communication",
+          "cluster_ids": [
+            8
+          ],
+          "count": 27,
+          "share_of_themed_pct": 9.0,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "9e237c12ecc0a95b",
+              "source_type": "app_store",
+              "text": "Would not recommend this app to anyone."
+            },
+            {
+              "id": "368b1aa574ca6851",
+              "source_type": "app_store",
+              "text": "assigned help never arrives"
+            },
+            {
+              "id": "eb974ec18a8e230a",
+              "source_type": "app_store",
+              "text": "professional did not came, very frustrating experience"
+            }
+          ]
+        },
+        {
+          "theme": "Excessive and Unreasonable Service Charges",
+          "cluster_ids": [
+            12
+          ],
+          "count": 26,
+          "share_of_themed_pct": 8.6,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "845a1da557335ce5",
+              "source_type": "app_store",
+              "text": "But from now I m deleting Worse customer service and prices"
+            },
+            {
+              "id": "533d0bd736f6c767",
+              "source_type": "app_store",
+              "text": "Better not to use this"
+            },
+            {
+              "id": "7ab44a1dd6ab9feb",
+              "source_type": "app_store",
+              "text": "looks like UC is just interested in making money and not keeping their customers."
+            }
+          ]
+        },
+        {
+          "theme": "Poor customer support and general service dissatisfaction",
+          "cluster_ids": [
+            2
+          ],
+          "count": 25,
+          "share_of_themed_pct": 8.3,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "b7544703387a8126",
+              "source_type": "app_store",
+              "text": "I would think twice before using this platform again!"
+            },
+            {
+              "id": "93727309bfc8a7b5",
+              "source_type": "app_store",
+              "text": "Better options available in narket than this fraud company"
+            },
+            {
+              "id": "de88c2cd6a4b05aa",
+              "source_type": "app_store",
+              "text": "Never ever booking any service from UC absolutely disgusting and unsafe app."
+            }
+          ]
+        },
+        {
+          "theme": "Failed repairs, recurring faults and poor repair quality",
+          "cluster_ids": [
+            10
+          ],
+          "count": 22,
+          "share_of_themed_pct": 7.3,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "7f31081ca4bdd655",
+              "source_type": "app_store",
+              "text": "I would not recommend this product unless Native improves its product reliability and customer service."
+            },
+            {
+              "id": "0d2342e065533829",
+              "source_type": "app_store",
+              "text": "Would not recommend"
+            },
+            {
+              "id": "00455c7c46c9f4b8",
+              "source_type": "app_store",
+              "text": "MADE A BIG MISTAKE BUYING THEIR RO."
+            }
+          ]
+        },
+        {
+          "theme": "Excellent and professional service quality",
+          "cluster_ids": [
+            11
+          ],
+          "count": 20,
+          "share_of_themed_pct": 6.6,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "fa8f45ac3bb62e3a",
+              "source_type": "app_store",
+              "text": "Hv been using varied services and overall always had a pleasant experience."
+            },
+            {
+              "id": "e22ad4cf60598d12",
+              "source_type": "app_store",
+              "text": "I have been using urban company for AC services since last 5 year"
+            },
+            {
+              "id": "7ce52300902dd33a",
+              "source_type": "app_store",
+              "text": "would recommend and book her anytime again!"
+            }
+          ]
+        },
+        {
+          "theme": "financial loss and unprofessional behavior",
+          "cluster_ids": [
+            15
+          ],
+          "count": 20,
+          "share_of_themed_pct": 6.6,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "b33e4476037a2efe",
+              "source_type": "app_store",
+              "text": "Highly disappointed and feel scammed."
+            },
+            {
+              "id": "62049fddd845baa6",
+              "source_type": "app_store",
+              "text": "Don’t trust this brand"
+            },
+            {
+              "id": "077b3997c6ca29ac",
+              "source_type": "app_store",
+              "text": "Try any other service provider other than Urban Company"
+            }
+          ]
+        },
+        {
+          "theme": "Appliance damage and broken parts",
+          "cluster_ids": [
+            19
+          ],
+          "count": 11,
+          "share_of_themed_pct": 3.7,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "84dc9e01bf2ffa82",
+              "source_type": "app_store",
+              "text": "never use this app for any kind of AC servicing"
+            },
+            {
+              "id": "a3e7e9efc2baf597",
+              "source_type": "app_store",
+              "text": "Extremely disappointed and would not recommend."
+            },
+            {
+              "id": "11c2de2b86ade812",
+              "source_type": "app_store",
+              "text": "Extremely unprofessional service and poor customer support."
+            }
+          ]
+        }
+      ]
+    },
+    "n_unmapped_by_theme_field": {
+      "reason_rebooked_or_not": 2
+    },
+    "theme_rebook_comparison": [],
+    "all_theme_rebook_counts": [
+      {
+        "theme": "Extremely poor service and support",
+        "cluster_ids": [
+          6
+        ],
+        "rebooked_yes_or_implied_loyal_count": 5,
+        "rebooked_no_or_implied_churn_count": 54,
+        "rebooked_yes_count": 5,
+        "implied_loyal_count": 4,
+        "explicit_yes_count": 1,
+        "rebooked_no_count": 54,
+        "implied_churn_count": 0,
+        "explicit_no_count": 54,
+        "other_count": 1,
+        "loyal_share_of_group_pct": 8.3,
+        "churn_share_of_group_pct": 90.0,
+        "eligible_for_comparison": false
+      },
+      {
+        "theme": "Unprofessional conduct, service refusal and technician misconduct",
+        "cluster_ids": [
+          0
+        ],
+        "rebooked_yes_or_implied_loyal_count": 1,
+        "rebooked_no_or_implied_churn_count": 27,
+        "rebooked_yes_count": 1,
+        "implied_loyal_count": 0,
+        "explicit_yes_count": 1,
+        "rebooked_no_count": 27,
+        "implied_churn_count": 0,
+        "explicit_no_count": 27,
+        "other_count": 0,
+        "loyal_share_of_group_pct": 3.6,
+        "churn_share_of_group_pct": 96.4,
+        "eligible_for_comparison": false
+      },
+      {
+        "theme": "Last-minute booking cancellations by professionals",
+        "cluster_ids": [
+          3
+        ],
+        "rebooked_yes_or_implied_loyal_count": 0,
+        "rebooked_no_or_implied_churn_count": 27,
+        "rebooked_yes_count": 0,
+        "implied_loyal_count": 0,
+        "explicit_yes_count": 0,
+        "rebooked_no_count": 27,
+        "implied_churn_count": 0,
+        "explicit_no_count": 27,
+        "other_count": 0,
+        "loyal_share_of_group_pct": 0.0,
+        "churn_share_of_group_pct": 100.0,
+        "eligible_for_comparison": false
+      },
+      {
+        "theme": "Excessive and Unreasonable Service Charges",
+        "cluster_ids": [
+          12
+        ],
+        "rebooked_yes_or_implied_loyal_count": 2,
+        "rebooked_no_or_implied_churn_count": 24,
+        "rebooked_yes_count": 2,
+        "implied_loyal_count": 1,
+        "explicit_yes_count": 1,
+        "rebooked_no_count": 24,
+        "implied_churn_count": 1,
+        "explicit_no_count": 23,
+        "other_count": 0,
+        "loyal_share_of_group_pct": 7.7,
+        "churn_share_of_group_pct": 92.3,
+        "eligible_for_comparison": false
+      },
+      {
+        "theme": "Service non-arrival, unavailable slots and poor communication",
+        "cluster_ids": [
+          8
+        ],
+        "rebooked_yes_or_implied_loyal_count": 1,
+        "rebooked_no_or_implied_churn_count": 24,
+        "rebooked_yes_count": 1,
+        "implied_loyal_count": 0,
+        "explicit_yes_count": 1,
+        "rebooked_no_count": 24,
+        "implied_churn_count": 0,
+        "explicit_no_count": 24,
+        "other_count": 2,
+        "loyal_share_of_group_pct": 3.7,
+        "churn_share_of_group_pct": 88.9,
+        "eligible_for_comparison": false
+      },
+      {
+        "theme": "Poor customer support and general service dissatisfaction",
+        "cluster_ids": [
+          2
+        ],
+        "rebooked_yes_or_implied_loyal_count": 1,
+        "rebooked_no_or_implied_churn_count": 24,
+        "rebooked_yes_count": 1,
+        "implied_loyal_count": 0,
+        "explicit_yes_count": 1,
+        "rebooked_no_count": 24,
+        "implied_churn_count": 1,
+        "explicit_no_count": 23,
+        "other_count": 0,
+        "loyal_share_of_group_pct": 4.0,
+        "churn_share_of_group_pct": 96.0,
+        "eligible_for_comparison": false
+      },
+      {
+        "theme": "Failed repairs, recurring faults and poor repair quality",
+        "cluster_ids": [
+          10
+        ],
+        "rebooked_yes_or_implied_loyal_count": 2,
+        "rebooked_no_or_implied_churn_count": 20,
+        "rebooked_yes_count": 2,
+        "implied_loyal_count": 0,
+        "explicit_yes_count": 2,
+        "rebooked_no_count": 20,
+        "implied_churn_count": 0,
+        "explicit_no_count": 20,
+        "other_count": 0,
+        "loyal_share_of_group_pct": 9.1,
+        "churn_share_of_group_pct": 90.9,
+        "eligible_for_comparison": false
+      },
+      {
+        "theme": "Excellent and professional service quality",
+        "cluster_ids": [
+          11
+        ],
+        "rebooked_yes_or_implied_loyal_count": 20,
+        "rebooked_no_or_implied_churn_count": 0,
+        "rebooked_yes_count": 20,
+        "implied_loyal_count": 14,
+        "explicit_yes_count": 6,
+        "rebooked_no_count": 0,
+        "implied_churn_count": 0,
+        "explicit_no_count": 0,
+        "other_count": 0,
+        "loyal_share_of_group_pct": 100.0,
+        "churn_share_of_group_pct": 0.0,
+        "eligible_for_comparison": false
+      },
+      {
+        "theme": "financial loss and unprofessional behavior",
+        "cluster_ids": [
+          15
+        ],
+        "rebooked_yes_or_implied_loyal_count": 1,
+        "rebooked_no_or_implied_churn_count": 19,
+        "rebooked_yes_count": 1,
+        "implied_loyal_count": 0,
+        "explicit_yes_count": 1,
+        "rebooked_no_count": 19,
+        "implied_churn_count": 0,
+        "explicit_no_count": 19,
+        "other_count": 0,
+        "loyal_share_of_group_pct": 5.0,
+        "churn_share_of_group_pct": 95.0,
+        "eligible_for_comparison": false
+      },
+      {
+        "theme": "Appliance damage and broken parts",
+        "cluster_ids": [
+          19
+        ],
+        "rebooked_yes_or_implied_loyal_count": 0,
+        "rebooked_no_or_implied_churn_count": 11,
+        "rebooked_yes_count": 0,
+        "implied_loyal_count": 0,
+        "explicit_yes_count": 0,
+        "rebooked_no_count": 11,
+        "implied_churn_count": 0,
+        "explicit_no_count": 11,
+        "other_count": 0,
+        "loyal_share_of_group_pct": 0.0,
+        "churn_share_of_group_pct": 100.0,
+        "eligible_for_comparison": false
+      },
+      {
+        "theme": "Poor service quality and damages",
+        "cluster_ids": [
+          20
+        ],
+        "rebooked_yes_or_implied_loyal_count": 0,
+        "rebooked_no_or_implied_churn_count": 9,
+        "rebooked_yes_count": 0,
+        "implied_loyal_count": 0,
+        "explicit_yes_count": 0,
+        "rebooked_no_count": 9,
+        "implied_churn_count": 0,
+        "explicit_no_count": 9,
+        "other_count": 0,
+        "loyal_share_of_group_pct": 0.0,
+        "churn_share_of_group_pct": 100.0,
+        "eligible_for_comparison": false
+      },
+      {
+        "theme": "Service cancellations and ineffective treatments",
+        "cluster_ids": [
+          23
+        ],
+        "rebooked_yes_or_implied_loyal_count": 1,
+        "rebooked_no_or_implied_churn_count": 6,
+        "rebooked_yes_count": 1,
+        "implied_loyal_count": 1,
+        "explicit_yes_count": 0,
+        "rebooked_no_count": 6,
+        "implied_churn_count": 0,
+        "explicit_no_count": 6,
+        "other_count": 0,
+        "loyal_share_of_group_pct": 14.3,
+        "churn_share_of_group_pct": 85.7,
+        "eligible_for_comparison": false
+      },
+      {
+        "theme": "Frequent rescheduling and installation delays",
+        "cluster_ids": [
+          24
+        ],
+        "rebooked_yes_or_implied_loyal_count": 1,
+        "rebooked_no_or_implied_churn_count": 5,
+        "rebooked_yes_count": 1,
+        "implied_loyal_count": 0,
+        "explicit_yes_count": 1,
+        "rebooked_no_count": 5,
+        "implied_churn_count": 0,
+        "explicit_no_count": 5,
+        "other_count": 1,
+        "loyal_share_of_group_pct": 14.3,
+        "churn_share_of_group_pct": 71.4,
+        "eligible_for_comparison": false
+      },
+      {
+        "theme": "App usability and service satisfaction",
+        "cluster_ids": [
+          22
+        ],
+        "rebooked_yes_or_implied_loyal_count": 3,
+        "rebooked_no_or_implied_churn_count": 1,
+        "rebooked_yes_count": 3,
+        "implied_loyal_count": 3,
+        "explicit_yes_count": 0,
+        "rebooked_no_count": 1,
+        "implied_churn_count": 0,
+        "explicit_no_count": 1,
+        "other_count": 0,
+        "loyal_share_of_group_pct": 75.0,
+        "churn_share_of_group_pct": 25.0,
+        "eligible_for_comparison": false
+      },
+      {
+        "theme": "App options and technician availability",
+        "cluster_ids": [
+          18
+        ],
+        "rebooked_yes_or_implied_loyal_count": 0,
+        "rebooked_no_or_implied_churn_count": 3,
+        "rebooked_yes_count": 0,
+        "implied_loyal_count": 0,
+        "explicit_yes_count": 0,
+        "rebooked_no_count": 3,
+        "implied_churn_count": 0,
+        "explicit_no_count": 3,
+        "other_count": 0,
+        "loyal_share_of_group_pct": 0.0,
+        "churn_share_of_group_pct": 100.0,
+        "eligible_for_comparison": false
+      },
+      {
+        "theme": "Short service warranty duration",
+        "cluster_ids": [
+          25
+        ],
+        "rebooked_yes_or_implied_loyal_count": 0,
+        "rebooked_no_or_implied_churn_count": 3,
+        "rebooked_yes_count": 0,
+        "implied_loyal_count": 0,
+        "explicit_yes_count": 0,
+        "rebooked_no_count": 3,
+        "implied_churn_count": 0,
+        "explicit_no_count": 3,
+        "other_count": 0,
+        "loyal_share_of_group_pct": 0.0,
+        "churn_share_of_group_pct": 100.0,
+        "eligible_for_comparison": false
+      },
+      {
+        "theme": "Poor App And Local Parts Used",
+        "cluster_ids": [
+          21
+        ],
+        "rebooked_yes_or_implied_loyal_count": 0,
+        "rebooked_no_or_implied_churn_count": 2,
+        "rebooked_yes_count": 0,
+        "implied_loyal_count": 0,
+        "explicit_yes_count": 0,
+        "rebooked_no_count": 2,
+        "implied_churn_count": 0,
+        "explicit_no_count": 2,
+        "other_count": 0,
+        "loyal_share_of_group_pct": 0.0,
+        "churn_share_of_group_pct": 100.0,
+        "eligible_for_comparison": false
+      }
+    ],
+    "comparison_threshold_n_per_group": 15
+  },
+  "Q7": {
+    "question_id": "Q7",
+    "fields": [
+      "category",
+      "city",
+      "household_type",
+      "discovery_channel"
+    ],
+    "n_present": 1392,
+    "n_total": 1392,
+    "evidence_strength": "strong",
+    "n_present_by_field": {
+      "category": 1392,
+      "city": 142,
+      "household_type": 44,
+      "discovery_channel": 7
+    },
+    "filters": {
+      "is_about_service_booking": true,
+      "instahelp_exclusion_method": "text",
+      "excluded_instahelp_count": 28,
+      "excluded_not_booking_count": 1813,
+      "n_before_filters": 3233,
+      "n_after_filters": 1392
+    },
+    "bias_facts": {
+      "n": 1392,
+      "rated_n": 793,
+      "one_two_star_count": 424,
+      "one_two_star_share_of_rated_pct": 53.5,
+      "one_two_star_share_of_all_pct": 30.5,
+      "star_band_counts": {
+        "1-2": 424,
+        "3": 42,
+        "4-5": 327,
+        "not_rated": 599
+      },
+      "source_type_counts": {
+        "app_store": 310,
+        "play_store": 483,
+        "reddit": 165,
+        "youtube": 434
+      }
+    },
+    "limitation": "Public posts over-represent bad experiences, and silent churners leave no trace. Treat these clusters as patterns in public text, not population estimates.",
+    "top_values": {
+      "category": [
+        {
+          "value": "unknown",
+          "count": 585,
+          "share_of_present_pct": 42.0,
+          "evidence_strength": "strong",
+          "quotes": [
+            {
+              "id": "845a1da557335ce5",
+              "source_type": "app_store",
+              "text": "But from now I m deleting Worse customer service and prices"
+            },
+            {
+              "id": "9e237c12ecc0a95b",
+              "source_type": "app_store",
+              "text": "Would not recommend this app to anyone."
+            },
+            {
+              "id": "533d0bd736f6c767",
+              "source_type": "app_store",
+              "text": "Better not to use this"
+            }
+          ]
+        },
+        {
+          "value": "deep_clean",
+          "count": 205,
+          "share_of_present_pct": 14.7,
+          "evidence_strength": "strong",
+          "quotes": [
+            {
+              "id": "cdd3df3dc4c409bb",
+              "source_type": "app_store",
+              "text": "it has become very easy for us to book services"
+            },
+            {
+              "id": "49773ec1fded07e9",
+              "source_type": "app_store",
+              "text": "The cleaning person spilled over excess cleaning acid over the bathroom tiles and damaged tiles."
+            },
+            {
+              "id": "446c1cfb9c0c3357",
+              "source_type": "app_store",
+              "text": "I highly recommend urban clap for deep cleaning"
+            }
+          ]
+        },
+        {
+          "value": "appliance_repair",
+          "count": 149,
+          "share_of_present_pct": 10.7,
+          "evidence_strength": "strong",
+          "quotes": [
+            {
+              "id": "b7544703387a8126",
+              "source_type": "app_store",
+              "text": "I would think twice before using this platform again!"
+            },
+            {
+              "id": "b33e4476037a2efe",
+              "source_type": "app_store",
+              "text": "Highly disappointed and feel scammed."
+            },
+            {
+              "id": "7f31081ca4bdd655",
+              "source_type": "app_store",
+              "text": "I would not recommend this product unless Native improves its product reliability and customer service."
+            }
+          ]
+        },
+        {
+          "value": "other",
+          "count": 106,
+          "share_of_present_pct": 7.6,
+          "evidence_strength": "strong",
+          "quotes": [
+            {
+              "id": "ef5f751c06964c0a",
+              "source_type": "app_store",
+              "text": "Wish they could add car wash and gardening service and also maid service."
+            },
+            {
+              "id": "029ed70a738301fa",
+              "source_type": "app_store",
+              "text": "Some time you are not sending trained maid."
+            },
+            {
+              "id": "f08248676f1a6b62",
+              "source_type": "app_store",
+              "text": "Pricing of some items like squeaky/ wobbly chair repair is misleading."
+            }
+          ]
+        },
+        {
+          "value": "ac_service",
+          "count": 99,
+          "share_of_present_pct": 7.1,
+          "evidence_strength": "moderate",
+          "quotes": [
+            {
+              "id": "e22ad4cf60598d12",
+              "source_type": "app_store",
+              "text": "I have been using urban company for AC services since last 5 year"
+            },
+            {
+              "id": "a1be54ca7f4aceff",
+              "source_type": "app_store",
+              "text": "We are UC customers since many years now."
+            },
+            {
+              "id": "84dc9e01bf2ffa82",
+              "source_type": "app_store",
+              "text": "never use this app for any kind of AC servicing"
+            }
+          ]
+        },
+        {
+          "value": "salon",
+          "count": 96,
+          "share_of_present_pct": 6.9,
+          "evidence_strength": "moderate",
+          "quotes": [
+            {
+              "id": "66ed0f85bf36880b",
+              "source_type": "app_store",
+              "text": "company should include butt waxing in full body wax"
+            },
+            {
+              "id": "028cbc1ffaa53078",
+              "source_type": "app_store",
+              "text": "it was the best decision"
+            },
+            {
+              "id": "6815be47a41d6e6f",
+              "source_type": "app_store",
+              "text": "make seperate option for O3 and kenpeki"
+            }
+          ]
+        },
+        {
+          "value": "plumbing",
+          "count": 68,
+          "share_of_present_pct": 4.9,
+          "evidence_strength": "moderate",
+          "quotes": [
+            {
+              "id": "e69a3e36876c8b04",
+              "source_type": "app_store",
+              "text": "No-where does it specify that this service is not available for internal water pipes."
+            },
+            {
+              "id": "56e53474b11dfdae",
+              "source_type": "app_store",
+              "text": "I would not recommend Urban Company to anyone."
+            },
+            {
+              "id": "ee5a3ec8a9adb189",
+              "source_type": "play_store",
+              "text": "No fix done. Waste of money."
+            }
+          ]
+        },
+        {
+          "value": "electrical",
+          "count": 40,
+          "share_of_present_pct": 2.9,
+          "evidence_strength": "moderate",
+          "quotes": [
+            {
+              "id": "8400806da29e4d98",
+              "source_type": "app_store",
+              "text": "service was poor. While connecting his equipment to my power box, he damaged my charger"
+            },
+            {
+              "id": "2473e45bdfa7e855",
+              "source_type": "app_store",
+              "text": "The electrician and plumber comes and says the next booking is there in 30 mins and leaves."
+            },
+            {
+              "id": "0f9a11cc885ed203",
+              "source_type": "app_store",
+              "text": "I am so done w you guys."
+            }
+          ]
+        },
+        {
+          "value": "pest_control",
+          "count": 36,
+          "share_of_present_pct": 2.6,
+          "evidence_strength": "moderate",
+          "quotes": [
+            {
+              "id": "ffe6149cb7dc1350",
+              "source_type": "app_store",
+              "text": "Be very cautious before booking pest control through Urban Company."
+            },
+            {
+              "id": "8192b74c2495bc48",
+              "source_type": "app_store",
+              "text": "keeps on getting re-scheduled on the day of service"
+            },
+            {
+              "id": "66dad7d50b2c75c0",
+              "source_type": "play_store",
+              "text": "didn't show up helpline number no way to reach urban company"
+            }
+          ]
+        },
+        {
+          "value": "painting",
+          "count": 8,
+          "share_of_present_pct": 0.6,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "c70b35e2f68725c2",
+              "source_type": "play_store",
+              "text": "Do NOT go for expensive painting or waterproofing service."
+            },
+            {
+              "id": "ee49c759e08b56eb",
+              "source_type": "play_store",
+              "text": "very unreliable, booked for a painting service."
+            },
+            {
+              "id": "a53c206a0c829d90",
+              "source_type": "play_store",
+              "text": "After service is very very bad."
+            }
+          ]
+        }
+      ],
+      "city": [
+        {
+          "value": "Bengaluru",
+          "count": 15,
+          "share_of_present_pct": 10.6,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "f3709027e527cfb3",
+              "source_type": "play_store",
+              "text": "bhai bilkul bekar hai lootalte hai"
+            },
+            {
+              "id": "8095b8c97e6b60b4",
+              "source_type": "reddit",
+              "text": "I also have urban company receipts as well"
+            },
+            {
+              "id": "e50cadf6222dd183",
+              "source_type": "reddit",
+              "text": "Once a month Urban Company. This has been my saviour"
+            }
+          ]
+        },
+        {
+          "value": "Delhi",
+          "count": 12,
+          "share_of_present_pct": 8.5,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "b14e289f8128e7ed",
+              "source_type": "reddit",
+              "text": "Urban Company services are a scam here."
+            },
+            {
+              "id": "79596c5115088a94",
+              "source_type": "reddit",
+              "text": "not tried urban company yet do they have good stylist?"
+            },
+            {
+              "id": "9834bb03cf106b71",
+              "source_type": "reddit",
+              "text": "Need a reliable AC technician who doesn't charge you unnecessarily"
+            }
+          ]
+        },
+        {
+          "value": "Mumbai",
+          "count": 10,
+          "share_of_present_pct": 7.0,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "c53996bd60987ecc",
+              "source_type": "play_store",
+              "text": "many helps assigned refuse to work in chawl"
+            },
+            {
+              "id": "7ca7f33d0b5e1175",
+              "source_type": "reddit",
+              "text": "NATIVE by urban company brand nok ."
+            },
+            {
+              "id": "b3d3bf8fd9784236",
+              "source_type": "reddit",
+              "text": "Urban Company) show as non-serviceable here"
+            }
+          ]
+        },
+        {
+          "value": "Chennai",
+          "count": 7,
+          "share_of_present_pct": 4.9,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "d730d23891bf622a",
+              "source_type": "reddit",
+              "text": "Urban Company for massage at home."
+            },
+            {
+              "id": "3e089060eb3a8aaf",
+              "source_type": "reddit",
+              "text": "i have urban company cleaning services over , atleast 3-4 times a year"
+            },
+            {
+              "id": "d1490f0489f5bd8e",
+              "source_type": "reddit",
+              "text": "An Urban Company electrician who came to fix the MCB suspects a wiring issue."
+            }
+          ]
+        },
+        {
+          "value": "Hyderabad",
+          "count": 6,
+          "share_of_present_pct": 4.2,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "56b688760cb6c5d6",
+              "source_type": "reddit",
+              "text": "I had to use 3 different carpenters from Urban Company to fix one problem."
+            },
+            {
+              "id": "c70a6a1deb300972",
+              "source_type": "reddit",
+              "text": "I've tried Urban Company before, but unfortunately haven't had a very good experience with them."
+            },
+            {
+              "id": "5c0c7bc5bfd53546",
+              "source_type": "reddit",
+              "text": "Soo i recently booked urban company for room cleaning"
+            }
+          ]
+        },
+        {
+          "value": "Kolkata",
+          "count": 6,
+          "share_of_present_pct": 4.2,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "ef263f1da585c87e",
+              "source_type": "reddit",
+              "text": "They brought vaccum pump last year, when we had to refill gas."
+            },
+            {
+              "id": "13f4f4a14a9c1116",
+              "source_type": "reddit",
+              "text": "Hire deep cleaning from urbanclap"
+            },
+            {
+              "id": "46be440e84bf35c3",
+              "source_type": "reddit",
+              "text": "Dont trust Urbanclap technicians blindly."
+            }
+          ]
+        },
+        {
+          "value": "Ahmedabad",
+          "count": 5,
+          "share_of_present_pct": 3.5,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "d76f46723d80e45c",
+              "source_type": "play_store",
+              "text": "free installation is still pending."
+            },
+            {
+              "id": "cc0c285ba6fb10b5",
+              "source_type": "reddit",
+              "text": "Urban Company AC repair issue in Ahmedabad"
+            },
+            {
+              "id": "c99f71e844037d66",
+              "source_type": "reddit",
+              "text": "You could book a home service option on Urbanclap"
+            }
+          ]
+        },
+        {
+          "value": "Delhi NCR",
+          "count": 5,
+          "share_of_present_pct": 3.5,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "e7bdb64e4de2e7f5",
+              "source_type": "play_store",
+              "text": "so no one should trust on their warranty given by Urban company."
+            },
+            {
+              "id": "3c9a85b2a4c90a61",
+              "source_type": "reddit",
+              "text": "Their app is configured to never show output TDS above 500."
+            },
+            {
+              "id": "90319487461f140a",
+              "source_type": "reddit",
+              "text": "Should I book Urban Company or something similar for a full pest-control inspection"
+            }
+          ]
+        },
+        {
+          "value": "Pune",
+          "count": 5,
+          "share_of_present_pct": 3.5,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "03ca753cb19924db",
+              "source_type": "app_store",
+              "text": "i will never give a fake review or some dishonest review for anyone"
+            },
+            {
+              "id": "19946ab2a6705e4a",
+              "source_type": "reddit",
+              "text": "Get pest control from urban company TWICE"
+            },
+            {
+              "id": "5f7d9781f053502b",
+              "source_type": "reddit",
+              "text": "The level of honesty and ethics in some people is depressing."
+            }
+          ]
+        },
+        {
+          "value": "Gurgaon",
+          "count": 4,
+          "share_of_present_pct": 2.8,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "a3ce050f75f88ebb",
+              "source_type": "reddit",
+              "text": "don’t suggest urbanclap, have pretty bad experience"
+            },
+            {
+              "id": "cba06800dbcabe3b",
+              "source_type": "reddit",
+              "text": "cannot get any help at all"
+            },
+            {
+              "id": "a151b56288c22238",
+              "source_type": "reddit",
+              "text": "No partner available"
+            }
+          ]
+        }
+      ],
+      "household_type": [
+        {
+          "value": "family",
+          "count": 17,
+          "share_of_present_pct": 38.6,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "a1be54ca7f4aceff",
+              "source_type": "app_store",
+              "text": "We are UC customers since many years now."
+            },
+            {
+              "id": "a53b8e0351c6facf",
+              "source_type": "play_store",
+              "text": "One of the worst app designs when booking for someone else."
+            },
+            {
+              "id": "387514b71275fc31",
+              "source_type": "play_store",
+              "text": "third class service"
+            }
+          ]
+        },
+        {
+          "value": "tenant",
+          "count": 17,
+          "share_of_present_pct": 38.6,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "0ac4a8494ecff05f",
+              "source_type": "app_store",
+              "text": "No one showed up. And there was no replacement"
+            },
+            {
+              "id": "762003654f5c24f0",
+              "source_type": "play_store",
+              "text": "I'm trying to book a bathroom clean service since before Diwali."
+            },
+            {
+              "id": "d1490f0489f5bd8e",
+              "source_type": "reddit",
+              "text": "An Urban Company electrician who came to fix the MCB suspects a wiring issue."
+            }
+          ]
+        },
+        {
+          "value": "elderly_household",
+          "count": 4,
+          "share_of_present_pct": 9.1,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "e91ee09501ea085e",
+              "source_type": "play_store",
+              "text": "Most convenient for those who can't go to the saloon"
+            },
+            {
+              "id": "228f2c4668c90a55",
+              "source_type": "reddit",
+              "text": "appliance has suffered a complete breakdown"
+            },
+            {
+              "id": "566ef24e558f0f19",
+              "source_type": "youtube",
+              "text": "Elderly people ke liye care taker provide kerte h?"
+            }
+          ]
+        },
+        {
+          "value": "couple",
+          "count": 3,
+          "share_of_present_pct": 6.8,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "ef5f751c06964c0a",
+              "source_type": "app_store",
+              "text": "Wish they could add car wash and gardening service and also maid service."
+            },
+            {
+              "id": "c03e318e1015f17a",
+              "source_type": "play_store",
+              "text": "The massage was truly relaxing"
+            },
+            {
+              "id": "293ea2c01237b367",
+              "source_type": "reddit",
+              "text": "after a while they get repeat bookings to my home so it's easily handled"
+            }
+          ]
+        },
+        {
+          "value": "owner",
+          "count": 2,
+          "share_of_present_pct": 4.5,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "39403d7980f09272",
+              "source_type": "reddit",
+              "text": "I deducted around 22k based on urbanclap charges for cleaning and painting."
+            },
+            {
+              "id": "a0b7d7bcba323fb8",
+              "source_type": "youtube",
+              "text": "make sure that the home I bought truly is move in condition"
+            }
+          ]
+        },
+        {
+          "value": "living_alone",
+          "count": 1,
+          "share_of_present_pct": 2.3,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "c52fa63bdfc09836",
+              "source_type": "reddit",
+              "text": "they've shut down their cook service"
+            }
+          ]
+        }
+      ],
+      "discovery_channel": [
+        {
+          "value": "social_media",
+          "count": 4,
+          "share_of_present_pct": 57.1,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "7386a4f7e7aeb2cd",
+              "source_type": "reddit",
+              "text": "I will be leaving these reviews everywhere and will be pursuing action against them."
+            },
+            {
+              "id": "4dc4878e63d43b03",
+              "source_type": "reddit",
+              "text": "It has turned out to be the worst purchase I have ever made."
+            },
+            {
+              "id": "db9bcec4c0b5f614",
+              "source_type": "youtube",
+              "text": "I trusted this one last week because of you and it's awesome."
+            }
+          ]
+        },
+        {
+          "value": "ad",
+          "count": 2,
+          "share_of_present_pct": 28.6,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "968224ec88cee274",
+              "source_type": "app_store",
+              "text": "Avoid this brand and consider established companies"
+            },
+            {
+              "id": "4e009d6772ffbeed",
+              "source_type": "app_store",
+              "text": "No professional helper is available."
+            }
+          ]
+        },
+        {
+          "value": "friend_family",
+          "count": 1,
+          "share_of_present_pct": 14.3,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "a6cae2f2f1eb313c",
+              "source_type": "reddit",
+              "text": "We eventually found a carpenter through a relative."
+            }
+          ]
+        }
+      ]
+    },
+    "segment_tables": {
+      "category": [
+        {
+          "segment": "unknown",
+          "n": 585,
+          "share_of_n_total_pct": 42.0,
+          "evidence_strength": "strong",
+          "status": "sufficient public data",
+          "bias_facts": {
+            "n": 585,
+            "rated_n": 476,
+            "one_two_star_count": 217,
+            "one_two_star_share_of_rated_pct": 45.6,
+            "one_two_star_share_of_all_pct": 37.1,
+            "star_band_counts": {
+              "1-2": 217,
+              "3": 30,
+              "4-5": 229,
+              "not_rated": 109
+            },
+            "source_type_counts": {
+              "app_store": 184,
+              "play_store": 292,
+              "reddit": 13,
+              "youtube": 96
+            }
+          }
+        },
+        {
+          "segment": "deep_clean",
+          "n": 205,
+          "share_of_n_total_pct": 14.7,
+          "evidence_strength": "strong",
+          "status": "sufficient public data",
+          "bias_facts": {
+            "n": 205,
+            "rated_n": 73,
+            "one_two_star_count": 39,
+            "one_two_star_share_of_rated_pct": 53.4,
+            "one_two_star_share_of_all_pct": 19.0,
+            "star_band_counts": {
+              "1-2": 39,
+              "3": 2,
+              "4-5": 32,
+              "not_rated": 132
+            },
+            "source_type_counts": {
+              "app_store": 28,
+              "play_store": 45,
+              "reddit": 38,
+              "youtube": 94
+            }
+          }
+        },
+        {
+          "segment": "appliance_repair",
+          "n": 149,
+          "share_of_n_total_pct": 10.7,
+          "evidence_strength": "strong",
+          "status": "sufficient public data",
+          "bias_facts": {
+            "n": 149,
+            "rated_n": 98,
+            "one_two_star_count": 80,
+            "one_two_star_share_of_rated_pct": 81.6,
+            "one_two_star_share_of_all_pct": 53.7,
+            "star_band_counts": {
+              "1-2": 80,
+              "3": 2,
+              "4-5": 16,
+              "not_rated": 51
+            },
+            "source_type_counts": {
+              "app_store": 33,
+              "play_store": 65,
+              "reddit": 25,
+              "youtube": 26
+            }
+          }
+        },
+        {
+          "segment": "other",
+          "n": 106,
+          "share_of_n_total_pct": 7.6,
+          "evidence_strength": "strong",
+          "status": "sufficient public data",
+          "bias_facts": {
+            "n": 106,
+            "rated_n": 56,
+            "one_two_star_count": 33,
+            "one_two_star_share_of_rated_pct": 58.9,
+            "one_two_star_share_of_all_pct": 31.1,
+            "star_band_counts": {
+              "1-2": 33,
+              "3": 5,
+              "4-5": 18,
+              "not_rated": 50
+            },
+            "source_type_counts": {
+              "app_store": 27,
+              "play_store": 29,
+              "reddit": 13,
+              "youtube": 37
+            }
+          }
+        },
+        {
+          "segment": "ac_service",
+          "n": 99,
+          "share_of_n_total_pct": 7.1,
+          "evidence_strength": "moderate",
+          "status": "sufficient public data",
+          "bias_facts": {
+            "n": 99,
+            "rated_n": 11,
+            "one_two_star_count": 9,
+            "one_two_star_share_of_rated_pct": 81.8,
+            "one_two_star_share_of_all_pct": 9.1,
+            "star_band_counts": {
+              "1-2": 9,
+              "3": 0,
+              "4-5": 2,
+              "not_rated": 88
+            },
+            "source_type_counts": {
+              "app_store": 8,
+              "play_store": 3,
+              "reddit": 13,
+              "youtube": 75
+            }
+          }
+        },
+        {
+          "segment": "salon",
+          "n": 96,
+          "share_of_n_total_pct": 6.9,
+          "evidence_strength": "moderate",
+          "status": "sufficient public data",
+          "bias_facts": {
+            "n": 96,
+            "rated_n": 49,
+            "one_two_star_count": 23,
+            "one_two_star_share_of_rated_pct": 46.9,
+            "one_two_star_share_of_all_pct": 24.0,
+            "star_band_counts": {
+              "1-2": 23,
+              "3": 1,
+              "4-5": 25,
+              "not_rated": 47
+            },
+            "source_type_counts": {
+              "app_store": 23,
+              "play_store": 26,
+              "reddit": 45,
+              "youtube": 2
+            }
+          }
+        },
+        {
+          "segment": "plumbing",
+          "n": 68,
+          "share_of_n_total_pct": 4.9,
+          "evidence_strength": "moderate",
+          "status": "sufficient public data",
+          "bias_facts": {
+            "n": 68,
+            "rated_n": 12,
+            "one_two_star_count": 9,
+            "one_two_star_share_of_rated_pct": 75.0,
+            "one_two_star_share_of_all_pct": 13.2,
+            "star_band_counts": {
+              "1-2": 9,
+              "3": 0,
+              "4-5": 3,
+              "not_rated": 56
+            },
+            "source_type_counts": {
+              "app_store": 2,
+              "play_store": 10,
+              "reddit": 2,
+              "youtube": 54
+            }
+          }
+        },
+        {
+          "segment": "electrical",
+          "n": 40,
+          "share_of_n_total_pct": 2.9,
+          "evidence_strength": "moderate",
+          "status": "sufficient public data",
+          "bias_facts": {
+            "n": 40,
+            "rated_n": 10,
+            "one_two_star_count": 7,
+            "one_two_star_share_of_rated_pct": 70.0,
+            "one_two_star_share_of_all_pct": 17.5,
+            "star_band_counts": {
+              "1-2": 7,
+              "3": 1,
+              "4-5": 2,
+              "not_rated": 30
+            },
+            "source_type_counts": {
+              "app_store": 3,
+              "play_store": 7,
+              "reddit": 6,
+              "youtube": 24
+            }
+          }
+        },
+        {
+          "segment": "pest_control",
+          "n": 36,
+          "share_of_n_total_pct": 2.6,
+          "evidence_strength": "moderate",
+          "status": "sufficient public data",
+          "bias_facts": {
+            "n": 36,
+            "rated_n": 5,
+            "one_two_star_count": 4,
+            "one_two_star_share_of_rated_pct": 80.0,
+            "one_two_star_share_of_all_pct": 11.1,
+            "star_band_counts": {
+              "1-2": 4,
+              "3": 1,
+              "4-5": 0,
+              "not_rated": 31
+            },
+            "source_type_counts": {
+              "app_store": 2,
+              "play_store": 3,
+              "reddit": 6,
+              "youtube": 25
+            }
+          }
+        },
+        {
+          "segment": "painting",
+          "n": 8,
+          "share_of_n_total_pct": 0.6,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 8,
+            "rated_n": 3,
+            "one_two_star_count": 3,
+            "one_two_star_share_of_rated_pct": 100.0,
+            "one_two_star_share_of_all_pct": 37.5,
+            "star_band_counts": {
+              "1-2": 3,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 5
+            },
+            "source_type_counts": {
+              "play_store": 3,
+              "reddit": 4,
+              "youtube": 1
+            }
+          }
+        }
+      ],
+      "city": [
+        {
+          "segment": "not_mentioned",
+          "n": 1250,
+          "share_of_n_total_pct": 89.8,
+          "evidence_strength": "strong",
+          "status": "sufficient public data",
+          "bias_facts": {
+            "n": 1250,
+            "rated_n": 782,
+            "one_two_star_count": 416,
+            "one_two_star_share_of_rated_pct": 53.2,
+            "one_two_star_share_of_all_pct": 33.3,
+            "star_band_counts": {
+              "1-2": 416,
+              "3": 42,
+              "4-5": 324,
+              "not_rated": 468
+            },
+            "source_type_counts": {
+              "app_store": 306,
+              "play_store": 476,
+              "reddit": 87,
+              "youtube": 381
+            }
+          }
+        },
+        {
+          "segment": "Bengaluru",
+          "n": 15,
+          "share_of_n_total_pct": 1.1,
+          "evidence_strength": "thin",
+          "status": "sufficient public data",
+          "bias_facts": {
+            "n": 15,
+            "rated_n": 1,
+            "one_two_star_count": 1,
+            "one_two_star_share_of_rated_pct": 100.0,
+            "one_two_star_share_of_all_pct": 6.7,
+            "star_band_counts": {
+              "1-2": 1,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 14
+            },
+            "source_type_counts": {
+              "play_store": 1,
+              "reddit": 13,
+              "youtube": 1
+            }
+          }
+        },
+        {
+          "segment": "Delhi",
+          "n": 12,
+          "share_of_n_total_pct": 0.9,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 12,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 12
+            },
+            "source_type_counts": {
+              "reddit": 3,
+              "youtube": 9
+            }
+          }
+        },
+        {
+          "segment": "Mumbai",
+          "n": 10,
+          "share_of_n_total_pct": 0.7,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 10,
+            "rated_n": 1,
+            "one_two_star_count": 1,
+            "one_two_star_share_of_rated_pct": 100.0,
+            "one_two_star_share_of_all_pct": 10.0,
+            "star_band_counts": {
+              "1-2": 1,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 9
+            },
+            "source_type_counts": {
+              "play_store": 1,
+              "reddit": 7,
+              "youtube": 2
+            }
+          }
+        },
+        {
+          "segment": "Chennai",
+          "n": 7,
+          "share_of_n_total_pct": 0.5,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 7,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 7
+            },
+            "source_type_counts": {
+              "reddit": 7
+            }
+          }
+        },
+        {
+          "segment": "Hyderabad",
+          "n": 6,
+          "share_of_n_total_pct": 0.4,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 6,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 6
+            },
+            "source_type_counts": {
+              "reddit": 5,
+              "youtube": 1
+            }
+          }
+        },
+        {
+          "segment": "Kolkata",
+          "n": 6,
+          "share_of_n_total_pct": 0.4,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 6,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 6
+            },
+            "source_type_counts": {
+              "reddit": 4,
+              "youtube": 2
+            }
+          }
+        },
+        {
+          "segment": "Ahmedabad",
+          "n": 5,
+          "share_of_n_total_pct": 0.4,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 5,
+            "rated_n": 1,
+            "one_two_star_count": 1,
+            "one_two_star_share_of_rated_pct": 100.0,
+            "one_two_star_share_of_all_pct": 20.0,
+            "star_band_counts": {
+              "1-2": 1,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 4
+            },
+            "source_type_counts": {
+              "play_store": 1,
+              "reddit": 4
+            }
+          }
+        },
+        {
+          "segment": "Delhi NCR",
+          "n": 5,
+          "share_of_n_total_pct": 0.4,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 5,
+            "rated_n": 1,
+            "one_two_star_count": 1,
+            "one_two_star_share_of_rated_pct": 100.0,
+            "one_two_star_share_of_all_pct": 20.0,
+            "star_band_counts": {
+              "1-2": 1,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 4
+            },
+            "source_type_counts": {
+              "play_store": 1,
+              "reddit": 2,
+              "youtube": 2
+            }
+          }
+        },
+        {
+          "segment": "Pune",
+          "n": 5,
+          "share_of_n_total_pct": 0.4,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 5,
+            "rated_n": 1,
+            "one_two_star_count": 1,
+            "one_two_star_share_of_rated_pct": 100.0,
+            "one_two_star_share_of_all_pct": 20.0,
+            "star_band_counts": {
+              "1-2": 1,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 4
+            },
+            "source_type_counts": {
+              "app_store": 1,
+              "reddit": 4
+            }
+          }
+        },
+        {
+          "segment": "Gurgaon",
+          "n": 4,
+          "share_of_n_total_pct": 0.3,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 4,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 4
+            },
+            "source_type_counts": {
+              "reddit": 4
+            }
+          }
+        },
+        {
+          "segment": "Nashik",
+          "n": 4,
+          "share_of_n_total_pct": 0.3,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 4,
+            "rated_n": 1,
+            "one_two_star_count": 1,
+            "one_two_star_share_of_rated_pct": 100.0,
+            "one_two_star_share_of_all_pct": 25.0,
+            "star_band_counts": {
+              "1-2": 1,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 3
+            },
+            "source_type_counts": {
+              "play_store": 1,
+              "reddit": 3
+            }
+          }
+        },
+        {
+          "segment": "Noida",
+          "n": 4,
+          "share_of_n_total_pct": 0.3,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 4,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 4
+            },
+            "source_type_counts": {
+              "reddit": 3,
+              "youtube": 1
+            }
+          }
+        },
+        {
+          "segment": "Patna",
+          "n": 3,
+          "share_of_n_total_pct": 0.2,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 3,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 3
+            },
+            "source_type_counts": {
+              "reddit": 1,
+              "youtube": 2
+            }
+          }
+        },
+        {
+          "segment": "Bhopal",
+          "n": 2,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 2,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 2
+            },
+            "source_type_counts": {
+              "reddit": 2
+            }
+          }
+        },
+        {
+          "segment": "Bhubaneswar",
+          "n": 2,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 2,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 2
+            },
+            "source_type_counts": {
+              "reddit": 2
+            }
+          }
+        },
+        {
+          "segment": "Jaipur",
+          "n": 2,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 2,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 2
+            },
+            "source_type_counts": {
+              "reddit": 2
+            }
+          }
+        },
+        {
+          "segment": "Jalandhar",
+          "n": 2,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 2,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 2
+            },
+            "source_type_counts": {
+              "reddit": 1,
+              "youtube": 1
+            }
+          }
+        },
+        {
+          "segment": "Jamshedpur",
+          "n": 2,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 2,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 2
+            },
+            "source_type_counts": {
+              "youtube": 2
+            }
+          }
+        },
+        {
+          "segment": "Karachi",
+          "n": 2,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 2,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 2
+            },
+            "source_type_counts": {
+              "youtube": 2
+            }
+          }
+        },
+        {
+          "segment": "Lucknow",
+          "n": 2,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 2,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 2
+            },
+            "source_type_counts": {
+              "reddit": 1,
+              "youtube": 1
+            }
+          }
+        },
+        {
+          "segment": "Mangalore",
+          "n": 2,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 2,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 2
+            },
+            "source_type_counts": {
+              "reddit": 1,
+              "youtube": 1
+            }
+          }
+        },
+        {
+          "segment": "Mohali",
+          "n": 2,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 2,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 2
+            },
+            "source_type_counts": {
+              "reddit": 1,
+              "youtube": 1
+            }
+          }
+        },
+        {
+          "segment": "Varanasi",
+          "n": 2,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 2,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 2
+            },
+            "source_type_counts": {
+              "youtube": 2
+            }
+          }
+        },
+        {
+          "segment": "Asansol",
+          "n": 1,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 1,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 1
+            },
+            "source_type_counts": {
+              "youtube": 1
+            }
+          }
+        },
+        {
+          "segment": "Bangalore",
+          "n": 1,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 1,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 1
+            },
+            "source_type_counts": {
+              "reddit": 1
+            }
+          }
+        },
+        {
+          "segment": "Bareilly",
+          "n": 1,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 1,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 1
+            },
+            "source_type_counts": {
+              "reddit": 1
+            }
+          }
+        },
+        {
+          "segment": "Bilaspur",
+          "n": 1,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 1,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 1
+            },
+            "source_type_counts": {
+              "youtube": 1
+            }
+          }
+        },
+        {
+          "segment": "Buxar",
+          "n": 1,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 1,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 1
+            },
+            "source_type_counts": {
+              "youtube": 1
+            }
+          }
+        },
+        {
+          "segment": "Coimbatore",
+          "n": 1,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 1,
+            "rated_n": 1,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 1,
+              "not_rated": 0
+            },
+            "source_type_counts": {
+              "play_store": 1
+            }
+          }
+        },
+        {
+          "segment": "Dewas",
+          "n": 1,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 1,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 1
+            },
+            "source_type_counts": {
+              "youtube": 1
+            }
+          }
+        },
+        {
+          "segment": "Ghaziabad",
+          "n": 1,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 1,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 1
+            },
+            "source_type_counts": {
+              "youtube": 1
+            }
+          }
+        },
+        {
+          "segment": "Greater Noida",
+          "n": 1,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 1,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 1
+            },
+            "source_type_counts": {
+              "reddit": 1
+            }
+          }
+        },
+        {
+          "segment": "Gujarat",
+          "n": 1,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 1,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 1
+            },
+            "source_type_counts": {
+              "youtube": 1
+            }
+          }
+        },
+        {
+          "segment": "Gurugram",
+          "n": 1,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 1,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 1
+            },
+            "source_type_counts": {
+              "youtube": 1
+            }
+          }
+        },
+        {
+          "segment": "Haryana",
+          "n": 1,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 1,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 1
+            },
+            "source_type_counts": {
+              "youtube": 1
+            }
+          }
+        },
+        {
+          "segment": "Indore",
+          "n": 1,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 1,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 1
+            },
+            "source_type_counts": {
+              "youtube": 1
+            }
+          }
+        },
+        {
+          "segment": "Itarsi",
+          "n": 1,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 1,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 1
+            },
+            "source_type_counts": {
+              "youtube": 1
+            }
+          }
+        },
+        {
+          "segment": "Jammu",
+          "n": 1,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 1,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 1
+            },
+            "source_type_counts": {
+              "youtube": 1
+            }
+          }
+        },
+        {
+          "segment": "Khammam",
+          "n": 1,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 1,
+            "rated_n": 1,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 1,
+              "not_rated": 0
+            },
+            "source_type_counts": {
+              "app_store": 1
+            }
+          }
+        },
+        {
+          "segment": "Kochi",
+          "n": 1,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 1,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 1
+            },
+            "source_type_counts": {
+              "reddit": 1
+            }
+          }
+        },
+        {
+          "segment": "Kutaisi",
+          "n": 1,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 1,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 1
+            },
+            "source_type_counts": {
+              "youtube": 1
+            }
+          }
+        },
+        {
+          "segment": "Lahore",
+          "n": 1,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 1,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 1
+            },
+            "source_type_counts": {
+              "youtube": 1
+            }
+          }
+        },
+        {
+          "segment": "Ludhiana",
+          "n": 1,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 1,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 1
+            },
+            "source_type_counts": {
+              "youtube": 1
+            }
+          }
+        },
+        {
+          "segment": "Maharashtra",
+          "n": 1,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 1,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 1
+            },
+            "source_type_counts": {
+              "youtube": 1
+            }
+          }
+        },
+        {
+          "segment": "Mysore",
+          "n": 1,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 1,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 1
+            },
+            "source_type_counts": {
+              "reddit": 1
+            }
+          }
+        },
+        {
+          "segment": "Navi Mumbai",
+          "n": 1,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 1,
+            "rated_n": 1,
+            "one_two_star_count": 1,
+            "one_two_star_share_of_rated_pct": 100.0,
+            "one_two_star_share_of_all_pct": 100.0,
+            "star_band_counts": {
+              "1-2": 1,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 0
+            },
+            "source_type_counts": {
+              "play_store": 1
+            }
+          }
+        },
+        {
+          "segment": "Nellore",
+          "n": 1,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 1,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 1
+            },
+            "source_type_counts": {
+              "reddit": 1
+            }
+          }
+        },
+        {
+          "segment": "New Delhi",
+          "n": 1,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 1,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 1
+            },
+            "source_type_counts": {
+              "youtube": 1
+            }
+          }
+        },
+        {
+          "segment": "Palani",
+          "n": 1,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 1,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 1
+            },
+            "source_type_counts": {
+              "youtube": 1
+            }
+          }
+        },
+        {
+          "segment": "Panipat",
+          "n": 1,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 1,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 1
+            },
+            "source_type_counts": {
+              "youtube": 1
+            }
+          }
+        },
+        {
+          "segment": "Prayagraj",
+          "n": 1,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 1,
+            "rated_n": 1,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 1,
+              "not_rated": 0
+            },
+            "source_type_counts": {
+              "app_store": 1
+            }
+          }
+        },
+        {
+          "segment": "Purulia",
+          "n": 1,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 1,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 1
+            },
+            "source_type_counts": {
+              "youtube": 1
+            }
+          }
+        },
+        {
+          "segment": "Ranchi",
+          "n": 1,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 1,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 1
+            },
+            "source_type_counts": {
+              "youtube": 1
+            }
+          }
+        },
+        {
+          "segment": "Rohtak",
+          "n": 1,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 1,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 1
+            },
+            "source_type_counts": {
+              "youtube": 1
+            }
+          }
+        },
+        {
+          "segment": "South India",
+          "n": 1,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 1,
+            "rated_n": 1,
+            "one_two_star_count": 1,
+            "one_two_star_share_of_rated_pct": 100.0,
+            "one_two_star_share_of_all_pct": 100.0,
+            "star_band_counts": {
+              "1-2": 1,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 0
+            },
+            "source_type_counts": {
+              "app_store": 1
+            }
+          }
+        },
+        {
+          "segment": "Thane",
+          "n": 1,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 1,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 1
+            },
+            "source_type_counts": {
+              "reddit": 1
+            }
+          }
+        },
+        {
+          "segment": "Umargon",
+          "n": 1,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 1,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 1
+            },
+            "source_type_counts": {
+              "youtube": 1
+            }
+          }
+        },
+        {
+          "segment": "Vadodara",
+          "n": 1,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 1,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 1
+            },
+            "source_type_counts": {
+              "youtube": 1
+            }
+          }
+        },
+        {
+          "segment": "Visakhapatnam",
+          "n": 1,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 1,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 1
+            },
+            "source_type_counts": {
+              "reddit": 1
+            }
+          }
+        }
+      ],
+      "household_type": [
+        {
+          "segment": "not_mentioned",
+          "n": 1348,
+          "share_of_n_total_pct": 96.8,
+          "evidence_strength": "strong",
+          "status": "sufficient public data",
+          "bias_facts": {
+            "n": 1348,
+            "rated_n": 784,
+            "one_two_star_count": 419,
+            "one_two_star_share_of_rated_pct": 53.4,
+            "one_two_star_share_of_all_pct": 31.1,
+            "star_band_counts": {
+              "1-2": 419,
+              "3": 42,
+              "4-5": 323,
+              "not_rated": 564
+            },
+            "source_type_counts": {
+              "app_store": 307,
+              "play_store": 477,
+              "reddit": 142,
+              "youtube": 422
+            }
+          }
+        },
+        {
+          "segment": "family",
+          "n": 17,
+          "share_of_n_total_pct": 1.2,
+          "evidence_strength": "thin",
+          "status": "sufficient public data",
+          "bias_facts": {
+            "n": 17,
+            "rated_n": 4,
+            "one_two_star_count": 3,
+            "one_two_star_share_of_rated_pct": 75.0,
+            "one_two_star_share_of_all_pct": 17.6,
+            "star_band_counts": {
+              "1-2": 3,
+              "3": 0,
+              "4-5": 1,
+              "not_rated": 13
+            },
+            "source_type_counts": {
+              "app_store": 1,
+              "play_store": 3,
+              "reddit": 8,
+              "youtube": 5
+            }
+          }
+        },
+        {
+          "segment": "tenant",
+          "n": 17,
+          "share_of_n_total_pct": 1.2,
+          "evidence_strength": "thin",
+          "status": "sufficient public data",
+          "bias_facts": {
+            "n": 17,
+            "rated_n": 2,
+            "one_two_star_count": 2,
+            "one_two_star_share_of_rated_pct": 100.0,
+            "one_two_star_share_of_all_pct": 11.8,
+            "star_band_counts": {
+              "1-2": 2,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 15
+            },
+            "source_type_counts": {
+              "app_store": 1,
+              "play_store": 1,
+              "reddit": 11,
+              "youtube": 4
+            }
+          }
+        },
+        {
+          "segment": "elderly_household",
+          "n": 4,
+          "share_of_n_total_pct": 0.3,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 4,
+            "rated_n": 1,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 1,
+              "not_rated": 3
+            },
+            "source_type_counts": {
+              "play_store": 1,
+              "reddit": 1,
+              "youtube": 2
+            }
+          }
+        },
+        {
+          "segment": "couple",
+          "n": 3,
+          "share_of_n_total_pct": 0.2,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 3,
+            "rated_n": 2,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 2,
+              "not_rated": 1
+            },
+            "source_type_counts": {
+              "app_store": 1,
+              "play_store": 1,
+              "reddit": 1
+            }
+          }
+        },
+        {
+          "segment": "owner",
+          "n": 2,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 2,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 2
+            },
+            "source_type_counts": {
+              "reddit": 1,
+              "youtube": 1
+            }
+          }
+        },
+        {
+          "segment": "living_alone",
+          "n": 1,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 1,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 1
+            },
+            "source_type_counts": {
+              "reddit": 1
+            }
+          }
+        }
+      ],
+      "discovery_channel": [
+        {
+          "segment": "not_mentioned",
+          "n": 1385,
+          "share_of_n_total_pct": 99.5,
+          "evidence_strength": "strong",
+          "status": "sufficient public data",
+          "bias_facts": {
+            "n": 1385,
+            "rated_n": 791,
+            "one_two_star_count": 422,
+            "one_two_star_share_of_rated_pct": 53.4,
+            "one_two_star_share_of_all_pct": 30.5,
+            "star_band_counts": {
+              "1-2": 422,
+              "3": 42,
+              "4-5": 327,
+              "not_rated": 594
+            },
+            "source_type_counts": {
+              "app_store": 308,
+              "play_store": 483,
+              "reddit": 162,
+              "youtube": 432
+            }
+          }
+        },
+        {
+          "segment": "social_media",
+          "n": 4,
+          "share_of_n_total_pct": 0.3,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 4,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 4
+            },
+            "source_type_counts": {
+              "reddit": 2,
+              "youtube": 2
+            }
+          }
+        },
+        {
+          "segment": "ad",
+          "n": 2,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 2,
+            "rated_n": 2,
+            "one_two_star_count": 2,
+            "one_two_star_share_of_rated_pct": 100.0,
+            "one_two_star_share_of_all_pct": 100.0,
+            "star_band_counts": {
+              "1-2": 2,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 0
+            },
+            "source_type_counts": {
+              "app_store": 2
+            }
+          }
+        },
+        {
+          "segment": "friend_family",
+          "n": 1,
+          "share_of_n_total_pct": 0.1,
+          "evidence_strength": "thin",
+          "status": "insufficient public data",
+          "bias_facts": {
+            "n": 1,
+            "rated_n": 0,
+            "one_two_star_count": 0,
+            "one_two_star_share_of_rated_pct": 0.0,
+            "one_two_star_share_of_all_pct": 0.0,
+            "star_band_counts": {
+              "1-2": 0,
+              "3": 0,
+              "4-5": 0,
+              "not_rated": 1
+            },
+            "source_type_counts": {
+              "reddit": 1
+            }
+          }
+        }
+      ]
+    },
+    "minimum_segment_n": 15
+  },
+  "Q8": {
+    "question_id": "Q8",
+    "fields": [
+      "unmet_need",
+      "unmet_need_type"
+    ],
+    "n_present": 419,
+    "n_total": 1392,
+    "evidence_strength": "strong",
+    "n_present_by_field": {
+      "unmet_need": 419,
+      "unmet_need_type": 422
+    },
+    "filters": {
+      "is_about_service_booking": true,
+      "instahelp_exclusion_method": "text",
+      "excluded_instahelp_count": 28,
+      "excluded_not_booking_count": 1813,
+      "n_before_filters": 3233,
+      "n_after_filters": 1392
+    },
+    "bias_facts": {
+      "n": 419,
+      "rated_n": 268,
+      "one_two_star_count": 184,
+      "one_two_star_share_of_rated_pct": 68.7,
+      "one_two_star_share_of_all_pct": 43.9,
+      "star_band_counts": {
+        "1-2": 184,
+        "3": 29,
+        "4-5": 55,
+        "not_rated": 151
+      },
+      "source_type_counts": {
+        "app_store": 112,
+        "play_store": 156,
+        "reddit": 40,
+        "youtube": 111
+      }
+    },
+    "limitation": "Public posts over-represent bad experiences, and silent churners leave no trace. Treat these clusters as patterns in public text, not population estimates.",
+    "top_values": {
+      "unmet_need": [
+        {
+          "value": "customer care number",
+          "count": 2,
+          "share_of_present_pct": 0.5,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "e81d957afdfd0632",
+              "source_type": "app_store",
+              "text": "Never using it again and filing a lawsuit on scam."
+            },
+            {
+              "id": "30fdcb37f93b86c7",
+              "source_type": "play_store",
+              "text": "My worst decision was choosing"
+            }
+          ]
+        },
+        {
+          "value": "price bata do",
+          "count": 2,
+          "share_of_present_pct": 0.5,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "d4763c1a1aeec9cd",
+              "source_type": "youtube",
+              "text": "mere ghar par bahut khatmal hai pls kya aap delhi harshvihar me aa skta hai aur ek baar price bata do"
+            },
+            {
+              "id": "a794f087555290e8",
+              "source_type": "youtube",
+              "text": "deemak aur khatmal ka bhi price bata do"
+            }
+          ]
+        },
+        {
+          "value": "a helpline to discuss and explain our needs",
+          "count": 1,
+          "share_of_present_pct": 0.2,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "5df8e8427b71c6c2",
+              "source_type": "play_store",
+              "text": "a helpline to discuss and explain our needs"
+            }
+          ]
+        },
+        {
+          "value": "Ac customer service no batao sir",
+          "count": 1,
+          "share_of_present_pct": 0.2,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "caf408926154b703",
+              "source_type": "youtube",
+              "text": "Ac customer service no batao sir"
+            }
+          ]
+        },
+        {
+          "value": "accurate TDS reading and replacement part",
+          "count": 1,
+          "share_of_present_pct": 0.2,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "3c9a85b2a4c90a61",
+              "source_type": "reddit",
+              "text": "Their app is configured to never show output TDS above 500."
+            }
+          ]
+        },
+        {
+          "value": "actual support staff instead of a bot",
+          "count": 1,
+          "share_of_present_pct": 0.2,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "4e19f0acb3a8660c",
+              "source_type": "play_store",
+              "text": "very bad experience with the customer support"
+            }
+          ]
+        },
+        {
+          "value": "add car wash and gardening service and also maid service",
+          "count": 1,
+          "share_of_present_pct": 0.2,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "ef5f751c06964c0a",
+              "source_type": "app_store",
+              "text": "Wish they could add car wash and gardening service and also maid service."
+            }
+          ]
+        },
+        {
+          "value": "affordable price for a home service",
+          "count": 1,
+          "share_of_present_pct": 0.2,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "7ab44a1dd6ab9feb",
+              "source_type": "app_store",
+              "text": "looks like UC is just interested in making money and not keeping their customers."
+            }
+          ]
+        },
+        {
+          "value": "after sales service is not provided properly",
+          "count": 1,
+          "share_of_present_pct": 0.2,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "904256f0a1eb196f",
+              "source_type": "play_store",
+              "text": "After sales service is not provided properly."
+            }
+          ]
+        },
+        {
+          "value": "Agreement bnate ho ? Water plant ke liye",
+          "count": 1,
+          "share_of_present_pct": 0.2,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "1a16a5dc142fb236",
+              "source_type": "youtube",
+              "text": "Agreement bnate ho ? Water plant ke liye"
+            }
+          ]
+        }
+      ],
+      "unmet_need_type": [
+        {
+          "value": "other",
+          "count": 160,
+          "share_of_present_pct": 37.9,
+          "evidence_strength": "strong",
+          "quotes": [
+            {
+              "id": "029ed70a738301fa",
+              "source_type": "app_store",
+              "text": "Some time you are not sending trained maid."
+            },
+            {
+              "id": "e034b745222adbaf",
+              "source_type": "app_store",
+              "text": "It’s very dificult to make the AI understand what we needed."
+            },
+            {
+              "id": "81833d2399cb6706",
+              "source_type": "app_store",
+              "text": "There's no easy way to reach an actual person."
+            }
+          ]
+        },
+        {
+          "value": "service_expansion",
+          "count": 66,
+          "share_of_present_pct": 15.6,
+          "evidence_strength": "moderate",
+          "quotes": [
+            {
+              "id": "ef5f751c06964c0a",
+              "source_type": "app_store",
+              "text": "Wish they could add car wash and gardening service and also maid service."
+            },
+            {
+              "id": "66ed0f85bf36880b",
+              "source_type": "app_store",
+              "text": "company should include butt waxing in full body wax"
+            },
+            {
+              "id": "d5a5e158cbe98317",
+              "source_type": "app_store",
+              "text": "Please restore other lighter and cheaper options also ."
+            }
+          ]
+        },
+        {
+          "value": "price_certainty",
+          "count": 63,
+          "share_of_present_pct": 14.9,
+          "evidence_strength": "moderate",
+          "quotes": [
+            {
+              "id": "845a1da557335ce5",
+              "source_type": "app_store",
+              "text": "But from now I m deleting Worse customer service and prices"
+            },
+            {
+              "id": "7ab44a1dd6ab9feb",
+              "source_type": "app_store",
+              "text": "looks like UC is just interested in making money and not keeping their customers."
+            },
+            {
+              "id": "f08248676f1a6b62",
+              "source_type": "app_store",
+              "text": "Pricing of some items like squeaky/ wobbly chair repair is misleading."
+            }
+          ]
+        },
+        {
+          "value": "trust_or_verification",
+          "count": 59,
+          "share_of_present_pct": 14.0,
+          "evidence_strength": "moderate",
+          "quotes": [
+            {
+              "id": "b7544703387a8126",
+              "source_type": "app_store",
+              "text": "I would think twice before using this platform again!"
+            },
+            {
+              "id": "1488610ac9831b86",
+              "source_type": "app_store",
+              "text": "I would seriously reconsider using Urban Company again."
+            },
+            {
+              "id": "8400806da29e4d98",
+              "source_type": "app_store",
+              "text": "service was poor. While connecting his equipment to my power box, he damaged my charger"
+            }
+          ]
+        },
+        {
+          "value": "scope_clarity",
+          "count": 35,
+          "share_of_present_pct": 8.3,
+          "evidence_strength": "moderate",
+          "quotes": [
+            {
+              "id": "6815be47a41d6e6f",
+              "source_type": "app_store",
+              "text": "make seperate option for O3 and kenpeki"
+            },
+            {
+              "id": "d4543b84dedcc2b3",
+              "source_type": "app_store",
+              "text": "Devs why did you remove option to select one washroom?"
+            },
+            {
+              "id": "a25ca52b0c31ff85",
+              "source_type": "app_store",
+              "text": "We need deep cleaning of the chairs as it’s a part of the dining table."
+            }
+          ]
+        },
+        {
+          "value": "flexible_scheduling",
+          "count": 23,
+          "share_of_present_pct": 5.5,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "6ff65847d9ce5416",
+              "source_type": "app_store",
+              "text": "Don’t buy service packs from Urban Company!"
+            },
+            {
+              "id": "5133c7b84ca09725",
+              "source_type": "app_store",
+              "text": "Just frustrating time slots"
+            },
+            {
+              "id": "c225fd8274bcc8fd",
+              "source_type": "app_store",
+              "text": "A monthly booking option would offer more flexibility, consistency and convenience"
+            }
+          ]
+        },
+        {
+          "value": "rebook_same_pro",
+          "count": 7,
+          "share_of_present_pct": 1.7,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "59ef116698cfdc61",
+              "source_type": "app_store",
+              "text": "Writing this review after more than 20 bookings"
+            },
+            {
+              "id": "b44e81fae8c45930",
+              "source_type": "app_store",
+              "text": "when i made another booking for the issue, the booking again went to the same technician"
+            },
+            {
+              "id": "54c7a9cd4cf37d4b",
+              "source_type": "play_store",
+              "text": "I'm not able to rebook any of the salon professional I like."
+            }
+          ]
+        },
+        {
+          "value": "follow_up_after_service",
+          "count": 4,
+          "share_of_present_pct": 0.9,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "421f067a4ad5ef7e",
+              "source_type": "play_store",
+              "text": "very pathetic support from urban company"
+            },
+            {
+              "id": "093f54ead846547f",
+              "source_type": "play_store",
+              "text": "This was a waste of money for me."
+            },
+            {
+              "id": "e58cbb1697a7206e",
+              "source_type": "play_store",
+              "text": "I don't recommend this."
+            }
+          ]
+        },
+        {
+          "value": "reminder_or_planning",
+          "count": 3,
+          "share_of_present_pct": 0.7,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "2be0f3753c18fdaf",
+              "source_type": "app_store",
+              "text": "wasted my entire day on this app trying to contact the professional."
+            },
+            {
+              "id": "7433594d6e15289b",
+              "source_type": "play_store",
+              "text": "no clarity as to how to book for a week on a daily basis."
+            },
+            {
+              "id": "9d783034d65ab04c",
+              "source_type": "youtube",
+              "text": "Does an urban company have monthly service?"
+            }
+          ]
+        },
+        {
+          "value": "one_stop_for_home_needs",
+          "count": 2,
+          "share_of_present_pct": 0.5,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "4408d3f66e12ba6f",
+              "source_type": "reddit",
+              "text": "Naku telisi em leevu, Urban company laga.. Unte bagunnu.."
+            },
+            {
+              "id": "a20f3f614886c18c",
+              "source_type": "youtube",
+              "text": "i want maid fr resistance."
+            }
+          ]
+        }
+      ]
+    },
+    "top_themes": {
+      "unmet_need": [
+        {
+          "theme": "Human customer support access and issue resolution",
+          "cluster_ids": [
+            9
+          ],
+          "count": 76,
+          "share_of_themed_pct": 18.3,
+          "evidence_strength": "moderate",
+          "quotes": [
+            {
+              "id": "e034b745222adbaf",
+              "source_type": "app_store",
+              "text": "It’s very dificult to make the AI understand what we needed."
+            },
+            {
+              "id": "81833d2399cb6706",
+              "source_type": "app_store",
+              "text": "There's no easy way to reach an actual person."
+            },
+            {
+              "id": "6815be47a41d6e6f",
+              "source_type": "app_store",
+              "text": "make seperate option for O3 and kenpeki"
+            }
+          ]
+        },
+        {
+          "theme": "Local service coverage and provider availability",
+          "cluster_ids": [
+            4
+          ],
+          "count": 66,
+          "share_of_themed_pct": 15.9,
+          "evidence_strength": "moderate",
+          "quotes": [
+            {
+              "id": "7f31081ca4bdd655",
+              "source_type": "app_store",
+              "text": "I would not recommend this product unless Native improves its product reliability and customer service."
+            },
+            {
+              "id": "011a0214db8051d7",
+              "source_type": "app_store",
+              "text": "expand your services to Khammam, Telangana"
+            },
+            {
+              "id": "1488610ac9831b86",
+              "source_type": "app_store",
+              "text": "I would seriously reconsider using Urban Company again."
+            }
+          ]
+        },
+        {
+          "theme": "Transparent and reasonable pricing",
+          "cluster_ids": [
+            1
+          ],
+          "count": 53,
+          "share_of_themed_pct": 12.7,
+          "evidence_strength": "moderate",
+          "quotes": [
+            {
+              "id": "845a1da557335ce5",
+              "source_type": "app_store",
+              "text": "But from now I m deleting Worse customer service and prices"
+            },
+            {
+              "id": "7ab44a1dd6ab9feb",
+              "source_type": "app_store",
+              "text": "looks like UC is just interested in making money and not keeping their customers."
+            },
+            {
+              "id": "f08248676f1a6b62",
+              "source_type": "app_store",
+              "text": "Pricing of some items like squeaky/ wobbly chair repair is misleading."
+            }
+          ]
+        },
+        {
+          "theme": "Demand for Maid and Professional Services",
+          "cluster_ids": [
+            0
+          ],
+          "count": 40,
+          "share_of_themed_pct": 9.6,
+          "evidence_strength": "moderate",
+          "quotes": [
+            {
+              "id": "029ed70a738301fa",
+              "source_type": "app_store",
+              "text": "Some time you are not sending trained maid."
+            },
+            {
+              "id": "e515228f40041d06",
+              "source_type": "app_store",
+              "text": "None of the technicians arrive on time"
+            },
+            {
+              "id": "9337c507404eebb0",
+              "source_type": "app_store",
+              "text": "we want a service of maids for 30days"
+            }
+          ]
+        },
+        {
+          "theme": "Unavailable Time Slots And Booking Issues",
+          "cluster_ids": [
+            6
+          ],
+          "count": 39,
+          "share_of_themed_pct": 9.4,
+          "evidence_strength": "moderate",
+          "quotes": [
+            {
+              "id": "5133c7b84ca09725",
+              "source_type": "app_store",
+              "text": "Just frustrating time slots"
+            },
+            {
+              "id": "45390975b595441d",
+              "source_type": "app_store",
+              "text": "it takes forever to load i had to close the app and reopen the app."
+            },
+            {
+              "id": "76d80250c827920d",
+              "source_type": "app_store",
+              "text": "I would not recommend Urban Company to anyone"
+            }
+          ]
+        },
+        {
+          "theme": "Missing specific cleaning and service options",
+          "cluster_ids": [
+            8
+          ],
+          "count": 37,
+          "share_of_themed_pct": 8.9,
+          "evidence_strength": "moderate",
+          "quotes": [
+            {
+              "id": "ef5f751c06964c0a",
+              "source_type": "app_store",
+              "text": "Wish they could add car wash and gardening service and also maid service."
+            },
+            {
+              "id": "66ed0f85bf36880b",
+              "source_type": "app_store",
+              "text": "company should include butt waxing in full body wax"
+            },
+            {
+              "id": "d4543b84dedcc2b3",
+              "source_type": "app_store",
+              "text": "Devs why did you remove option to select one washroom?"
+            }
+          ]
+        },
+        {
+          "theme": "Service scope, workmanship and missing materials",
+          "cluster_ids": [
+            3
+          ],
+          "count": 34,
+          "share_of_themed_pct": 8.2,
+          "evidence_strength": "moderate",
+          "quotes": [
+            {
+              "id": "911990b01e97ff21",
+              "source_type": "play_store",
+              "text": "Please teach Kannada to staff."
+            },
+            {
+              "id": "4408d3f66e12ba6f",
+              "source_type": "reddit",
+              "text": "Naku telisi em leevu, Urban company laga.. Unte bagunnu.."
+            },
+            {
+              "id": "9a9a27e643dcab91",
+              "source_type": "reddit",
+              "text": "Please recommend some places apart from Urban Company."
+            }
+          ]
+        },
+        {
+          "theme": "Refunds and cancellations processing issues",
+          "cluster_ids": [
+            5
+          ],
+          "count": 26,
+          "share_of_themed_pct": 6.2,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "e252638dac8141d2",
+              "source_type": "app_store",
+              "text": "refund the money I have wasted in purchasing your pack."
+            },
+            {
+              "id": "0ce1293e315f5f7f",
+              "source_type": "app_store",
+              "text": "The app first books and then cancels the booking without automatically refunding the money"
+            },
+            {
+              "id": "6f9e5cc326f579ec",
+              "source_type": "app_store",
+              "text": "The worst customer care that too only bot."
+            }
+          ]
+        },
+        {
+          "theme": "Service or location not available",
+          "cluster_ids": [
+            11
+          ],
+          "count": 19,
+          "share_of_themed_pct": 4.6,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "39e57f28af6a85b0",
+              "source_type": "app_store",
+              "text": "The service is so bad"
+            },
+            {
+              "id": "9401da3cff57ccf1",
+              "source_type": "app_store",
+              "text": "will now quit urban company and rely solely on local service providers"
+            },
+            {
+              "id": "e69a3e36876c8b04",
+              "source_type": "app_store",
+              "text": "No-where does it specify that this service is not available for internal water pipes."
+            }
+          ]
+        },
+        {
+          "theme": "Unable to contact customer support",
+          "cluster_ids": [
+            10
+          ],
+          "count": 14,
+          "share_of_themed_pct": 3.4,
+          "evidence_strength": "thin",
+          "quotes": [
+            {
+              "id": "5dcb8d9627287a11",
+              "source_type": "app_store",
+              "text": "Please use any other new startup app instead of them."
+            },
+            {
+              "id": "3d8880397abd3e2f",
+              "source_type": "app_store",
+              "text": "I HIGHLY NOT RECOMMEND."
+            },
+            {
+              "id": "0f9a11cc885ed203",
+              "source_type": "app_store",
+              "text": "I am so done w you guys."
+            }
+          ]
+        }
+      ]
+    },
+    "n_unmapped_by_theme_field": {
+      "unmet_need": 3
+    }
+  }
+}

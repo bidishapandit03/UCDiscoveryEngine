@@ -1,0 +1,340 @@
+{
+  "id": "post_service_expectation-7",
+  "field": "post_service_expectation",
+  "fieldLabel": "Post-service expectation",
+  "fieldDescription": "What customers expect after a job is marked complete.",
+  "tone": "expectation",
+  "cluster": 7,
+  "name": "Timely arrival and schedule updates",
+  "originalName": "Timely arrival and schedule updates",
+  "definition": "Customers expect professionals to arrive on time, keep appointments, and provide timely updates or notifications about their arrival.",
+  "size": 17,
+  "fieldItems": 122,
+  "sharePct": 13.9,
+  "share": "17/122 (13.9%)",
+  "evidenceStrength": "moderate",
+  "confidence": "high",
+  "coherent": true,
+  "splitSuggestion": "",
+  "mergedFrom": [],
+  "quotes": [
+    {
+      "id": "1d62431fe95464a0",
+      "source_type": "app_store",
+      "text": "professionals on time"
+    },
+    {
+      "id": "3e8f25be3fea1fd3",
+      "source_type": "play_store",
+      "text": "professional will not show up on time"
+    },
+    {
+      "id": "2be0f3753c18fdaf",
+      "source_type": "app_store",
+      "text": "get notified and time to time updates of the professional"
+    }
+  ],
+  "splits": {
+    "source_type": {
+      "app_store": {
+        "count": 7,
+        "percent": 41.2,
+        "display": "7 (41.2%)",
+        "flag": "small n"
+      },
+      "play_store": {
+        "count": 9,
+        "percent": 52.9,
+        "display": "9 (52.9%)",
+        "flag": "small n"
+      },
+      "reddit": {
+        "count": 1,
+        "percent": 5.9,
+        "display": "1 (5.9%)",
+        "flag": "small n"
+      }
+    },
+    "star_band": {
+      "1-2": {
+        "count": 13,
+        "percent": 76.5,
+        "display": "13 (76.5%)",
+        "flag": "small n"
+      },
+      "3": {
+        "count": 2,
+        "percent": 11.8,
+        "display": "2 (11.8%)",
+        "flag": "small n"
+      },
+      "4-5": {
+        "count": 1,
+        "percent": 5.9,
+        "display": "1 (5.9%)",
+        "flag": "small n"
+      },
+      "not_rated": {
+        "count": 1,
+        "percent": 5.9,
+        "display": "1 (5.9%)",
+        "flag": "small n"
+      }
+    },
+    "category": {
+      "deep_clean": {
+        "count": 2,
+        "percent": 11.8,
+        "display": "2 (11.8%)",
+        "flag": "small n"
+      },
+      "other": {
+        "count": 1,
+        "percent": 5.9,
+        "display": "1 (5.9%)",
+        "flag": "small n"
+      },
+      "unknown": {
+        "count": 14,
+        "percent": 82.4,
+        "display": "14 (82.4%)",
+        "flag": "small n"
+      }
+    },
+    "rebooked": {
+      "no": {
+        "count": 6,
+        "percent": 35.3,
+        "display": "6 (35.3%)",
+        "flag": "small n"
+      },
+      "unclear": {
+        "count": 10,
+        "percent": 58.8,
+        "display": "10 (58.8%)",
+        "flag": "small n"
+      },
+      "yes": {
+        "count": 1,
+        "percent": 5.9,
+        "display": "1 (5.9%)",
+        "flag": "small n"
+      }
+    },
+    "rebook_evidence": {
+      "explicit_no": {
+        "count": 6,
+        "percent": 35.3,
+        "display": "6 (35.3%)",
+        "flag": "small n"
+      },
+      "implied_loyal": {
+        "count": 1,
+        "percent": 5.9,
+        "display": "1 (5.9%)",
+        "flag": "small n"
+      },
+      "not_mentioned": {
+        "count": 10,
+        "percent": 58.8,
+        "display": "10 (58.8%)",
+        "flag": "small n"
+      }
+    }
+  },
+  "sourceSplits": [
+    {
+      "label": "play_store",
+      "count": 9,
+      "percent": 52.9,
+      "display": "9 (52.9%)",
+      "smallN": true
+    },
+    {
+      "label": "app_store",
+      "count": 7,
+      "percent": 41.2,
+      "display": "7 (41.2%)",
+      "smallN": true
+    },
+    {
+      "label": "reddit",
+      "count": 1,
+      "percent": 5.9,
+      "display": "1 (5.9%)",
+      "smallN": true
+    }
+  ],
+  "starSplits": [
+    {
+      "label": "1-2",
+      "count": 13,
+      "percent": 76.5,
+      "display": "13 (76.5%)",
+      "smallN": true
+    },
+    {
+      "label": "3",
+      "count": 2,
+      "percent": 11.8,
+      "display": "2 (11.8%)",
+      "smallN": true
+    },
+    {
+      "label": "4-5",
+      "count": 1,
+      "percent": 5.9,
+      "display": "1 (5.9%)",
+      "smallN": true
+    },
+    {
+      "label": "not_rated",
+      "count": 1,
+      "percent": 5.9,
+      "display": "1 (5.9%)",
+      "smallN": true
+    }
+  ],
+  "topSource": {
+    "label": "play_store",
+    "count": 9,
+    "percent": 52.9,
+    "display": "9 (52.9%)",
+    "smallN": true
+  },
+  "topStarBand": {
+    "label": "1-2",
+    "count": 13,
+    "percent": 76.5,
+    "display": "13 (76.5%)",
+    "smallN": true
+  },
+  "evidenceFile": "evidence/post_service_expectation-7.json",
+  "limitation": "Public posts over-represent bad experiences, and silent churners leave no trace. Treat these clusters as patterns in public text, not population estimates.",
+  "generatedAt": "2026-12-03T05:13:17.402203+00:00",
+  "allSplits": {
+    "source_type": [
+      {
+        "label": "play_store",
+        "count": 9,
+        "percent": 52.9,
+        "display": "9 (52.9%)",
+        "smallN": true
+      },
+      {
+        "label": "app_store",
+        "count": 7,
+        "percent": 41.2,
+        "display": "7 (41.2%)",
+        "smallN": true
+      },
+      {
+        "label": "reddit",
+        "count": 1,
+        "percent": 5.9,
+        "display": "1 (5.9%)",
+        "smallN": true
+      }
+    ],
+    "star_band": [
+      {
+        "label": "1-2",
+        "count": 13,
+        "percent": 76.5,
+        "display": "13 (76.5%)",
+        "smallN": true
+      },
+      {
+        "label": "3",
+        "count": 2,
+        "percent": 11.8,
+        "display": "2 (11.8%)",
+        "smallN": true
+      },
+      {
+        "label": "4-5",
+        "count": 1,
+        "percent": 5.9,
+        "display": "1 (5.9%)",
+        "smallN": true
+      },
+      {
+        "label": "not_rated",
+        "count": 1,
+        "percent": 5.9,
+        "display": "1 (5.9%)",
+        "smallN": true
+      }
+    ],
+    "category": [
+      {
+        "label": "unknown",
+        "count": 14,
+        "percent": 82.4,
+        "display": "14 (82.4%)",
+        "smallN": true
+      },
+      {
+        "label": "deep_clean",
+        "count": 2,
+        "percent": 11.8,
+        "display": "2 (11.8%)",
+        "smallN": true
+      },
+      {
+        "label": "other",
+        "count": 1,
+        "percent": 5.9,
+        "display": "1 (5.9%)",
+        "smallN": true
+      }
+    ],
+    "rebooked": [
+      {
+        "label": "unclear",
+        "count": 10,
+        "percent": 58.8,
+        "display": "10 (58.8%)",
+        "smallN": true
+      },
+      {
+        "label": "no",
+        "count": 6,
+        "percent": 35.3,
+        "display": "6 (35.3%)",
+        "smallN": true
+      },
+      {
+        "label": "yes",
+        "count": 1,
+        "percent": 5.9,
+        "display": "1 (5.9%)",
+        "smallN": true
+      }
+    ],
+    "rebook_evidence": [
+      {
+        "label": "not_mentioned",
+        "count": 10,
+        "percent": 58.8,
+        "display": "10 (58.8%)",
+        "smallN": true
+      },
+      {
+        "label": "explicit_no",
+        "count": 6,
+        "percent": 35.3,
+        "display": "6 (35.3%)",
+        "smallN": true
+      },
+      {
+        "label": "implied_loyal",
+        "count": 1,
+        "percent": 5.9,
+        "display": "1 (5.9%)",
+        "smallN": true
+      }
+    ]
+  },
+  "reviewNote": "This theme retained its AI-generated name after review."
+}

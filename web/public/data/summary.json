@@ -1,0 +1,47 @@
+{
+  "generatedAt": "2026-12-03T05:13:17.405252+00:00",
+  "title": "Repeat-booking discovery engine",
+  "tagline": "Why customers do or do not book another home service within 90 days.",
+  "snapshot": "Public customer conversations from India, collected without login or app/account access.",
+  "stats": [
+    {
+      "label": "Public rows collected",
+      "value": "5,068",
+      "detail": "4 public customer sources; investor context separate"
+    },
+    {
+      "label": "Booking-relevant",
+      "value": "1,420",
+      "detail": "33.4% of 4,257 cleaned rows"
+    },
+    {
+      "label": "Reviewed themes",
+      "value": "51",
+      "detail": "Across 4 extraction fields"
+    },
+    {
+      "label": "Quotes verified",
+      "value": "95%",
+      "detail": "19/20 golden-set quotes verbatim"
+    }
+  ],
+  "insights": [
+    {
+      "label": "Largest unmet need",
+      "value": "Human customer support access and issue resolution",
+      "detail": "80 responses · 18.7% of unmet-need themed items"
+    },
+    {
+      "label": "Coverage gap",
+      "value": "Local service coverage and provider availability",
+      "detail": "68 responses · 15.9% of unmet-need themed items"
+    },
+    {
+      "label": "Strongest churn reason",
+      "value": "Extremely poor service and support",
+      "detail": "62 responses · 19.9% of rebooking-reason items"
+    }
+  ],
+  "sourceNote": "App Store, Play Store, Reddit and YouTube. Investor documents are shown separately.",
+  "limitation": "Public posts over-represent bad experiences, and silent churners leave no trace. Treat these clusters as patterns in public text, not population estimates."
+}

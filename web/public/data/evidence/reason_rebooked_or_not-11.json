@@ -1,0 +1,325 @@
+{
+  "id": "reason_rebooked_or_not-11",
+  "field": "reason_rebooked_or_not",
+  "fieldLabel": "Rebooking reason",
+  "fieldDescription": "The service experience that explains repeat booking or churn.",
+  "tone": "churn",
+  "cluster": 11,
+  "name": "Excellent and professional service quality",
+  "originalName": "Excellent and professional service quality",
+  "definition": "Customers praise the exceptional, skilled, and professional work provided by the service experts.",
+  "size": 20,
+  "fieldItems": 311,
+  "sharePct": 6.4,
+  "share": "20/311 (6.4%)",
+  "evidenceStrength": "moderate",
+  "confidence": "high",
+  "coherent": true,
+  "splitSuggestion": "",
+  "mergedFrom": [],
+  "quotes": [
+    {
+      "id": "04a65a0dbe6a88b0",
+      "source_type": "play_store",
+      "text": "she did excellent work"
+    },
+    {
+      "id": "3ff1fcb63d1e4039",
+      "source_type": "app_store",
+      "text": "service has been excellent throughout"
+    },
+    {
+      "id": "66383b9da00714d5",
+      "source_type": "play_store",
+      "text": "she worked very well"
+    }
+  ],
+  "splits": {
+    "source_type": {
+      "app_store": {
+        "count": 11,
+        "percent": 55.0,
+        "display": "11 (55.0%)",
+        "flag": "small n"
+      },
+      "play_store": {
+        "count": 6,
+        "percent": 30.0,
+        "display": "6 (30.0%)",
+        "flag": "small n"
+      },
+      "reddit": {
+        "count": 3,
+        "percent": 15.0,
+        "display": "3 (15.0%)",
+        "flag": "small n"
+      }
+    },
+    "star_band": {
+      "1-2": {
+        "count": 0,
+        "percent": 0.0,
+        "display": "0 (0.0%)",
+        "flag": "small n"
+      },
+      "3": {
+        "count": 0,
+        "percent": 0.0,
+        "display": "0 (0.0%)",
+        "flag": "small n"
+      },
+      "4-5": {
+        "count": 17,
+        "percent": 85.0,
+        "display": "17 (85.0%)"
+      },
+      "not_rated": {
+        "count": 3,
+        "percent": 15.0,
+        "display": "3 (15.0%)",
+        "flag": "small n"
+      }
+    },
+    "category": {
+      "ac_service": {
+        "count": 2,
+        "percent": 10.0,
+        "display": "2 (10.0%)",
+        "flag": "small n"
+      },
+      "deep_clean": {
+        "count": 3,
+        "percent": 15.0,
+        "display": "3 (15.0%)",
+        "flag": "small n"
+      },
+      "other": {
+        "count": 1,
+        "percent": 5.0,
+        "display": "1 (5.0%)",
+        "flag": "small n"
+      },
+      "salon": {
+        "count": 5,
+        "percent": 25.0,
+        "display": "5 (25.0%)",
+        "flag": "small n"
+      },
+      "unknown": {
+        "count": 9,
+        "percent": 45.0,
+        "display": "9 (45.0%)",
+        "flag": "small n"
+      }
+    },
+    "rebooked": {
+      "yes": {
+        "count": 20,
+        "percent": 100.0,
+        "display": "20 (100.0%)"
+      }
+    },
+    "rebook_evidence": {
+      "explicit_yes": {
+        "count": 6,
+        "percent": 30.0,
+        "display": "6 (30.0%)",
+        "flag": "small n"
+      },
+      "implied_loyal": {
+        "count": 14,
+        "percent": 70.0,
+        "display": "14 (70.0%)",
+        "flag": "small n"
+      }
+    }
+  },
+  "sourceSplits": [
+    {
+      "label": "app_store",
+      "count": 11,
+      "percent": 55.0,
+      "display": "11 (55.0%)",
+      "smallN": true
+    },
+    {
+      "label": "play_store",
+      "count": 6,
+      "percent": 30.0,
+      "display": "6 (30.0%)",
+      "smallN": true
+    },
+    {
+      "label": "reddit",
+      "count": 3,
+      "percent": 15.0,
+      "display": "3 (15.0%)",
+      "smallN": true
+    }
+  ],
+  "starSplits": [
+    {
+      "label": "4-5",
+      "count": 17,
+      "percent": 85.0,
+      "display": "17 (85.0%)",
+      "smallN": false
+    },
+    {
+      "label": "not_rated",
+      "count": 3,
+      "percent": 15.0,
+      "display": "3 (15.0%)",
+      "smallN": true
+    },
+    {
+      "label": "1-2",
+      "count": 0,
+      "percent": 0.0,
+      "display": "0 (0.0%)",
+      "smallN": true
+    },
+    {
+      "label": "3",
+      "count": 0,
+      "percent": 0.0,
+      "display": "0 (0.0%)",
+      "smallN": true
+    }
+  ],
+  "topSource": {
+    "label": "app_store",
+    "count": 11,
+    "percent": 55.0,
+    "display": "11 (55.0%)",
+    "smallN": true
+  },
+  "topStarBand": {
+    "label": "4-5",
+    "count": 17,
+    "percent": 85.0,
+    "display": "17 (85.0%)",
+    "smallN": false
+  },
+  "evidenceFile": "evidence/reason_rebooked_or_not-11.json",
+  "limitation": "Public posts over-represent bad experiences, and silent churners leave no trace. Treat these clusters as patterns in public text, not population estimates.",
+  "generatedAt": "2026-12-03T05:13:17.402203+00:00",
+  "allSplits": {
+    "source_type": [
+      {
+        "label": "app_store",
+        "count": 11,
+        "percent": 55.0,
+        "display": "11 (55.0%)",
+        "smallN": true
+      },
+      {
+        "label": "play_store",
+        "count": 6,
+        "percent": 30.0,
+        "display": "6 (30.0%)",
+        "smallN": true
+      },
+      {
+        "label": "reddit",
+        "count": 3,
+        "percent": 15.0,
+        "display": "3 (15.0%)",
+        "smallN": true
+      }
+    ],
+    "star_band": [
+      {
+        "label": "4-5",
+        "count": 17,
+        "percent": 85.0,
+        "display": "17 (85.0%)",
+        "smallN": false
+      },
+      {
+        "label": "not_rated",
+        "count": 3,
+        "percent": 15.0,
+        "display": "3 (15.0%)",
+        "smallN": true
+      },
+      {
+        "label": "1-2",
+        "count": 0,
+        "percent": 0.0,
+        "display": "0 (0.0%)",
+        "smallN": true
+      },
+      {
+        "label": "3",
+        "count": 0,
+        "percent": 0.0,
+        "display": "0 (0.0%)",
+        "smallN": true
+      }
+    ],
+    "category": [
+      {
+        "label": "unknown",
+        "count": 9,
+        "percent": 45.0,
+        "display": "9 (45.0%)",
+        "smallN": true
+      },
+      {
+        "label": "salon",
+        "count": 5,
+        "percent": 25.0,
+        "display": "5 (25.0%)",
+        "smallN": true
+      },
+      {
+        "label": "deep_clean",
+        "count": 3,
+        "percent": 15.0,
+        "display": "3 (15.0%)",
+        "smallN": true
+      },
+      {
+        "label": "ac_service",
+        "count": 2,
+        "percent": 10.0,
+        "display": "2 (10.0%)",
+        "smallN": true
+      },
+      {
+        "label": "other",
+        "count": 1,
+        "percent": 5.0,
+        "display": "1 (5.0%)",
+        "smallN": true
+      }
+    ],
+    "rebooked": [
+      {
+        "label": "yes",
+        "count": 20,
+        "percent": 100.0,
+        "display": "20 (100.0%)",
+        "smallN": false
+      }
+    ],
+    "rebook_evidence": [
+      {
+        "label": "implied_loyal",
+        "count": 14,
+        "percent": 70.0,
+        "display": "14 (70.0%)",
+        "smallN": true
+      },
+      {
+        "label": "explicit_yes",
+        "count": 6,
+        "percent": 30.0,
+        "display": "6 (30.0%)",
+        "smallN": true
+      }
+    ]
+  },
+  "reviewNote": "This theme retained its AI-generated name after review."
+}

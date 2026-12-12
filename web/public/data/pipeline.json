@@ -1,0 +1,222 @@
+{
+  "generatedAt": "2026-12-03T05:13:17.405043+00:00",
+  "title": "From public conversation to reviewed themes",
+  "intro": "A transparent five-stage workflow: collect public posts, clean and deduplicate them, extract structured signals, cluster and manually review themes, then validate the output.",
+  "funnel": [
+    {
+      "label": "Public rows collected",
+      "value": 5068
+    },
+    {
+      "label": "Rows after cleaning",
+      "value": 4257
+    },
+    {
+      "label": "Rows extracted",
+      "value": 3233
+    },
+    {
+      "label": "Booking-relevant conversations",
+      "value": 1420
+    }
+  ],
+  "stages": [
+    {
+      "id": "collect",
+      "number": "01",
+      "title": "Collect public conversations",
+      "summary": "No-login public sources only. Reviewer names, handles and personal identifiers were not stored.",
+      "metrics": [
+        {
+          "label": "Raw rows",
+          "value": 5068
+        },
+        {
+          "label": "Customer sources",
+          "value": 4
+        },
+        {
+          "label": "Public source feeds",
+          "value": 4
+        }
+      ],
+      "details": [
+        "App Store RSS reviews, Play Store web reviews, Reddit archive search and YouTube comments.",
+        "Investor letters and earnings calls were collected separately as management context, not customer voice.",
+        "No Urban Company app, account pages or logged-in surfaces were scraped."
+      ]
+    },
+    {
+      "id": "clean",
+      "number": "02",
+      "title": "Clean, normalise and deduplicate",
+      "summary": "Raw rows were stripped of personal data, normalised and deduplicated before extraction.",
+      "metrics": [
+        {
+          "label": "Clean rows",
+          "value": 4257
+        },
+        {
+          "label": "Kept from raw",
+          "value": "84.0%"
+        },
+        {
+          "label": "Duplicate handling",
+          "value": "0 duplicate IDs"
+        }
+      ],
+      "details": [
+        "Every analysis is split by source and star rating where ratings exist.",
+        "Reddit and YouTube have no star ratings and are reported in the not-rated bucket.",
+        "Investor documents remain separated from customer voices."
+      ]
+    },
+    {
+      "id": "extract",
+      "number": "03",
+      "title": "Extract structured signals",
+      "summary": "Gemini extracted schema fields with temperature 0, JSON-only output and pydantic validation.",
+      "metrics": [
+        {
+          "label": "Extracted rows",
+          "value": 3233
+        },
+        {
+          "label": "Extraction failures",
+          "value": 0
+        },
+        {
+          "label": "Booking-relevant rows",
+          "value": 1420
+        }
+      ],
+      "details": [
+        "All LLM calls route through src/llm.py with disk caching, retry/backoff and a minimum delay.",
+        "The extractor can return not_mentioned when the public text does not support a field.",
+        "The booking-relevant filter is applied before question analysis."
+      ]
+    },
+    {
+      "id": "cluster",
+      "number": "04",
+      "title": "Cluster and review themes",
+      "summary": "Embeddings and KMeans surfaced candidate themes; manual review renamed, merged and split unstable clusters.",
+      "metrics": [
+        {
+          "label": "Reviewed themes",
+          "value": 51
+        },
+        {
+          "label": "Theme fields",
+          "value": 4
+        },
+        {
+          "label": "Responses preserved",
+          "value": "100%"
+        }
+      ],
+      "details": [
+        "Four fields were clustered: need trigger, unmet need, rebooking reason and post-service expectation.",
+        "AI-generated names were accepted only after manual review.",
+        "Merges and splits preserved all source responses; no responses were discarded for thematic fit."
+      ]
+    },
+    {
+      "id": "validate",
+      "number": "05",
+      "title": "Validate and publish",
+      "summary": "A hand-labelled golden set, verbatim quote checks and explicit limitation notes accompany the findings.",
+      "metrics": [
+        {
+          "label": "Golden rows",
+          "value": 20
+        },
+        {
+          "label": "Verbatim quotes",
+          "value": "19/20"
+        },
+        {
+          "label": "Report questions",
+          "value": 8
+        }
+      ],
+      "details": [
+        "Exact-match agreement is reported per field and split by source and star rating.",
+        "The weakest field agreement is retained in the validation tab rather than hidden.",
+        "Public data is descriptive evidence, not a retention or population estimate."
+      ]
+    }
+  ],
+  "customerSources": [
+    {
+      "source": "app_store",
+      "label": "App Store",
+      "raw": 500,
+      "clean": 372,
+      "booking": 328,
+      "cleanPct": "74.4%",
+      "bookingPct": "88.2%",
+      "rawDisplay": "372 / 500",
+      "bookingDisplay": "328 / 372"
+    },
+    {
+      "source": "play_store",
+      "label": "Play Store",
+      "raw": 1000,
+      "clean": 548,
+      "booking": 493,
+      "cleanPct": "54.8%",
+      "bookingPct": "90.0%",
+      "rawDisplay": "548 / 1000",
+      "bookingDisplay": "493 / 548"
+    },
+    {
+      "source": "reddit",
+      "label": "Reddit",
+      "raw": 397,
+      "clean": 284,
+      "booking": 165,
+      "cleanPct": "71.5%",
+      "bookingPct": "58.1%",
+      "rawDisplay": "284 / 397",
+      "bookingDisplay": "165 / 284"
+    },
+    {
+      "source": "youtube",
+      "label": "YouTube",
+      "raw": 3171,
+      "clean": 2029,
+      "booking": 434,
+      "cleanPct": "64.0%",
+      "bookingPct": "21.4%",
+      "rawDisplay": "2029 / 3171",
+      "bookingDisplay": "434 / 2029"
+    }
+  ],
+  "documentSources": [
+    {
+      "source": "earnings_call",
+      "label": "Earnings calls",
+      "raw": 0,
+      "clean": 498,
+      "booking": 0,
+      "cleanPct": "n/a",
+      "bookingPct": "0.0%",
+      "rawDisplay": "498 / 0",
+      "bookingDisplay": "0 / 498"
+    },
+    {
+      "source": "shareholder_letter",
+      "label": "Shareholder letters",
+      "raw": 0,
+      "clean": 526,
+      "booking": 0,
+      "cleanPct": "n/a",
+      "bookingPct": "0.0%",
+      "rawDisplay": "526 / 0",
+      "bookingDisplay": "0 / 526"
+    }
+  ],
+  "limitation": "Public posts over-represent bad experiences, and silent churners leave no trace. Treat these clusters as patterns in public text, not population estimates.",
+  "sourceNote": "Investor documents have no current raw-file snapshot, so their raw count is shown as n/a in the source table."
+}

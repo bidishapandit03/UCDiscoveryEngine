@@ -1,0 +1,90 @@
+[
+  {
+    "input_text": "Booked UC for a deep clean in Mumbai last month. My regular cleaner was on leave, so I tried UC. They were on time and I booked them again for sofa cleaning last week. Wish I could book the same pro every time.",
+    "expected_output": {
+      "source_type": "app_store",
+      "category": "deep_clean",
+      "city": "Mumbai",
+      "star_rating": null,
+      "household_type": "not_mentioned",
+      "discovery_channel": "not_mentioned",
+      "need_trigger": "regular cleaner was on leave",
+      "need_timing": "not_mentioned",
+      "post_service_expectation": "not_mentioned",
+      "alternative_used": "local_provider",
+      "rebooked": "yes",
+      "rebook_evidence": "explicit_yes",
+      "reason_rebooked_or_not": "They were on time",
+      "unmet_need": "could book the same pro every time",
+      "unmet_need_type": "rebook_same_pro",
+      "is_about_service_booking": true,
+      "evidence_quote": "I booked them again for sofa cleaning last week."
+    }
+  },
+  {
+    "input_text": "Had someone come home last week for a service. Nothing else to add.",
+    "expected_output": {
+      "source_type": "reddit",
+      "category": "unknown",
+      "city": "not_mentioned",
+      "star_rating": null,
+      "household_type": "not_mentioned",
+      "discovery_channel": "not_mentioned",
+      "need_trigger": "not_mentioned",
+      "need_timing": "not_mentioned",
+      "post_service_expectation": "not_mentioned",
+      "alternative_used": "not_mentioned",
+      "rebooked": "unclear",
+      "rebook_evidence": "none",
+      "reason_rebooked_or_not": "not_mentioned",
+      "unmet_need": "not_mentioned",
+      "unmet_need_type": "not_mentioned",
+      "is_about_service_booking": true,
+      "evidence_quote": "Had someone come home last week for a service."
+    }
+  },
+  {
+    "input_text": "AC stop ho gaya tha, to UC se ac_service book kiya. Technician time par aaya aur theek kar diya. Dobara booking karunga kyunki time par aaya.",
+    "expected_output": {
+      "source_type": "youtube",
+      "category": "ac_service",
+      "city": "not_mentioned",
+      "star_rating": null,
+      "household_type": "not_mentioned",
+      "discovery_channel": "not_mentioned",
+      "need_trigger": "AC stop ho gaya tha",
+      "need_timing": "reactive_breakdown",
+      "post_service_expectation": "not_mentioned",
+      "alternative_used": "not_mentioned",
+      "rebooked": "yes",
+      "rebook_evidence": "explicit_yes",
+      "reason_rebooked_or_not": "time par aaya",
+      "unmet_need": "not_mentioned",
+      "unmet_need_type": "not_mentioned",
+      "is_about_service_booking": true,
+      "evidence_quote": "Dobara booking karunga kyunki time par aaya."
+    }
+  },
+  {
+    "input_text": "That phone case looks sick, where did you buy it?",
+    "expected_output": {
+      "source_type": "youtube",
+      "category": "unknown",
+      "city": "not_mentioned",
+      "star_rating": null,
+      "household_type": "not_mentioned",
+      "discovery_channel": "not_mentioned",
+      "need_trigger": "not_mentioned",
+      "need_timing": "not_mentioned",
+      "post_service_expectation": "not_mentioned",
+      "alternative_used": "not_mentioned",
+      "rebooked": "unclear",
+      "rebook_evidence": "none",
+      "reason_rebooked_or_not": "not_mentioned",
+      "unmet_need": "not_mentioned",
+      "unmet_need_type": "not_mentioned",
+      "is_about_service_booking": false,
+      "evidence_quote": ""
+    }
+  }
+]

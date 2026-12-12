@@ -1,0 +1,123 @@
+id,source_type,star_rating,category,rebooked,rebook_evidence,text
+029ed70a738301fa,app_store,5.0,other,unclear,none,sending trained maid
+81833d2399cb6706,app_store,3.0,unknown,unclear,none,give customers a clear way to reach a human
+b7544703387a8126,app_store,1.0,appliance_repair,no,explicit_no,refund even the service fee
+7f31081ca4bdd655,app_store,1.0,appliance_repair,no,explicit_no,customers expect reliable performance and proper after-sales service
+49773ec1fded07e9,app_store,1.0,deep_clean,unclear,none,Cashback of money paid for the service to my Card
+9ac1e8b67c6032a8,app_store,5.0,appliance_repair,no,explicit_no,solve problem on time
+35d57dac1e2c9655,app_store,4.0,unknown,unclear,none,manual call from ur side
+14103329e40ddbeb,app_store,1.0,other,no,explicit_no,maintaining basic service standards
+e515228f40041d06,app_store,1.0,unknown,unclear,none,technicians arrive on time
+7d67c5914fb30912,app_store,4.0,unknown,unclear,none,service on schedule time
+1488610ac9831b86,app_store,1.0,deep_clean,no,explicit_no,warranty honoured
+6ec3f839089f7dea,app_store,1.0,unknown,no,explicit_no,arrange an alternative professional if the originally assigned person cannot make it
+ec1a443d53b9238c,app_store,1.0,deep_clean,no,explicit_no,reasonable solution
+e7943d91644ba038,app_store,1.0,unknown,unclear,none,Service will not receive at time
+622528a0e494aa6d,app_store,1.0,appliance_repair,no,explicit_no,support team did nothing to compensate me
+8400806da29e4d98,app_store,1.0,electrical,no,explicit_no,proper service and responsibility for the damage
+f6638f327124c24a,app_store,1.0,appliance_repair,no,explicit_no,refund
+5c5b0a1b842bd122,app_store,1.0,unknown,no,explicit_no,professional has not come yet
+968224ec88cee274,app_store,1.0,appliance_repair,no,explicit_no,no-questions-asked service policy
+f9e52637516d0257,app_store,5.0,unknown,unclear,none,punctuality must be maintained
+a06d1e3478bad40a,app_store,4.0,deep_clean,unclear,none,good stain removal solution
+56e19fd8ac197cfa,app_store,1.0,unknown,unclear,none,appointment time kept
+b0fdd73b153695ee,app_store,1.0,other,no,explicit_no,get immediate assistance when required
+0f26b1a3cf00a9c6,app_store,2.0,deep_clean,unclear,none,expected for 2 hrs
+2be0f3753c18fdaf,app_store,2.0,unknown,unclear,none,get notified and time to time updates of the professional
+5574bb3722b07c63,app_store,1.0,other,no,explicit_no,carpenter should finish the job
+eb9a3330542077f0,app_store,3.0,unknown,unclear,none,work order with photos need to be updated first
+cce4dd690deb494e,app_store,1.0,ac_service,unclear,none,proper procedures were following
+1d62431fe95464a0,app_store,1.0,other,no,explicit_no,professionals on time
+11c2de2b86ade812,app_store,1.0,ac_service,no,explicit_no,proper resolution
+b84a07f80da72e07,app_store,1.0,unknown,no,explicit_no,pay after service
+4fb923152605685a,app_store,1.0,other,no,explicit_no,confirmed installation appointment without any further delay
+d2cbdc6a356c7dd7,app_store,3.0,deep_clean,no,explicit_no,Promised to comeback
+4da43b0c8c88fa48,app_store,3.0,unknown,unclear,none,At least the courtesy to acknowledge the gap could help other customers in managing the bookings
+899b114813cbcca4,app_store,4.0,unknown,unclear,none,claim compensation due to delay or poor service
+4943f61911462770,app_store,1.0,unknown,no,explicit_no,reachable over phone calls
+4e009d6772ffbeed,app_store,1.0,unknown,unclear,none,ensure service availability
+4181710c59bc4810,app_store,4.0,appliance_repair,unclear,none,wall should be cleaned after chimney cleaning
+6f251035fd451de4,app_store,1.0,deep_clean,unclear,none,proper explanation for this cancellation and appropriate action
+9ef7ec95148b5a01,app_store,1.0,appliance_repair,no,explicit_no,geyser to be fixed
+9d8b0b4fabd318b6,app_store,2.0,salon,unclear,none,ensure the customer satisfaction is important
+ffe6149cb7dc1350,app_store,1.0,pest_control,no,explicit_no,"resolution, refund, or meaningful support"
+db0357bbec64ba3c,app_store,5.0,other,unclear,none,booking gets cancels or the professional changed without any intimation
+cf15b5310c261b8d,app_store,4.0,unknown,unclear,none,customer's approval needs to be taken by you before rescheduling
+56e53474b11dfdae,app_store,1.0,plumbing,no,explicit_no,fair pricing
+ebf5f2d6221ed7af,play_store,1.0,appliance_repair,unclear,none,water TDS expected 150
+9f77cb24d03ae0c1,play_store,1.0,appliance_repair,no,explicit_no,"tell me how to use it, any guidelines & any precautions"
+20febf43960d7779,play_store,1.0,appliance_repair,no,explicit_no,service response and resolution
+cd6e189d8cedd6fc,play_store,3.0,unknown,unclear,none,1 hr standard service
+a50be3d6472c31b3,play_store,1.0,other,unclear,none,pro should clean up after
+4658f63da38ad733,play_store,1.0,unknown,no,explicit_no,"real support, reliability, and respect for their time"
+5665d595d2d85bdd,play_store,1.0,unknown,unclear,none,partners do not arrive in time
+7697bb7580a38363,play_store,1.0,appliance_repair,unclear,none,no one comes for installation
+d5f842f826b0066c,play_store,5.0,deep_clean,unclear,none,made it sure that everything was perfectly clean
+61a077ffccab9ddc,play_store,5.0,unknown,unclear,none,better training so that customers get better service
+ea1ffc9c0bd90c38,play_store,5.0,deep_clean,unclear,none,allow me to check after finishing work
+af04d10e95f8c83b,play_store,1.0,unknown,no,explicit_no,refund your payment
+201b3be4442028ed,play_store,3.0,deep_clean,unclear,none,cleaning could have been a lot better
+66979ccbeb47ac82,play_store,1.0,unknown,no,explicit_no,staff not coming timely
+bc5302fc6e8f2b3f,play_store,5.0,unknown,unclear,none,time should be one hr
+d501f2d207938ea0,play_store,2.0,deep_clean,unclear,none,company should provide vacuum cleaner
+9d2a7f80d9df267b,play_store,1.0,unknown,no,explicit_no,no intimation of their arrival
+929a1c11e8fe5af8,play_store,1.0,other,no,explicit_no,call back and explain the status of the complaint
+e57242844663161d,play_store,4.0,unknown,unclear,none,complete there time also
+ca75d15b0b07b965,play_store,1.0,deep_clean,unclear,none,transparency and honesty
+b547d65b9510535c,play_store,1.0,deep_clean,no,explicit_no,technician should show up for revisit
+35c158015ae252f2,play_store,4.0,unknown,unclear,none,provide refund if work is not done
+c57652d45abd32af,play_store,4.0,deep_clean,yes,explicit_yes,better results for the amount charged
+387514b71275fc31,play_store,1.0,salon,no,explicit_no,confirmed with us why she cancelled
+a39ef5c83c8cf709,play_store,1.0,appliance_repair,no,explicit_no,refund promised and did not happen yet
+d2efbdee82985c8f,play_store,1.0,other,no,explicit_no,refund was not processed instantly
+19b15a922b0d2450,play_store,1.0,unknown,no,explicit_no,reliable service after making a booking
+c5ed17cd319af6cd,play_store,1.0,unknown,unclear,none,service partner actually reaches on time
+093f54ead846547f,play_store,1.0,appliance_repair,unclear,none,filter replacement
+ac01d3f17c06e732,play_store,3.0,unknown,unclear,none,pro should apologise or inform if late
+e58cbb1697a7206e,play_store,1.0,appliance_repair,no,explicit_no,follow-up from UC
+cc733831e9b0c58a,play_store,1.0,deep_clean,unclear,none,A home cleaning service is supposed to give us peac
+904256f0a1eb196f,play_store,2.0,unknown,unclear,none,after sales service is not provided properly
+be1e4b113a1b5409,play_store,3.0,unknown,unclear,none,resolutions fast
+f1a0f557b77bf6db,play_store,1.0,appliance_repair,unclear,none,"reliable product performance, professional assistance, and timel"
+79bca423420bd2f8,play_store,3.0,unknown,unclear,none,match your own standards of what you show in your ads
+60fb09f67e6300cc,play_store,1.0,appliance_repair,no,explicit_no,customer service number should be available to share problems
+af91b884aa22a1e2,play_store,3.0,unknown,unclear,none,helpers to improve speed of work
+3e8f25be3fea1fd3,play_store,1.0,unknown,unclear,none,professional will not show up on time
+6041dcc1762b0c95,play_store,1.0,appliance_repair,unclear,none,direct customer executive to contact
+a7c42c787f349bf3,play_store,1.0,appliance_repair,no,explicit_no,issue should be resolved
+b704c802b6d7a096,play_store,1.0,unknown,no,explicit_no,human support to resolve issues
+c7b3aa3f50444557,play_store,3.0,unknown,unclear,none,connect with an executive for customer service
+41ef6f335b9d8463,play_store,4.0,unknown,unclear,none,respect the customer's chosen time slots
+88e0f00993e4773b,play_store,1.0,appliance_repair,no,explicit_no,replacing them
+627dcebff25ee664,reddit,,ac_service,unclear,none,they should find and fix the leak before filling gas
+0ff80f84da1426c2,reddit,,appliance_repair,unclear,none,customers should be able to verify that the mineralisation system is actually working as intended
+2c5399e9417b6e28,reddit,,deep_clean,unclear,none,hope it remains the same
+22437f81a7c33d45,reddit,,pest_control,no,explicit_no,gets to the root of the problem
+c70a6a1deb300972,reddit,,deep_clean,no,explicit_no,Proper deep cleaning
+c5b20f95e099cf0a,reddit,,deep_clean,yes,implied_loyal,They come in time if not file complain
+894845384987c6b8,reddit,,ac_service,unclear,none,make sure that you use that by calling then on 28th day saying that cooling is not that good enough
+97cf4beec87cea8e,reddit,,deep_clean,unclear,none,clean up after doing it
+135e721ccc7e8f22,youtube,,other,no,explicit_no,maid will be assigned 15 minutes before the assigned time
+f5d9a061ab14a3d8,youtube,,salon,no,explicit_no,paise wapas nahin karte
+34c5b03c95413181,youtube,,deep_clean,unclear,none,deep cleaning is not calling someone to sweep the floors
+a0b7d7bcba323fb8,youtube,,other,unclear,none,home truly move in condition
+7bba20173b937932,youtube,,deep_clean,unclear,none,cleans
+bc3ae97e9a5dab7c,youtube,,unknown,unclear,none,washing it all off with water after
+1c5489b82c3b4d72,youtube,,deep_clean,unclear,none,retira los embellecedores que tapan las patas de los muebles de cocina
+592fd346f31570ec,youtube,,plumbing,unclear,none,deburing the cut pipe whilst getting pelted by cold water
+7a25c02cf7ab1ffa,youtube,,plumbing,unclear,none,pro should have controlled spillage
+59591391e51c68e8,youtube,,plumbing,unclear,none,सर आप टंकी में 2-3 होल कर कनेक्शन करते तो अच्छा होता
+67aaa1173f4df302,youtube,,deep_clean,unclear,none,They must remove and clean open area
+0e34e88ccf1b9014,youtube,,unknown,unclear,none,They should remove and clean it
+1453c98083919f2d,youtube,,ac_service,unclear,none,fan leaf removed before servicing unit
+e9f17071073cbfd8,youtube,,deep_clean,unclear,none,panni lagai ja sakti thi takhi khidki gandi na hoti
+ad8ec9657e3d33b2,youtube,,other,unclear,none,safety measures for the wall
+dd3c0417f81353d4,youtube,,ac_service,unclear,none,outdoor per bhii stand laga dete
+1c573e0d7a44bcb9,youtube,,electrical,unclear,none,fan motor ko service k time thaili se cover kar dena chahiye
+8d859c8be1b6a86c,youtube,,ac_service,unclear,none,vacuum the new ac
+64a2c2454561f68a,youtube,,plumbing,unclear,none,proper kam ho jayga
+7af8b63c826cfde2,youtube,,ac_service,no,explicit_no,take the lid off and put some coil cleaner
+0ee3350c01a4a6a6,youtube,,ac_service,unclear,none,dhang se ki hi nahi
+03cf9eddff640d48,youtube,,pest_control,unclear,none,100% chhutkara
+3a43b1b1010601c4,youtube,,unknown,no,explicit_no,detailed inspection and replacement with precision
+e53ecc6fd8d714d8,youtube,,appliance_repair,unclear,none,bush lubrication should required
